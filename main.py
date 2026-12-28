@@ -111,7 +111,7 @@ def main():
         log(f"[SEARCH] {keyword} -> secret {secret_name or '(not configured)'}")
         if not webhook and not SETTINGS.get("dry_run",False):
             missing+=1
-            log(f"[MISSING WEBHOOK] Add repository secret {secret_name!r} for this keyword.")
+            log(f"[SKIP] keyword={keyword}: webhook secret {secret_name!r} is missing or empty; no videos will be searched or sent for this keyword.")
             queues.append({"keyword":keyword,"webhook":"","items":[]})
             continue
 
@@ -194,7 +194,7 @@ def main():
     log(f"Candidates scanned: {candidates_scanned}")
     log(f"Duplicates skipped: {duplicates}")
     log(f"Filtered: {filtered}")
-    log(f"Missing webhook configurations: {missing}")
+    log(f"Keywords skipped (missing webhook): {missing}")
     log(f"Messages sent this run: {sent}")
     for item in keywords:
         key=item["keyword"].strip()
