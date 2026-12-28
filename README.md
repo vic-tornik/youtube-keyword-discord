@@ -37,10 +37,7 @@ For each destination channel:
 1. In Discord, open the channel's **Edit Channel → Integrations → Webhooks**.
 2. Create or copy a webhook for that channel.
 3. In GitHub, open **Settings → Secrets and variables → Actions → New repository secret**.
-4. Create the exact secret name used in `config.json` and the workflow:
-   - `DORAEMON_DISCORD_WEBHOOK`
-   - `ONE_PIECE_DISCORD_WEBHOOK`
-   - `BEN10_DISCORD_WEBHOOK`
+4. Create the exact secret name used in `config.json` and the workflow.
 5. Paste the matching channel's webhook URL as the secret value.
 
 Do not paste webhook URLs into `config.json`, source code, issues, or chat. A webhook URL grants posting access to its channel.
@@ -60,16 +57,25 @@ Change these values in `config.json`:
 
 The Actions schedule is separately configured in `.github/workflows/youtube-relay.yml` using the cron expression. The dashboard can edit the rate-limit values, but changing the cron schedule requires editing the workflow file.
 
-## Search and duplicate handling
+## Search, retries and duplicate handling
 
 - The worker requests multiple Invidious search pages per keyword.
+- Each page tries the configured public Invidious instances in failover order.
+- HTTP 429 rate limits, HTTP 5xx server errors and network timeouts trigger bounded retry rounds with exponential backoff. HTTP 403 responses are treated as instance-level blocks and do not by themselves trigger another retry round.
+- If every instance fails for a page, pagination stops for that keyword and the worker continues to the next keyword.
+- A failed keyword search is reported as a warning if at least one search page was successfully retrieved elsewhere in the run. This prevents one temporarily unavailable keyword/API instance from marking otherwise productive runs as failed.
+- GitHub Actions still reports failure if any Discord delivery fails, or if every attempted keyword search fails before retrieving a single page.
 - It scans unique candidates and checks their video IDs against persistent `data/seen.json` history.
 - Previously delivered videos are skipped.
 - New videos are marked seen only after Discord accepts the webhook request.
 - Duplicate IDs repeated across pages are ignored.
 - Search depth is configurable through `max_search_pages_per_keyword` and `max_candidates_per_keyword`.
 
-Search pagination cannot guarantee access to every result shown on YouTube. Public Invidious instances are community-operated and may block, rate-limit, or become unavailable; automatic instance failover reduces but does not eliminate this dependency.
+Retry settings in `config.json` (optional):
+- `settings.invidious_retry_rounds`: additional retry rounds after the initial failover pass; default `2`.
+- `settings.invidious_retry_backoff_seconds`: initial delay before retries; default `2` seconds, doubling each round.
+
+Public Invidious instances are community-operated and may block, rate-limit, or become unavailable. Retries and instance failover reduce interruptions but cannot guarantee access to every YouTube result.
 
 ## Discord video previews
 
@@ -81,7 +87,7 @@ Messages include a plain YouTube watch URL so Discord can generate its native pr
 2. In GitHub, open **Settings → Actions → General → Workflow permissions** and select **Read and write permissions**.
 3. Open `dashboard/index.html` locally if you want to edit keywords or rate limits, then download and commit the generated `config.json`.
 4. Open **Actions → YouTube Keyword Relay → Run workflow** for a manual test.
-5. Inspect the logs for per-keyword routing, scanned candidates, duplicates skipped, rolling-window usage, and messages sent.
+5. Inspect the logs for per-keyword routing, scanned candidates, duplicates skipped, rolling-window usage, retry warnings, and messages sent.
 
 The workflow runs automatically every 10 minutes. GitHub Actions schedules are best-effort and can be delayed.
 
