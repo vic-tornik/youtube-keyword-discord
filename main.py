@@ -133,7 +133,7 @@ def main():
             log(f"[MISSING WEBHOOK] Secret {secret_name!r} is empty.")
             continue
 
-        keyword_candidates = keyword_duplicates = keyword_sent = keyword_filtered = 0
+        keyword_candidates = keyword_duplicates = keyword_sent = keyword_filtered = keyword_pages = 0
         scanned_ids = set()
         stop_search = False
 
@@ -146,6 +146,7 @@ def main():
                     start_index=(index + page - 1) % max(1, len(instances))
                 )
                 pages_fetched += 1
+                keyword_pages += 1
             except Exception as exc:
                 errors += 1
                 log(f"[SEARCH ERROR] {keyword!r} page {page}: {exc}")
@@ -202,7 +203,7 @@ def main():
             time.sleep(float(SETTINGS.get("page_delay_seconds", 1.0)))
 
         log(
-            f"[KEYWORD SUMMARY] {keyword}: pages={min(max_pages, pages_fetched)}; "
+            f"[KEYWORD SUMMARY] {keyword}: pages={keyword_pages}; "
             f"scanned={keyword_candidates}; duplicates={keyword_duplicates}; "
             f"filtered={keyword_filtered}; sent={keyword_sent}"
         )
