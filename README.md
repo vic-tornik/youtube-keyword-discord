@@ -31,14 +31,13 @@ Do not paste webhook URLs into `config.json`, source code, issues, or chat. A we
 
 Default behaviour:
 - GitHub Actions checks every 10 minutes.
-- At most **2 successful video posts across all keywords in any rolling 10-minute window**.
-- The limit is global, not 2 per keyword.
-- Delivery history is persisted in `data/seen.json`, so manual workflow runs cannot bypass the rolling-window limit.
-- Keyword priority rotates between runs, and the worker takes one item per keyword per round to avoid one keyword monopolising the queue.
-- If a Discord webhook fails, that video is not marked as seen and does not consume a successful-delivery slot.
+- At most **1 successful video post per keyword in any rolling 10-minute window**.
+- Each keyword has an independent limit. With three configured keywords, up to 3 videos total may be sent in a 10-minute window (one to each keyword's fixed channel).
+- Delivery history is persisted per keyword in `data/seen.json`, so manual workflow runs cannot bypass the rolling-window limit.
+- If a Discord webhook fails, that video is not marked as seen and does not consume that keyword's successful-delivery slot.
 
 Change these values in `config.json`:
-- `settings.max_new_videos_per_window`: number of successful posts allowed in the window.
+- `settings.max_videos_per_keyword_per_window`: number of successful posts allowed per keyword in the window.
 - `settings.delivery_window_minutes`: rolling window length in minutes.
 
 The Actions schedule is separately configured in `.github/workflows/youtube-relay.yml` using the cron expression. The dashboard can edit the rate-limit values, but changing the cron schedule requires editing the workflow file.
