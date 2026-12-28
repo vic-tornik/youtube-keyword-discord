@@ -31,6 +31,7 @@ jobs:
       TENSURA_DISCORD_WEBHOOK: ${{ secrets.TENSURA_DISCORD_WEBHOOK }}
       OSHI_NO_KO_DISCORD_WEBHOOK: ${{ secrets.OSHI_NO_KO_DISCORD_WEBHOOK }}
       SWORD_OF_COMING_DISCORD_WEBHOOK: ${{ secrets.SWORD_OF_COMING_DISCORD_WEBHOOK }}
+      FEED_ALERTS_DISCORD_WEBHOOK: ${{ secrets.FEED_ALERTS_DISCORD_WEBHOOK }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -51,3 +52,37 @@ jobs:
           git add data/seen.json
           git diff --cached --quiet || git commit -m 'Update YouTube delivery history'
           git push
+      - name: Send failure alert to Discord
+        if: failure() && env.FEED_ALERTS_DISCORD_WEBHOOK != ''
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          RUN_NUMBER: ${{ github.run_number }}
+          WORKFLOW_EVENT: ${{ github.event_name }}
+          BRANCH_NAME: ${{ github.ref_name }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import urllib.request
+
+          webhook = os.environ["FEED_ALERTS_DISCORD_WEBHOOK"]
+          message = (
+              "⚠️ **YouTube Keyword Relay failed**\\n"
+              f"Run: #{os.environ['RUN_NUMBER']}\\n"
+              f"Event: {os.environ['WORKFLOW_EVENT']}\\n"
+              f"Branch: {os.environ['BRANCH_NAME']}\\n"
+              f"Details: {os.environ['RUN_URL']}\\n"
+              "Check the failed step in GitHub Actions."
+          )
+          payload = json.dumps({"content": message}).encode("utf-8")
+          request = urllib.request.Request(
+              webhook,
+              data=payload,
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(request, timeout=15) as response:
+              if response.status not in (200, 204):
+                  raise RuntimeError(f"Discord returned HTTP {response.status}")
+          print("Failure alert delivered to Discord.")
+          PY
