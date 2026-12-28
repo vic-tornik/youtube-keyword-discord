@@ -98,22 +98,18 @@ def search_videos(keyword, instances, start_index=0):
     raise RuntimeError("All Invidious instances failed. " + " | ".join(errors))
 
 def send(webhook, keyword, entry):
-    embed = {
-        "title": entry["title"][:250],
-        "url": entry["link"],
-        "description": (
-            f"**Keyword:** {keyword}\n"
-            f"**Channel:** {entry['author']}\n"
-            f"**Published:** {entry['published']}"
-        )[:4000],
-        "color": 16711680,
-        "footer": {"text": "YouTube keyword feed"}
-    }
-    if entry.get("thumbnail"):
-        embed["thumbnail"] = {"url": entry["thumbnail"]}
+    # Keep the YouTube watch URL as a plain URL in message content.
+    # Discord can then generate its native YouTube preview/player.
+    content = (
+        f"**{entry['title'][:250]}**\n"
+        f"**Keyword:** {keyword}\n"
+        f"**Channel:** {entry['author'][:150]}\n"
+        f"**Published:** {entry['published']}\n"
+        f"{entry['link']}"
+    )
     response = session.post(
         webhook,
-        json={"embeds": [embed], "allowed_mentions": {"parse": []}},
+        json={"content": content[:2000], "allowed_mentions": {"parse": []}},
         timeout=20
     )
     if response.status_code not in (200, 204):
