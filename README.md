@@ -5,7 +5,7 @@ Keyword-driven YouTube search relay using the Invidious Search API, GitHub Actio
 ## How it works
 - Each enabled keyword is searched through a public Invidious instance.
 - If an instance is unavailable or rate-limits the request, the worker tries the next configured instance.
-- Matching videos are sent to Discord as embeds.
+- Matching videos are sent with the plain YouTube watch URL in message content so Discord can generate its native YouTube preview/player (subject to Discord client and server embed settings).
 - Video IDs are stored in `data/seen.json` to prevent duplicate posts.
 - The default instance list is based on the official Invidious documentation. Public instances are community-operated and can become unavailable; failover reduces but does not eliminate this dependency.
 
@@ -13,6 +13,7 @@ Keyword-driven YouTube search relay using the Invidious Search API, GitHub Actio
 - This is not an official YouTube API integration.
 - Public Invidious instances may rate-limit, block, or change availability. A run can still fail if every configured instance is unavailable.
 - Search results are not guaranteed to include every result or update immediately.
+- Native inline video previews are rendered by Discord, not by this bot. They may be unavailable if link embeds are disabled or the client/YouTube does not provide playback.
 - GitHub Actions schedules can be delayed; the ten-minute schedule is best-effort.
 - First run may send several currently visible matching results. Start with one keyword to test.
 
