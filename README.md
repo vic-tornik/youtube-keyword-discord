@@ -6,10 +6,28 @@ Keyword-driven YouTube search relay using the Invidious Search API, GitHub Actio
 
 Every keyword has its own `webhook_secret` in `config.json`. The corresponding GitHub Actions secret contains the Discord webhook URL for that keyword's fixed destination channel.
 
-Current routing:
-- `Doraemon` → `DORAEMON_DISCORD_WEBHOOK`
+Current routing (all 16 keywords are enabled; create only the webhook secrets you want to use):
+
 - `One Piece` → `ONE_PIECE_DISCORD_WEBHOOK`
+- `Omniscient Reader` → `OMNISCIENT_READER_DISCORD_WEBHOOK`
+- `Harry Potter` → `HARRY_POTTER_DISCORD_WEBHOOK`
+- `Marvel` → `MARVEL_DISCORD_WEBHOOK`
+- `Academy Genius Blinker` → `ACADEMY_GENIUS_BLINKER_DISCORD_WEBHOOK`
+- `Reverend Insanity` → `REVEREND_INSANITY_DISCORD_WEBHOOK`
+- `Lord of the Mysteries` → `LORD_OF_THE_MYSTERIES_DISCORD_WEBHOOK`
+- `Roblox` → `ROBLOX_DISCORD_WEBHOOK`
+- `Minecraft` → `MINECRAFT_DISCORD_WEBHOOK`
+- `Wuthering Waves` → `WUTHERING_WAVES_DISCORD_WEBHOOK`
+- `Doraemon` → `DORAEMON_DISCORD_WEBHOOK`
 - `Ben 10` → `BEN10_DISCORD_WEBHOOK`
+- `Pokémon` → `POKEMON_DISCORD_WEBHOOK`
+- `Tensura` → `TENSURA_DISCORD_WEBHOOK`
+- `Oshi no Ko` → `OSHI_NO_KO_DISCORD_WEBHOOK`
+- `Sword of Coming` → `SWORD_OF_COMING_DISCORD_WEBHOOK`
+
+### Missing webhook behaviour
+
+A keyword whose configured secret is missing or empty is **skipped independently**. The worker logs the skipped keyword, does not search or send videos for it, and continues processing every other keyword with a valid webhook. A skipped keyword does not consume a delivery slot or mark any video as seen. You can add its repository secret later without changing the keyword list.
 
 The bot does not choose channels dynamically. It sends a keyword's videos only to the Discord channel represented by that keyword's configured webhook secret.
 
@@ -59,7 +77,7 @@ Messages include a plain YouTube watch URL so Discord can generate its native pr
 
 ## Setup and operation
 
-1. Add the three repository secrets listed above, each containing the webhook URL for its corresponding channel.
+1. Add repository secrets for the channels you want active. You do not need to create all 16 immediately; keywords without a secret are skipped automatically.
 2. In GitHub, open **Settings → Actions → General → Workflow permissions** and select **Read and write permissions**.
 3. Open `dashboard/index.html` locally if you want to edit keywords or rate limits, then download and commit the generated `config.json`.
 4. Open **Actions → YouTube Keyword Relay → Run workflow** for a manual test.
@@ -80,4 +98,4 @@ python -m json.tool config.json
 python main.py
 ```
 
-The dashboard edits a local JSON file; it does not directly commit to GitHub. Never store webhook URLs in the dashboard configuration or repository files.
+The dashboard edits a local JSON file; it does not directly commit to GitHub. A keyword may be added without a webhook secret name; it will be skipped until a matching secret is configured. Never store webhook URLs in the dashboard configuration or repository files.
