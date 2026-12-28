@@ -1,0 +1,4 @@
+{
+  "settings": {"max_results_per_keyword": 15, "state_file": "data/seen.json", "dry_run": false},
+  "keywords": []
+}
