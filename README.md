@@ -2,57 +2,78 @@
 
 Keyword-driven YouTube search relay using the Invidious Search API, GitHub Actions, Python and Discord webhooks. No YouTube Data API key required.
 
-## How it works
-- Each enabled keyword is searched through the Invidious Search API.
-- The worker requests multiple result pages instead of stopping after the first page.
-- It checks each unique video ID against persistent history and skips duplicates.
-- Unseen videos are sent to Discord, and their IDs are saved only after Discord accepts the message.
-- Messages contain the plain YouTube watch URL so Discord can generate its native preview/player when embeds are allowed.
-- If an Invidious instance fails or rate-limits a page request, the worker tries the other configured instances.
+## Keyword-to-channel routing
 
-## Search and delivery limits
-The default configuration is deliberately bounded to avoid flooding Discord:
-- 10 search pages per keyword.
-- Up to 200 unique candidate videos scanned per keyword (normally 20 results per page, but page sizes vary).
-- Up to 10 new videos sent per keyword per run.
-- 1 second between page requests and 0.5 seconds between video deliveries.
+Every keyword has its own `webhook_secret` in `config.json`. The corresponding GitHub Actions secret contains the Discord webhook URL for that keyword's fixed destination channel.
 
-These are per-run limits, not a claim that YouTube has only this many results. Search providers may return fewer results, repeat items across pages, or omit results. The bot cannot guarantee access to every result visible on YouTube.
+Current routing:
+- `Doraemon` → `DORAEMON_DISCORD_WEBHOOK`
+- `One Piece` → `ONE_PIECE_DISCORD_WEBHOOK`
+- `Ben 10` → `BEN10_DISCORD_WEBHOOK`
 
-Change these settings in `config.json`:
-- `max_search_pages_per_keyword`
-- `max_candidates_per_keyword`
-- `max_new_videos_per_keyword`
-- `page_delay_seconds`
-- `request_delay_seconds`
+The bot does not choose channels dynamically. It sends a keyword's videos only to the Discord channel represented by that keyword's configured webhook secret.
 
-## Duplicate behaviour
-The persistent file `data/seen.json` stores successfully delivered video IDs. A video is not marked seen if the Discord webhook rejects the message. Repeated results across pages are also deduplicated during the same run.
+## Configure Discord destinations
 
-**Note:** The history was recently reset, so the next run can repost videos that were previously sent. With three enabled keywords and a limit of 10 new videos each, the next run may send up to 30 messages if enough unseen results are returned. Reduce `max_new_videos_per_keyword` if you want a smaller initial batch.
+For each destination channel:
+1. In Discord, open the channel's **Edit Channel → Integrations → Webhooks**.
+2. Create or copy a webhook for that channel.
+3. In GitHub, open **Settings → Secrets and variables → Actions → New repository secret**.
+4. Create the exact secret name used in `config.json` and the workflow:
+   - `DORAEMON_DISCORD_WEBHOOK`
+   - `ONE_PIECE_DISCORD_WEBHOOK`
+   - `BEN10_DISCORD_WEBHOOK`
+5. Paste the matching channel's webhook URL as the secret value.
 
-## Important limitations
-- This is not an official YouTube API integration.
-- Public Invidious instances are community-operated and may block, rate-limit, or become unavailable. Failover reduces but does not eliminate this dependency.
-- Search pagination is not guaranteed to expose every YouTube result or provide chronological ordering.
-- Native inline video previews are rendered by Discord, not by this bot. They depend on Discord's embed settings and client behaviour.
-- GitHub Actions schedules can be delayed; the ten-minute schedule is best-effort.
+Do not paste webhook URLs into `config.json`, source code, issues, or chat. A webhook URL grants posting access to its channel.
 
-## Setup
-1. Add a repository secret named `YOUTUBE_DISCORD_WEBHOOK` containing your Discord webhook URL.
-2. Settings → Actions → General → Workflow permissions → select **Read and write permissions**.
-3. Open `dashboard/index.html` locally in a browser. Add keywords and download the updated `config.json`.
-4. Replace the repository's `config.json` with the downloaded file and commit it.
-5. Open Actions → YouTube Keyword Relay → Run workflow.
-6. Inspect logs for pages fetched, candidates scanned, duplicates skipped, and messages sent.
+## Delivery rate limit
+
+Default behaviour:
+- GitHub Actions checks every 10 minutes.
+- At most **2 successful video posts across all keywords in any rolling 10-minute window**.
+- The limit is global, not 2 per keyword.
+- Delivery history is persisted in `data/seen.json`, so manual workflow runs cannot bypass the rolling-window limit.
+- Keyword priority rotates between runs, and the worker takes one item per keyword per round to avoid one keyword monopolising the queue.
+- If a Discord webhook fails, that video is not marked as seen and does not consume a successful-delivery slot.
+
+Change these values in `config.json`:
+- `settings.max_new_videos_per_window`: number of successful posts allowed in the window.
+- `settings.delivery_window_minutes`: rolling window length in minutes.
+
+The Actions schedule is separately configured in `.github/workflows/youtube-relay.yml` using the cron expression. The dashboard can edit the rate-limit values, but changing the cron schedule requires editing the workflow file.
+
+## Search and duplicate handling
+
+- The worker requests multiple Invidious search pages per keyword.
+- It scans unique candidates and checks their video IDs against persistent `data/seen.json` history.
+- Previously delivered videos are skipped.
+- New videos are marked seen only after Discord accepts the webhook request.
+- Duplicate IDs repeated across pages are ignored.
+- Search depth is configurable through `max_search_pages_per_keyword` and `max_candidates_per_keyword`.
+
+Search pagination cannot guarantee access to every result shown on YouTube. Public Invidious instances are community-operated and may block, rate-limit, or become unavailable; automatic instance failover reduces but does not eliminate this dependency.
+
+## Discord video previews
+
+Messages include a plain YouTube watch URL so Discord can generate its native preview/player. Preview and playback are controlled by Discord and YouTube, including channel embed settings and client behaviour.
+
+## Setup and operation
+
+1. Add the three repository secrets listed above, each containing the webhook URL for its corresponding channel.
+2. In GitHub, open **Settings → Actions → General → Workflow permissions** and select **Read and write permissions**.
+3. Open `dashboard/index.html` locally if you want to edit keywords or rate limits, then download and commit the generated `config.json`.
+4. Open **Actions → YouTube Keyword Relay → Run workflow** for a manual test.
+5. Inspect the logs for per-keyword routing, scanned candidates, duplicates skipped, rolling-window usage, and messages sent.
+
+The workflow runs automatically every 10 minutes. GitHub Actions schedules are best-effort and can be delayed.
 
 ## Custom Invidious instances
-Optionally set `settings.invidious_instances` to an array of HTTPS base URLs. The worker uses this list instead of built-in defaults. Use trusted instances and review their privacy/security posture.
 
-## Multiple Discord destinations
-Create extra repository secrets, e.g. `ONE_PIECE_WEBHOOK`. Add each secret to the workflow `env` block using `${{ secrets.ONE_PIECE_WEBHOOK }}`, then set that keyword's `webhook_secret` to `ONE_PIECE_WEBHOOK` in config.json.
+Optionally set `settings.invidious_instances` to an array of HTTPS base URLs. The worker uses this list instead of the built-in defaults. Use trusted instances and review their privacy/security posture.
 
 ## Local validation
+
 ```bash
 python -m pip install -r requirements.txt
 python -m py_compile main.py
@@ -60,4 +81,4 @@ python -m json.tool config.json
 python main.py
 ```
 
-The dashboard edits a local JSON file; it does not directly commit to GitHub. Never put webhook URLs in config.json.
+The dashboard edits a local JSON file; it does not directly commit to GitHub. Never store webhook URLs in the dashboard configuration or repository files.
