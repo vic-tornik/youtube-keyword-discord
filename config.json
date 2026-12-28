@@ -1,4 +1,30 @@
 {
-  "settings": {"max_results_per_keyword": 15, "state_file": "data/seen.json", "dry_run": false},
-  "keywords": []
+  "settings": {
+    "max_results_per_keyword": 3,
+    "state_file": "data/seen.json",
+    "dry_run": false
+  },
+  "keywords": [
+    {
+      "keyword": "Doraemon",
+      "enabled": true,
+      "webhook_secret": "YOUTUBE_DISCORD_WEBHOOK",
+      "include_terms": [],
+      "exclude_terms": []
+    },
+    {
+      "keyword": "One Piece",
+      "enabled": true,
+      "webhook_secret": "YOUTUBE_DISCORD_WEBHOOK",
+      "include_terms": [],
+      "exclude_terms": []
+    },
+    {
+      "keyword": "Ben 10",
+      "enabled": true,
+      "webhook_secret": "YOUTUBE_DISCORD_WEBHOOK",
+      "include_terms": [],
+      "exclude_terms": []
+    }
+  ]
 }
