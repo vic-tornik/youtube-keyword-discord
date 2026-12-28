@@ -5,6 +5,8 @@
     "delivery_window_minutes": 10,
     "request_delay_seconds": 0.5,
     "page_delay_seconds": 1,
+    "invidious_retry_rounds": 2,
+    "invidious_retry_backoff_seconds": 2,
     "state_file": "data/seen.json",
     "dry_run": false,
     "max_videos_per_keyword_per_window": 1
