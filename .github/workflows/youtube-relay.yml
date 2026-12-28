@@ -1,0 +1,38 @@
+name: YouTube Keyword Relay
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: youtube-keyword-relay
+  cancel-in-progress: false
+jobs:
+  relay:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    env:
+      YOUTUBE_DISCORD_WEBHOOK: ${{ secrets.YOUTUBE_DISCORD_WEBHOOK }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Validate config and Python
+        run: |
+          python -m py_compile main.py
+          python -m json.tool config.json > /dev/null
+      - name: Run keyword relay
+        run: python -u main.py
+      - name: Save duplicate history
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+users.noreply.github.com'
+          git add data/seen.json
+          git diff --cached --quiet || git commit -m 'Update YouTube video history'
+          git push
