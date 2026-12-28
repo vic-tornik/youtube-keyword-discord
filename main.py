@@ -11,7 +11,7 @@ STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
 try:
     STATE = json.loads(STATE_PATH.read_text(encoding="utf-8"))
 except (OSError, json.JSONDecodeError):
-    STATE = {"seen": [], "delivery_timestamps": [], "next_keyword_index": 0}
+    STATE = {"seen": [], "delivery_timestamps_by_keyword": {}, "next_keyword_index": 0}
 
 seen_order = list(dict.fromkeys(STATE.get("seen", [])))
 seen = set(seen_order)
@@ -74,15 +74,25 @@ def main():
     instances=get_instances()
     max_pages=max(1,int(SETTINGS.get("max_search_pages_per_keyword",10)))
     max_candidates=max(1,int(SETTINGS.get("max_candidates_per_keyword",max_pages*20)))
-    max_window=max(1,int(SETTINGS.get("max_new_videos_per_window",2)))
+    max_per_keyword=max(1,int(SETTINGS.get("max_videos_per_keyword_per_window",1)))
     window_minutes=max(1,int(SETTINGS.get("delivery_window_minutes",10)))
     now=time.time()
-    timestamps=[float(x) for x in STATE.get("delivery_timestamps",[]) if now-float(x)<window_minutes*60]
-    available_slots=max(0,max_window-len(timestamps))
+    legacy=[float(x) for x in STATE.get("delivery_timestamps",[]) if now-float(x)<window_minutes*60]
+    timestamps_by_keyword=STATE.get("delivery_timestamps_by_keyword",{})
+    if not isinstance(timestamps_by_keyword,dict):
+        timestamps_by_keyword={}
+    # Conservatively carry forward any unexpired timestamps from the former global limiter.
+    for item in keywords:
+        key=item["keyword"].strip()
+        existing=[float(x) for x in timestamps_by_keyword.get(key,[]) if now-float(x)<window_minutes*60]
+        timestamps_by_keyword[key]=sorted(set(existing+legacy))
     log("=== YouTube Keyword -> Discord ===")
     log("[SOURCE] Paginated Invidious Search API with fixed per-keyword Discord destinations")
     log(f"[CONFIG] enabled keywords={len(keywords)}; tracked={len(seen)}")
-    log(f"[RATE LIMIT] {len(timestamps)}/{max_window} messages used in rolling {window_minutes}-minute window; slots available={available_slots}")
+    for item in keywords:
+        key=item["keyword"].strip()
+        used=len(timestamps_by_keyword.get(key,[]))
+        log(f"[RATE LIMIT] {key}: {used}/{max_per_keyword} videos used in rolling {window_minutes}-minute window; slots available={max(0,max_per_keyword-used)}")
     log(f"[SEARCH LIMITS] pages_per_keyword={max_pages}; candidates_per_keyword={max_candidates}")
     if not keywords:
         log("[CONFIG ERROR] No enabled keywords.")
@@ -150,30 +160,32 @@ def main():
     sent=0
     if SETTINGS.get("dry_run",False):
         for queue in queues:
-            for entry in queue["items"][:max_window]:
+            for entry in queue["items"][:max_per_keyword]:
                 log(f"[DRY RUN] would send to {queue['keyword']} destination: {entry['title'][:120]}")
     else:
-        while sent<available_slots and any(q["items"] for q in queues):
-            for queue in queues:
-                if sent>=available_slots:
-                    break
-                if not queue["items"] or not queue["webhook"]:
-                    continue
-                entry=queue["items"].pop(0)
+        # Every keyword gets its own independent rolling-window quota.
+        for queue in queues:
+            keyword=queue["keyword"]
+            used=len(timestamps_by_keyword.get(keyword,[]))
+            slots=max(0,max_per_keyword-used)
+            if not queue["webhook"] or not queue["items"] or slots==0:
+                continue
+            for entry in queue["items"][:slots]:
                 try:
-                    send(queue["webhook"],queue["keyword"],entry)
+                    send(queue["webhook"],keyword,entry)
                     sent+=1
-                    timestamps.append(time.time())
+                    timestamps_by_keyword.setdefault(keyword,[]).append(time.time())
                     seen.add(entry["id"])
                     seen_order.append(entry["id"])
-                    log(f"[SENT] keyword={queue['keyword']}: {entry['title'][:120]}")
+                    log(f"[SENT] keyword={keyword}: {entry['title'][:120]}")
                 except Exception as exc:
                     errors+=1
-                    log(f"[DELIVERY ERROR] keyword={queue['keyword']}: {exc}; video not marked seen")
+                    log(f"[DELIVERY ERROR] keyword={keyword}: {exc}; video not marked seen")
                 time.sleep(float(SETTINGS.get("request_delay_seconds",0.5)))
 
     STATE["seen"]=seen_order[-5000:]
-    STATE["delivery_timestamps"]=timestamps[-max_window:]
+    STATE["delivery_timestamps_by_keyword"]={k:v[-max_per_keyword:] for k,v in timestamps_by_keyword.items()}
+    STATE.pop("delivery_timestamps",None)
     STATE["next_keyword_index"]=(start_index+1)%len(keywords)
     STATE_PATH.write_text(json.dumps(STATE,indent=2),encoding="utf-8")
     log("=== Summary ===")
@@ -184,7 +196,9 @@ def main():
     log(f"Filtered: {filtered}")
     log(f"Missing webhook configurations: {missing}")
     log(f"Messages sent this run: {sent}")
-    log(f"Rolling-window usage: {len(timestamps)}/{max_window} in {window_minutes} minutes")
+    for item in keywords:
+        key=item["keyword"].strip()
+        log(f"Rolling-window usage [{key}]: {len(timestamps_by_keyword.get(key,[]))}/{max_per_keyword} in {window_minutes} minutes")
     log(f"Errors: {errors}")
     log(f"Tracked video IDs: {len(STATE['seen'])}")
     if errors:
