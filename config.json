@@ -2,7 +2,8 @@
   "settings": {
     "max_search_pages_per_keyword": 10,
     "max_candidates_per_keyword": 200,
-    "max_new_videos_per_keyword": 10,
+    "max_new_videos_per_window": 2,
+    "delivery_window_minutes": 10,
     "request_delay_seconds": 0.5,
     "page_delay_seconds": 1,
     "state_file": "data/seen.json",
@@ -12,21 +13,21 @@
     {
       "keyword": "Doraemon",
       "enabled": true,
-      "webhook_secret": "YOUTUBE_DISCORD_WEBHOOK",
+      "webhook_secret": "DORAEMON_DISCORD_WEBHOOK",
       "include_terms": [],
       "exclude_terms": []
     },
     {
       "keyword": "One Piece",
       "enabled": true,
-      "webhook_secret": "YOUTUBE_DISCORD_WEBHOOK",
+      "webhook_secret": "ONE_PIECE_DISCORD_WEBHOOK",
       "include_terms": [],
       "exclude_terms": []
     },
     {
       "keyword": "Ben 10",
       "enabled": true,
-      "webhook_secret": "YOUTUBE_DISCORD_WEBHOOK",
+      "webhook_secret": "BEN10_DISCORD_WEBHOOK",
       "include_terms": [],
       "exclude_terms": []
     }
