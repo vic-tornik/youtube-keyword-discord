@@ -2,7 +2,7 @@
   "settings": {
     "max_search_pages_per_keyword": 3,
     "max_candidates_per_keyword": 60,
-    "delivery_window_minutes": 10,
+    "delivery_window_minutes": 60,
     "request_delay_seconds": 0.2,
     "page_delay_seconds": 0.2,
     "invidious_retry_rounds": 0,
@@ -19,117 +19,21 @@
     "discovery_keywords_per_run": 4
   },
   "keywords": [
-    {
-      "keyword": "One Piece",
-      "enabled": true,
-      "webhook_secret": "ONE_PIECE_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Omniscient Reader",
-      "enabled": true,
-      "webhook_secret": "OMNISCIENT_READER_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Harry Potter",
-      "enabled": true,
-      "webhook_secret": "HARRY_POTTER_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Marvel",
-      "enabled": true,
-      "webhook_secret": "MARVEL_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Academy Genius Blinker",
-      "enabled": true,
-      "webhook_secret": "ACADEMY_GENIUS_BLINKER_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Reverend Insanity",
-      "enabled": true,
-      "webhook_secret": "REVEREND_INSANITY_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Lord of the Mysteries",
-      "enabled": true,
-      "webhook_secret": "LORD_OF_THE_MYSTERIES_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Roblox",
-      "enabled": true,
-      "webhook_secret": "ROBLOX_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Minecraft",
-      "enabled": true,
-      "webhook_secret": "MINECRAFT_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Wuthering Waves",
-      "enabled": true,
-      "webhook_secret": "WUTHERING_WAVES_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Doraemon",
-      "enabled": true,
-      "webhook_secret": "DORAEMON_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Ben 10",
-      "enabled": true,
-      "webhook_secret": "BEN10_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Pokémon",
-      "enabled": true,
-      "webhook_secret": "POKEMON_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Tensura",
-      "enabled": true,
-      "webhook_secret": "TENSURA_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Oshi no Ko",
-      "enabled": true,
-      "webhook_secret": "OSHI_NO_KO_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    },
-    {
-      "keyword": "Sword of Coming",
-      "enabled": true,
-      "webhook_secret": "SWORD_OF_COMING_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
-    }
+    {"keyword":"One Piece","enabled":true,"webhook_secret":"ONE_PIECE_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Omniscient Reader","enabled":true,"webhook_secret":"OMNISCIENT_READER_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Harry Potter","enabled":true,"webhook_secret":"HARRY_POTTER_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Marvel","enabled":true,"webhook_secret":"MARVEL_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Academy Genius Blinker","enabled":true,"webhook_secret":"ACADEMY_GENIUS_BLINKER_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Reverend Insanity","enabled":true,"webhook_secret":"REVEREND_INSANITY_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Lord of the Mysteries","enabled":true,"webhook_secret":"LORD_OF_THE_MYSTERIES_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Roblox","enabled":true,"webhook_secret":"ROBLOX_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Minecraft","enabled":true,"webhook_secret":"MINECRAFT_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Wuthering Waves","enabled":true,"webhook_secret":"WUTHERING_WAVES_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Doraemon","enabled":true,"webhook_secret":"DORAEMON_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Ben 10","enabled":true,"webhook_secret":"BEN10_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Pokémon","enabled":true,"webhook_secret":"POKEMON_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Tensura","enabled":true,"webhook_secret":"TENSURA_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Oshi no Ko","enabled":true,"webhook_secret":"OSHI_NO_KO_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]},
+    {"keyword":"Sword of Coming","enabled":true,"webhook_secret":"SWORD_OF_COMING_DISCORD_WEBHOOK","include_terms":[],"exclude_terms":[]}
   ]
 }
