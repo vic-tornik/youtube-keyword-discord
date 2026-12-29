@@ -353,7 +353,7 @@ def main():
 
     # Phase 2: refresh only a rotating batch. A slow public search endpoint can no longer
     # prevent already-queued videos from being delivered during this run.
-    eligible_for_discovery = []
+    due_by_keyword = {}
     for item, keyword, webhook, queue, queued_ids in active:
         if not webhook and not SETTINGS.get("dry_run", False):
             continue
@@ -365,13 +365,19 @@ def main():
             or (len(queue) <= refill_threshold and now - last_discovery >= low_interval * 60)
         )
         if due:
-            eligible_for_discovery.append((item, keyword, queue, queued_ids))
+            due_by_keyword[keyword] = (item, keyword, queue, queued_ids)
 
-    if eligible_for_discovery:
-        cursor = int(QUEUE_STATE.get("next_discovery_index", 0)) % len(eligible_for_discovery)
-        rotated = eligible_for_discovery[cursor:] + eligible_for_discovery[:cursor]
-        batch = rotated[:discovery_batch_size]
-        log(f"[DISCOVERY PLAN] due={len(eligible_for_discovery)}; selected={len(batch)}; cursor={cursor}")
+    if due_by_keyword:
+        cursor = int(QUEUE_STATE.get("next_discovery_keyword_index", 0)) % len(keywords)
+        scan_order = keywords[cursor:] + keywords[:cursor]
+        batch = []
+        for candidate in scan_order:
+            key = candidate["keyword"].strip()
+            if key in due_by_keyword:
+                batch.append(due_by_keyword[key])
+                if len(batch) >= discovery_batch_size:
+                    break
+        log(f"[DISCOVERY PLAN] due={len(due_by_keyword)}; selected={len(batch)}; cursor={cursor}")
         for item, keyword, queue, queued_ids in batch:
             counters["keyword_index"] = keywords.index(item)
             log(f"[DISCOVERY] {keyword}: starting bounded refresh; queue_size={len(queue)}")
@@ -381,7 +387,9 @@ def main():
             except Exception as exc:
                 counters["search_errors"] += 1
                 log(f"[DISCOVERY ERROR] {keyword}: {exc}")
-        QUEUE_STATE["next_discovery_index"] = (cursor + len(batch)) % max(1, len(eligible_for_discovery))
+        if batch:
+            last_index = keywords.index(batch[-1][0])
+            QUEUE_STATE["next_discovery_keyword_index"] = (last_index + 1) % len(keywords)
     else:
         log("[DISCOVERY PLAN] No keyword refresh is due.")
 
