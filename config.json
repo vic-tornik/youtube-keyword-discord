@@ -1,11 +1,11 @@
 {
   "settings": {
-    "max_search_pages_per_keyword": 10,
-    "max_candidates_per_keyword": 200,
+    "max_search_pages_per_keyword": 3,
+    "max_candidates_per_keyword": 60,
     "delivery_window_minutes": 10,
-    "request_delay_seconds": 0.5,
-    "page_delay_seconds": 1,
-    "invidious_retry_rounds": 2,
+    "request_delay_seconds": 0.2,
+    "page_delay_seconds": 0.2,
+    "invidious_retry_rounds": 0,
     "invidious_retry_backoff_seconds": 2,
     "state_file": "data/seen.json",
     "dry_run": false,
@@ -14,7 +14,9 @@
     "queue_refill_threshold": 10,
     "queue_discovery_interval_minutes": 30,
     "max_queue_items_per_keyword": 200,
-    "queue_low_refresh_interval_minutes": 20
+    "queue_low_refresh_interval_minutes": 20,
+    "invidious_request_timeout_seconds": 7,
+    "discovery_keywords_per_run": 4
   },
   "keywords": [
     {
