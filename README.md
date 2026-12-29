@@ -75,8 +75,8 @@ The Actions schedule is configured separately in `.github/workflows/youtube-rela
 
 ## Search, retries and duplicate handling
 
-- The worker requests multiple Invidious search pages per discovery pass.
-- Each page tries the configured public Invidious instances in failover order.
+- The worker processes discovery in rotating batches after attempting all eligible queue deliveries. By default it discovers four keywords per run, with up to three pages per keyword. This keeps search outages from blocking videos already waiting in queues.
+- Each page tries the configured public Invidious instances in failover order, starting with the most responsive known instance.
 - HTTP 429, HTTP 5xx and network timeouts trigger bounded retry rounds with exponential backoff. HTTP 403 is treated as an instance-level block.
 - If every instance fails for a page, pagination stops for that keyword and the worker continues to the next keyword.
 - Partial search outages are warnings when another page was retrieved during the run. A run fails when every attempted search fails before retrieving any page, or when a Discord delivery fails.
@@ -85,8 +85,10 @@ The Actions schedule is configured separately in `.github/workflows/youtube-rela
 
 Retry settings:
 
-- `settings.invidious_retry_rounds`: additional retry rounds; default `2`.
+- `settings.invidious_retry_rounds`: additional retry rounds; default `0` to prevent a single blocked instance from consuming the run budget.
 - `settings.invidious_retry_backoff_seconds`: initial retry delay; default `2` seconds, doubling each round.
+- `settings.invidious_request_timeout_seconds`: per-instance request timeout; default `7` seconds.
+- `settings.discovery_keywords_per_run`: rotating discovery batch size; default `4`.
 
 Public Invidious instances are community-operated and may block, rate-limit, or become unavailable. Failover and retries reduce interruptions but cannot guarantee access to every YouTube result.
 
