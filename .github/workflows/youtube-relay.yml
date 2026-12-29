@@ -43,6 +43,7 @@ jobs:
         run: |
           python -m py_compile main.py
           python -m json.tool config.json > /dev/null
+          python -m unittest discover -s tests -v
       - name: Run keyword relay
         run: python -u main.py
       - name: Save duplicate and delivery history
