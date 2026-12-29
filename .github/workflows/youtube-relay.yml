@@ -28,7 +28,7 @@ jobs:
   relay:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 12
     env:
       ONE_PIECE_DISCORD_WEBHOOK: ${{ secrets.ONE_PIECE_DISCORD_WEBHOOK }}
       OMNISCIENT_READER_DISCORD_WEBHOOK: ${{ secrets.OMNISCIENT_READER_DISCORD_WEBHOOK }}
