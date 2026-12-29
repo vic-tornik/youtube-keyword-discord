@@ -11,6 +11,20 @@ concurrency:
   group: youtube-keyword-relay
   cancel-in-progress: false
 jobs:
+  validate:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Validate source, configuration and queue tests
+        run: |
+          python -m py_compile main.py
+          python -m json.tool config.json > /dev/null
+          python -m unittest discover -s tests -v
   relay:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
