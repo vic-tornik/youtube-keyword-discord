@@ -118,3 +118,33 @@ python -u main.py
 ```
 
 The dashboard edits a local JSON file; it does not directly commit to GitHub. Never store webhook URLs in `config.json` or the repository.
+
+
+## Independent schedule watchdog
+
+The `External Schedule Watchdog` workflow is triggered externally by cron-job.org through GitHub's workflow-dispatch API. It checks only runs whose event is `schedule`, so manual runs and watchdog runs do not count as feed activity.
+
+- Expected relay cadence: every 10 minutes.
+- Stale/missing threshold: 25 minutes.
+- It alerts through `FEED_ALERTS_DISCORD_WEBHOOK` when no scheduled run is recent, or when the latest scheduled run remains queued/in progress beyond the threshold.
+- The existing relay workflow continues to alert directly when a started relay run fails.
+- Repeated watchdog checks can send repeated reminders while the schedule remains unhealthy.
+
+### cron-job.org setup
+
+Create a cron job with the following request:
+
+- URL: `https://api.github.com/repos/vic-tornik/youtube-keyword-discord/actions/workflows/schedule-watchdog.yml/dispatches`
+- Method: `POST`
+- Schedule: every 10 minutes
+- Headers:
+  - `Accept: application/vnd.github+json`
+  - `Authorization: Bearer YOUR_FINE_GRAINED_GITHUB_TOKEN`
+  - `X-GitHub-Api-Version: 2022-11-28`
+  - `Content-Type: application/json`
+- Request body: `{"ref":"main"}`
+
+Create a **fine-grained personal access token** scoped to only `vic-tornik/youtube-keyword-discord`, with **Actions: Read and write** permission. GitHub requires Actions write permission to dispatch a workflow. Do not grant Contents, Administration, or other permissions. Set an expiration and rotate the token when it expires. Store it only in cron-job.org's custom Authorization header; never put it in the URL, repository, Discord, or chat.
+
+cron-job.org supports custom headers and POST request bodies. Its execution history stores response headers and bodies, so keep the request body free of secrets and do not enable any unnecessary response logging. The GitHub token is sent only in the HTTPS Authorization header.
+
