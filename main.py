@@ -334,10 +334,11 @@ def main():
             continue
 
         last_discovery = float(last_discovered_at.get(keyword, 0) or 0)
+        low_queue_interval = max(1, int(SETTINGS.get("queue_low_refresh_interval_minutes", 20)))
         discovery_due = (
             not last_discovery
             or now - last_discovery >= discovery_interval * 60
-            or len(queue) <= refill_threshold
+            or (len(queue) <= refill_threshold and now - last_discovery >= low_queue_interval * 60)
         )
         if discovery_due:
             log(f"[DISCOVERY] {keyword}: refresh due; current queue size={len(queue)}")
