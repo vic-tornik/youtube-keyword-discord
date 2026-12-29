@@ -109,54 +109,22 @@
     "qfp8ZMglYvQ"
   ],
   "delivery_timestamps_by_keyword": {
-    "One Piece": [
-      1798535403.1650395
-    ],
-    "Omniscient Reader": [
-      1798535404.1141765
-    ],
-    "Harry Potter": [
-      1798535404.8023713
-    ],
-    "Marvel": [
-      1798535405.4991007
-    ],
-    "Academy Genius Blinker": [
-      1798535392.293491
-    ],
-    "Reverend Insanity": [
-      1798535393.3890092
-    ],
-    "Lord of the Mysteries": [
-      1798535394.787364
-    ],
-    "Roblox": [
-      1798535395.5205276
-    ],
-    "Minecraft": [
-      1798535396.342936
-    ],
-    "Wuthering Waves": [
-      1798535397.309886
-    ],
-    "Doraemon": [
-      1798535397.9859304
-    ],
-    "Ben 10": [
-      1798535398.7081447
-    ],
-    "Pok\u00e9mon": [
-      1798535399.397123
-    ],
-    "Tensura": [
-      1798535400.3655155
-    ],
-    "Oshi no Ko": [
-      1798535401.2253835
-    ],
-    "Sword of Coming": [
-      1798535402.0327706
-    ]
+    "One Piece": [],
+    "Omniscient Reader": [],
+    "Harry Potter": [],
+    "Marvel": [],
+    "Academy Genius Blinker": [],
+    "Reverend Insanity": [],
+    "Lord of the Mysteries": [],
+    "Roblox": [],
+    "Minecraft": [],
+    "Wuthering Waves": [],
+    "Doraemon": [],
+    "Ben 10": [],
+    "Pokémon": [],
+    "Tensura": [],
+    "Oshi no Ko": [],
+    "Sword of Coming": []
   },
-  "next_keyword_index": 5
+  "next_keyword_index": 6
 }
