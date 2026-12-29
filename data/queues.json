@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "K15OzUABoEc",
-        "title": "Reborn as the Ultimate Villain: He Shows NO Mercy to Anyone! | OP MC | Full Manhwa Recap",
-        "link": "https://www.youtube.com/watch?v=K15OzUABoEc",
-        "author": "Lens Recap",
-        "published": "2026-07-29 12:40 UTC",
-        "published_at": 1785328851,
-        "summary": ""
-      },
-      {
         "id": "lifsgCy_TDs",
         "title": "Reverend Insanity | Episode 1: A Demon's Heart Remains Unrepentant Even in Death",
         "link": "https://www.youtube.com/watch?v=lifsgCy_TDs",
@@ -940,15 +931,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "rxq8KXmGLUQ",
-        "title": "Lord of the Mysteries Chapter 1-23 - Immersive audiobook experience",
-        "link": "https://www.youtube.com/watch?v=rxq8KXmGLUQ",
-        "author": "LOTMVerse",
-        "published": "2026-11-29 12:40 UTC",
-        "published_at": 1795956059,
-        "summary": ""
-      },
-      {
         "id": "FHeRTJCi_i8",
         "title": "LORD OF MYSTERIES | AI Live-Action Cinematic Fan Trailer",
         "link": "https://www.youtube.com/watch?v=FHeRTJCi_i8",
@@ -1787,15 +1769,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "XqZdR7VXYAk",
-        "title": "Top 10 Classic Roblox Songs | Played by a Marble",
-        "link": "https://www.youtube.com/watch?v=XqZdR7VXYAk",
-        "author": "MarbleMover",
-        "published": "2026-12-23 12:41 UTC",
-        "published_at": 1798029663,
-        "summary": ""
-      },
       {
         "id": "b4AJMNuihGc",
         "title": "I climbed the corporate ladder in Roblox...",
@@ -3247,15 +3220,6 @@
       }
     ],
     "Minecraft": [
-      {
-        "id": "difHNexTfww",
-        "title": "CHRISTMAS ATTACK 2026 | Platabush Animation",
-        "link": "https://www.youtube.com/watch?v=difHNexTfww",
-        "author": "PlataBush",
-        "published": "2026-12-28 12:50 UTC",
-        "published_at": 1798462246,
-        "summary": ""
-      },
       {
         "id": "3mAWS_s1T3g",
         "title": "Snowball Showdown Tips and Tricks (Minecraft Cape Event)",
@@ -5286,15 +5250,6 @@
     ],
     "Doraemon": [
       {
-        "id": "Zw1o8K9yZjk",
-        "title": "DORAEMON LA TABLA PARA ESPIAR - Nuevos capítulos 2026",
-        "link": "https://www.youtube.com/watch?v=Zw1o8K9yZjk",
-        "author": "Doraemon Patakon",
-        "published": "2026-12-08 12:50 UTC",
-        "published_at": 1796734255,
-        "summary": ""
-      },
-      {
         "id": "a3idB85NOQc",
         "title": "Doraemon New Episode 22 in Hindi 😍   Nobita Ki Mazedar Adventure   Doraemon Cartoon 2026720P HD",
         "link": "https://www.youtube.com/watch?v=a3idB85NOQc",
@@ -6215,15 +6170,6 @@
     ],
     "Ben 10": [
       {
-        "id": "1S-Ml2hrUnc",
-        "title": "Ben 10: Alien Swarm | Sci-fi Movie",
-        "link": "https://www.youtube.com/watch?v=1S-Ml2hrUnc",
-        "author": "Ben 10",
-        "published": "2026-11-29 12:50 UTC",
-        "published_at": 1795956657,
-        "summary": ""
-      },
-      {
         "id": "kbhzox0gcgc",
         "title": "Classic Ben 10 S01 Episodes 1 - 7 | Season 1 | Compilation",
         "link": "https://www.youtube.com/watch?v=kbhzox0gcgc",
@@ -7008,15 +6954,6 @@
       }
     ],
     "Pokémon": [
-      {
-        "id": "BPlIvNqLyB0",
-        "title": "Dealing With Defensive Types! | POKÉMON FULL EPISODE 4 | Season 12",
-        "link": "https://www.youtube.com/watch?v=BPlIvNqLyB0",
-        "author": "Pokémon TV",
-        "published": "2026-12-24 13:01 UTC",
-        "published_at": 1798117270,
-        "summary": ""
-      },
       {
         "id": "CgXOUBA8lNI",
         "title": "Sceptile VS Inteleon |  4k Epic Pokémon Battle",
@@ -8195,18 +8132,36 @@
         "published": "2018-12-29 21:50 UTC",
         "published_at": 1546120245,
         "summary": ""
+      },
+      {
+        "id": "aJg3YbY9XZU",
+        "title": "The Truth About the Pokémon Card Market Going Into 2027",
+        "link": "https://www.youtube.com/watch?v=aJg3YbY9XZU",
+        "author": "DJsPokeCenter",
+        "published": "2026-12-29 16:30 UTC",
+        "published_at": 1798561853,
+        "summary": ""
+      },
+      {
+        "id": "4tH82KREivs",
+        "title": "I Built a Zoo for EVERY POKÉMON in Minecraft",
+        "link": "https://www.youtube.com/watch?v=4tH82KREivs",
+        "author": "Dactus",
+        "published": "2026-07-29 22:30 UTC",
+        "published_at": 1785364255,
+        "summary": ""
+      },
+      {
+        "id": "BDzvdYLD2Cg",
+        "title": "I Simulated 8 Pokémon Pet In Real Life",
+        "link": "https://www.youtube.com/watch?v=BDzvdYLD2Cg",
+        "author": "PokeRealTV",
+        "published": "2026-03-29 22:30 UTC",
+        "published_at": 1774823455,
+        "summary": ""
       }
     ],
     "Tensura": [
-      {
-        "id": "2XEnN0ydZ84",
-        "title": "Jinwoo Vs. Tensura is INSANE",
-        "link": "https://www.youtube.com/watch?v=2XEnN0ydZ84",
-        "author": "LongTalks",
-        "published": "2026-12-08 13:01 UTC",
-        "published_at": 1796734902,
-        "summary": ""
-      },
       {
         "id": "Bu6ARUGtwgY",
         "title": "I Heard Tensura Was ISEKAI SLOP... Then I Binged Arc 5 & 6 | DUB Reaction",
@@ -9043,18 +8998,45 @@
         "published": "2026-03-29 21:50 UTC",
         "published_at": 1774821047,
         "summary": ""
+      },
+      {
+        "id": "f-T-QQ4PVi0",
+        "title": "Why Chronoa's Power Terrified Even Demon Lords | TENSURA Season 4 Cut Content",
+        "link": "https://www.youtube.com/watch?v=f-T-QQ4PVi0",
+        "author": "AniNews",
+        "published": "2026-12-08 22:30 UTC",
+        "published_at": 1796769057,
+        "summary": ""
+      },
+      {
+        "id": "-mPDGcCXCwM",
+        "title": "Rimuru Summons His Trump Card | That Time I Got Reincarnated as a Slime",
+        "link": "https://www.youtube.com/watch?v=-mPDGcCXCwM",
+        "author": "Crunchyroll",
+        "published": "2026-09-29 22:30 UTC",
+        "published_at": 1790721056,
+        "summary": ""
+      },
+      {
+        "id": "5YvjCvLi8kY",
+        "title": "Most Popular Ships in TenSura | That Time I Got Reincarnated as a Slime",
+        "link": "https://www.youtube.com/watch?v=5YvjCvLi8kY",
+        "author": "AnimeArise",
+        "published": "2026-05-29 22:30 UTC",
+        "published_at": 1780093857,
+        "summary": ""
+      },
+      {
+        "id": "l82AjhBmk30",
+        "title": "Tensura - Diablo vs Shion's Tea",
+        "link": "https://www.youtube.com/watch?v=l82AjhBmk30",
+        "author": "V-identity",
+        "published": "2026-04-29 22:30 UTC",
+        "published_at": 1777501857,
+        "summary": ""
       }
     ],
     "Oshi no Ko": [
-      {
-        "id": "B6dq_yNQG4M",
-        "title": "Ruby REALLY Loves Aqua Now |【OSHI NO KO】Season 3",
-        "link": "https://www.youtube.com/watch?v=B6dq_yNQG4M",
-        "author": "Crunchyroll",
-        "published": "2026-03-29 13:01 UTC",
-        "published_at": 1774789311,
-        "summary": ""
-      },
       {
         "id": "Xm0O2xpLVAo",
         "title": "⭐RENACIO en el HIJO de su IDOL | oshi no ko temporada 1-2-3 y FINAL",
@@ -9945,18 +9927,18 @@
         "published": "2023-12-29 21:50 UTC",
         "published_at": 1703886650,
         "summary": ""
+      },
+      {
+        "id": "Dh2NEVmzjIE",
+        "title": "Oshi no Ko x Genshin Anime Opening \"IDOL\"",
+        "link": "https://www.youtube.com/watch?v=Dh2NEVmzjIE",
+        "author": "genshashin",
+        "published": "2023-12-29 22:30 UTC",
+        "published_at": 1703889059,
+        "summary": ""
       }
     ],
     "Sword of Coming": [
-      {
-        "id": "drlWmtUrvaw",
-        "title": "Sword of Coming Live-Action PV Breakdown: Is This the PEAK of Adaptations?! 🔥⚔️ ",
-        "link": "https://www.youtube.com/watch?v=drlWmtUrvaw",
-        "author": "Hey!Drama",
-        "published": "2026-11-29 13:02 UTC",
-        "published_at": 1795957338,
-        "summary": ""
-      },
       {
         "id": "vxIelIWa04I",
         "title": "Why Is This Chinese Anime Moving Like That?! | Sword of Coming 1-10",
@@ -10959,15 +10941,6 @@
     ],
     "One Piece": [
       {
-        "id": "Eg_rkvpSGVQ",
-        "title": "SUN GOD USOPP VS IMU!! HYBRID LOKI IS BACK!!  | ONE PIECE CHAPTER 1203 SPOILERS (OP 1203)",
-        "link": "https://www.youtube.com/watch?v=Eg_rkvpSGVQ",
-        "author": "KaiyoBreeze",
-        "published": "2026-12-25 12:21 UTC",
-        "published_at": 1798201263,
-        "summary": ""
-      },
-      {
         "id": "RWeFqMx61Lw",
         "title": "BROOK’S TRUE IDENTITY SHOCKED EVERYONE! IMU IS COOKED! HE'S KEY TO SAVE LUFFY FROM NIKA - ONE PIECE",
         "link": "https://www.youtube.com/watch?v=RWeFqMx61Lw",
@@ -11942,15 +11915,6 @@
     ],
     "Omniscient Reader": [
       {
-        "id": "vbQgrpO7R4U",
-        "title": "JUNGHYEOK'S FINAL STAND | Omniscient Reader 306 - 308 Reaction",
-        "link": "https://www.youtube.com/watch?v=vbQgrpO7R4U",
-        "author": "Donte's Library",
-        "published": "2026-08-29 12:21 UTC",
-        "published_at": 1788006069,
-        "summary": ""
-      },
-      {
         "id": "890lhqg093c",
         "title": "The Meaning of 49% and 51% in ORV Fandom | Omniscient Reader's Viewpoint",
         "link": "https://www.youtube.com/watch?v=890lhqg093c",
@@ -12825,15 +12789,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "o4IvwHmc8F0",
-        "title": "Harry Potter: The Official Series Podcast | Episode 1, “The Boy Who Lived” | HBO Max",
-        "link": "https://www.youtube.com/watch?v=o4IvwHmc8F0",
-        "author": "Harry Potter",
-        "published": "2026-12-25 12:21 UTC",
-        "published_at": 1798201273,
-        "summary": ""
-      },
       {
         "id": "DCwfsk0uOyo",
         "title": "\"Harry Potter\" Cast: The Puppy Interview",
@@ -13854,15 +13809,6 @@
     ],
     "Marvel": [
       {
-        "id": "oK56StIk5kg",
-        "title": "I Ranked Every MCU Movie",
-        "link": "https://www.youtube.com/watch?v=oK56StIk5kg",
-        "author": "Another Nick ",
-        "published": "2026-12-21 12:21 UTC",
-        "published_at": 1797855679,
-        "summary": ""
-      },
-      {
         "id": "SJJaiyBbuRI",
         "title": "THOR 5: VALHALLA – Fan Made Concept Trailer (2027) | Chris Hemsworth, Tom Hiddleston | Concept",
         "link": "https://www.youtube.com/watch?v=SJJaiyBbuRI",
@@ -14720,15 +14666,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "N2XWa2gx5oY",
-        "title": "Magic Academy's Genius Blinker React to Baek Yuseol |¦ Part 3/?? |¦| GL2 |¦| REMAKE |¦| 2x Speed ¦|",
-        "link": "https://www.youtube.com/watch?v=N2XWa2gx5oY",
-        "author": "×Maidenless Extra×",
-        "published": "2026-07-29 12:40 UTC",
-        "published_at": 1785328849,
-        "summary": ""
-      },
-      {
         "id": "2t0UmYzaZP8",
         "title": "Magic Academy's Genius Blinker Chapter - 100 ✨",
         "link": "https://www.youtube.com/watch?v=2t0UmYzaZP8",
@@ -15427,10 +15364,10 @@
     "Wuthering Waves": 1798585297.4566746,
     "Doraemon": 1798585312.9303901,
     "Ben 10": 1798585328.4553554,
-    "Pokémon": 1798583455.5769396,
-    "Tensura": 1798583457.8956313,
-    "Oshi no Ko": 1798583460.0995593,
-    "Sword of Coming": 1798583463.6023445
+    "Pokémon": 1798585856.1812513,
+    "Tensura": 1798585861.5644524,
+    "Oshi no Ko": 1798585866.4431682,
+    "Sword of Coming": 1798585868.785654
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 0
 }
