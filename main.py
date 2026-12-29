@@ -53,9 +53,9 @@ session.headers.update({
     "Accept": "application/json",
 })
 DEFAULT_INSTANCES = [
-    "https://invidious.nerdvpn.de",
     "https://yt.chocolatemoo53.com",
     "https://invidious.tiekoetter.com",
+    "https://invidious.nerdvpn.de",
 ]
 
 
@@ -120,7 +120,7 @@ def search_page(keyword, page, instances, start_index=0):
                 response = session.get(
                     f"{base}/api/v1/search",
                     params={"q": keyword, "type": "video", "page": page},
-                    timeout=25,
+                    timeout=float(SETTINGS.get("invidious_request_timeout_seconds", 7)),
                 )
                 log(f"[SEARCH API] page={page} {base}: HTTP {response.status_code}")
                 response.raise_for_status()
@@ -260,6 +260,7 @@ def main():
     window_minutes = max(1, int(SETTINGS.get("delivery_window_minutes", 10)))
     refill_threshold = max(0, int(SETTINGS.get("queue_refill_threshold", 10)))
     discovery_interval = max(1, int(SETTINGS.get("queue_discovery_interval_minutes", 30)))
+    discovery_batch_size = max(1, int(SETTINGS.get("discovery_keywords_per_run", 4)))
     now = time.time()
 
     legacy = [
@@ -279,13 +280,9 @@ def main():
         timestamps_by_keyword[key] = sorted(set(existing + legacy))
 
     log("=== YouTube Keyword -> Discord ===")
-    log("[SOURCE] Paginated Invidious Search API with persistent per-keyword queues")
+    log("[MODE] Delivery-first; rotating bounded discovery")
     log(f"[CONFIG] enabled keywords={len(keywords)}; tracked_delivered_ids={len(seen)}")
-    log(
-        f"[QUEUE SETTINGS] refill_threshold={refill_threshold}; "
-        f"discovery_interval={discovery_interval}m; "
-        f"max_queue_items_per_keyword={max(1, int(SETTINGS.get('max_queue_items_per_keyword', 200)))}"
-    )
+    log(f"[DISCOVERY] batch_size={discovery_batch_size}; page_limit={max(1, int(SETTINGS.get('max_search_pages_per_keyword', 3)))}")
     if not keywords:
         log("[CONFIG ERROR] No enabled keywords.")
         return
@@ -293,20 +290,16 @@ def main():
     start_index = int(STATE.get("next_keyword_index", 0)) % len(keywords)
     ordered_keywords = keywords[start_index:] + keywords[:start_index]
     counters = {
-        "pages_fetched": 0,
-        "candidates_scanned": 0,
-        "duplicates": 0,
-        "filtered": 0,
-        "search_errors": 0,
-        "delivery_errors": 0,
-        "missing": 0,
-        "keyword_index": 0,
+        "pages_fetched": 0, "candidates_scanned": 0, "duplicates": 0,
+        "filtered": 0, "search_errors": 0, "delivery_errors": 0,
+        "missing": 0, "keyword_index": 0,
     }
     sent = 0
+    active = []
 
+    # Phase 1: sanitize every queue and deliver eligible items before doing any network discovery.
     for index, item in enumerate(ordered_keywords):
         keyword = item["keyword"].strip()
-        counters["keyword_index"] = start_index + index
         secret_name = (item.get("webhook_secret") or "").strip()
         webhook = os.environ.get(secret_name, "").strip() if secret_name else ""
         queue = queues_by_keyword.setdefault(keyword, [])
@@ -314,9 +307,7 @@ def main():
             queue = []
             queues_by_keyword[keyword] = queue
 
-        # Sanitize restored queue state and remove IDs already delivered.
-        clean_queue = []
-        queued_ids = set()
+        clean_queue, queued_ids = [], set()
         for entry in queue:
             if not isinstance(entry, dict) or not entry.get("id"):
                 continue
@@ -326,31 +317,13 @@ def main():
             clean_queue.append(entry)
             queued_ids.add(video_id)
         queue[:] = clean_queue
+        active.append((item, keyword, webhook, queue, queued_ids))
 
         log(f"[KEYWORD] {keyword}: pending_queue={len(queue)}")
         if not webhook and not SETTINGS.get("dry_run", False):
             counters["missing"] += 1
             log(f"[SKIP] {keyword}: webhook secret {secret_name!r} is missing or empty; queue preserved.")
             continue
-
-        last_discovery = float(last_discovered_at.get(keyword, 0) or 0)
-        low_queue_interval = max(1, int(SETTINGS.get("queue_low_refresh_interval_minutes", 20)))
-        discovery_due = (
-            not last_discovery
-            or now - last_discovery >= discovery_interval * 60
-            or (len(queue) <= refill_threshold and now - last_discovery >= low_queue_interval * 60)
-        )
-        if discovery_due:
-            log(f"[DISCOVERY] {keyword}: refresh due; current queue size={len(queue)}")
-            try:
-                discover_for_keyword(item, keyword, instances, queue, queued_ids, counters)
-                last_discovered_at[keyword] = now
-            except Exception as exc:
-                counters["search_errors"] += 1
-                log(f"[DISCOVERY ERROR] {keyword}: {exc}")
-        else:
-            log(f"[DISCOVERY] {keyword}: not due; keeping {len(queue)} queued videos.")
-
         if SETTINGS.get("dry_run", False):
             if queue:
                 log(f"[DRY RUN] {keyword}: next video would be {queue[0]['title'][:120]}")
@@ -359,27 +332,58 @@ def main():
         used = len(timestamps_by_keyword.get(keyword, []))
         slots = max(0, max_per_keyword - used)
         if not queue:
-            log(f"[QUEUE EMPTY] {keyword}: no eligible videos currently queued.")
+            log(f"[QUEUE EMPTY] {keyword}: no queued video ready.")
             continue
-        if slots == 0:
-            log(f"[RATE LIMIT] {keyword}: delivery window full; {len(queue)} videos remain queued.")
+        if slots <= 0:
+            log(f"[RATE LIMIT] {keyword}: window full; {len(queue)} videos remain queued.")
             continue
 
-        # One queue item is acknowledged only after Discord accepts the message.
-        entry = queue[0]
         try:
-            send(webhook, keyword, entry)
+            send(webhook, keyword, queue[0])
+            entry = queue.pop(0)
             sent += 1
             timestamps_by_keyword.setdefault(keyword, []).append(time.time())
-            queue.pop(0)
             seen.add(entry["id"])
             seen_order.append(entry["id"])
             log(f"[SENT] keyword={keyword}: {entry['title'][:120]}; remaining_queue={len(queue)}")
         except Exception as exc:
             counters["delivery_errors"] += 1
-            log(f"[DELIVERY ERROR] keyword={keyword}: {exc}; item retained at queue head for retry.")
+            log(f"[DELIVERY ERROR] keyword={keyword}: {exc}; item retained at queue head.")
+        time.sleep(float(SETTINGS.get("request_delay_seconds", 0.2)))
 
-        time.sleep(float(SETTINGS.get("request_delay_seconds", 0.5)))
+    # Phase 2: refresh only a rotating batch. A slow public search endpoint can no longer
+    # prevent already-queued videos from being delivered during this run.
+    eligible_for_discovery = []
+    for item, keyword, webhook, queue, queued_ids in active:
+        if not webhook and not SETTINGS.get("dry_run", False):
+            continue
+        last_discovery = float(last_discovered_at.get(keyword, 0) or 0)
+        low_interval = max(1, int(SETTINGS.get("queue_low_refresh_interval_minutes", 20)))
+        due = (
+            not last_discovery
+            or now - last_discovery >= discovery_interval * 60
+            or (len(queue) <= refill_threshold and now - last_discovery >= low_interval * 60)
+        )
+        if due:
+            eligible_for_discovery.append((item, keyword, queue, queued_ids))
+
+    if eligible_for_discovery:
+        cursor = int(QUEUE_STATE.get("next_discovery_index", 0)) % len(eligible_for_discovery)
+        rotated = eligible_for_discovery[cursor:] + eligible_for_discovery[:cursor]
+        batch = rotated[:discovery_batch_size]
+        log(f"[DISCOVERY PLAN] due={len(eligible_for_discovery)}; selected={len(batch)}; cursor={cursor}")
+        for item, keyword, queue, queued_ids in batch:
+            counters["keyword_index"] = keywords.index(item)
+            log(f"[DISCOVERY] {keyword}: starting bounded refresh; queue_size={len(queue)}")
+            try:
+                discover_for_keyword(item, keyword, instances, queue, queued_ids, counters)
+                last_discovered_at[keyword] = time.time()
+            except Exception as exc:
+                counters["search_errors"] += 1
+                log(f"[DISCOVERY ERROR] {keyword}: {exc}")
+        QUEUE_STATE["next_discovery_index"] = (cursor + len(batch)) % max(1, len(eligible_for_discovery))
+    else:
+        log("[DISCOVERY PLAN] No keyword refresh is due.")
 
     STATE["seen"] = seen_order[-20000:]
     STATE["delivery_timestamps_by_keyword"] = {
@@ -396,32 +400,25 @@ def main():
 
     log("=== Summary ===")
     log(f"Keywords checked: {len(keywords)}")
-    log(f"Search pages fetched: {counters['pages_fetched']}")
+    log(f"Discovery pages fetched: {counters['pages_fetched']}")
     log(f"Candidates scanned: {counters['candidates_scanned']}")
-    log(f"Duplicates skipped (delivered or already queued): {counters['duplicates']}")
+    log(f"Duplicates skipped: {counters['duplicates']}")
     log(f"Filtered: {counters['filtered']}")
     log(f"Keywords skipped (missing webhook): {counters['missing']}")
     log(f"Messages sent this run: {sent}")
     for item in keywords:
         key = item["keyword"].strip()
-        log(
-            f"Queue [{key}]: {len(queues_by_keyword.get(key, []))} pending; "
-            f"rolling-window usage={len(timestamps_by_keyword.get(key, []))}/{max_per_keyword}"
-        )
-    log(f"Search warnings (failed keyword pages): {counters['search_errors']}")
+        log(f"Queue [{key}]: {len(queues_by_keyword.get(key, []))} pending")
+    log(f"Search warnings: {counters['search_errors']}")
     log(f"Delivery errors: {counters['delivery_errors']}")
-    log(f"Tracked delivered video IDs: {len(STATE['seen'])}")
 
     if counters["delivery_errors"]:
-        log("[RESULT] FAILED: one or more Discord deliveries failed; failed queue items were retained.")
+        log("[RESULT] FAILED: one or more Discord deliveries failed; failed items remain queued.")
         raise SystemExit(1)
     if counters["search_errors"] and counters["pages_fetched"] == 0:
-        log("[RESULT] FAILED: every attempted keyword search failed; existing queues were preserved.")
+        log("[RESULT] FAILED: all discovery attempts failed; existing queues were still processed.")
         raise SystemExit(1)
-    if counters["search_errors"]:
-        log("[RESULT] COMPLETED WITH WARNINGS: some keyword searches failed, but available queues were processed.")
-    else:
-        log("[RESULT] SUCCESS: feed queues processed without errors.")
+    log("[RESULT] COMPLETED" + (" WITH WARNINGS" if counters["search_errors"] else " SUCCESS"))
 
 
 if __name__ == "__main__":
