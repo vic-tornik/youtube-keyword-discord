@@ -9,7 +9,11 @@
     "invidious_retry_backoff_seconds": 2,
     "state_file": "data/seen.json",
     "dry_run": false,
-    "max_videos_per_keyword_per_window": 1
+    "max_videos_per_keyword_per_window": 1,
+    "queue_file": "data/queues.json",
+    "queue_refill_threshold": 10,
+    "queue_discovery_interval_minutes": 30,
+    "max_queue_items_per_keyword": 200
   },
   "keywords": [
     {
