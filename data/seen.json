@@ -126,7 +126,11 @@
     "9lYZ3Qgzqh4",
     "JQ-sqcgnyuE",
     "3Lv8tsXrvyA",
-    "8hny-xo7ESk"
+    "8hny-xo7ESk",
+    "ZVGIHnMZSKg",
+    "wff3ys975_A",
+    "nGcP2Szd_gg",
+    "-jCecB4LfKA"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
@@ -165,10 +169,18 @@
     "Ben 10": [
       1798549265.0301793
     ],
-    "Pokémon": [],
-    "Tensura": [],
-    "Oshi no Ko": [],
-    "Sword of Coming": []
+    "Pokémon": [
+      1798549841.913406
+    ],
+    "Tensura": [
+      1798549842.3527503
+    ],
+    "Oshi no Ko": [
+      1798549843.4024715
+    ],
+    "Sword of Coming": [
+      1798549843.8300397
+    ]
   },
-  "next_keyword_index": 9
+  "next_keyword_index": 10
 }

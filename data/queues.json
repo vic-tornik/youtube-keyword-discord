@@ -2950,15 +2950,6 @@
     ],
     "Pokémon": [
       {
-        "id": "ZVGIHnMZSKg",
-        "title": "Pokémon Battle Pedia: Leon Vs Clemont",
-        "link": "https://www.youtube.com/watch?v=ZVGIHnMZSKg",
-        "author": "BroGamerChannel",
-        "published": "2026-12-29 12:01 UTC",
-        "published_at": 1798545679,
-        "summary": ""
-      },
-      {
         "id": "6PXRJdJPy8c",
         "title": "Pokémon Boundless Black 2: Unova United | Official Trailer (January 2027) DISCORD OUT NOW!",
         "link": "https://www.youtube.com/watch?v=6PXRJdJPy8c",
@@ -3446,15 +3437,6 @@
       }
     ],
     "Tensura": [
-      {
-        "id": "wff3ys975_A",
-        "title": "PRIMORDIAL ANGEL vs INSECTOID QUEEN! 😱 DEENO vs APITO | Tensura Vol 16 CH 5",
-        "link": "https://www.youtube.com/watch?v=wff3ys975_A",
-        "author": "LuckyYT Anime",
-        "published": "2026-12-29 02:01 UTC",
-        "published_at": 1798509702,
-        "summary": ""
-      },
       {
         "id": "0AcP9pGRk9w",
         "title": "PAIN LORD ULTIMA VS FIST SAINT DAMRADA! | Slime Reincarnation | Tensura LN Ep 62",
@@ -3962,15 +3944,6 @@
     ],
     "Oshi no Ko": [
       {
-        "id": "nGcP2Szd_gg",
-        "title": "Bのリベンジ",
-        "link": "https://www.youtube.com/watch?v=nGcP2Szd_gg",
-        "author": "B小町 ルビー（CV：伊駒ゆりえ）、有馬かな（CV：潘めぐみ）、MEMちょ（CV：大久保瑠美） - Topic",
-        "published": "2026-12-29 13:01 UTC",
-        "published_at": 1798549312,
-        "summary": ""
-      },
-      {
         "id": "sxPaZwrO5Ks",
         "title": "【推しの子】MERRY CHRISTMAS 2026【アクア＆ルビー】",
         "link": "https://www.youtube.com/watch?v=sxPaZwrO5Ks",
@@ -4440,15 +4413,6 @@
       }
     ],
     "Sword of Coming": [
-      {
-        "id": "-jCecB4LfKA",
-        "title": "万里游",
-        "link": "https://www.youtube.com/watch?v=-jCecB4LfKA",
-        "author": "Mao Buyi - Topic",
-        "published": "2026-12-29 13:02 UTC",
-        "published_at": 1798549330,
-        "summary": ""
-      },
       {
         "id": "8BBfjkhrvVQ",
         "title": "Sword and Sorcery: A Morgan Rice Fantasy… by Morgan Rice · Audiobook preview",
@@ -7054,10 +7018,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798546865.7656634,
-    "Omniscient Reader": 1798546869.354365,
-    "Harry Potter": 1798546873.598503,
-    "Marvel": 1798546879.2840502,
+    "One Piece": 1798549860.270512,
+    "Omniscient Reader": 1798549875.5813663,
+    "Harry Potter": 1798549891.3134692,
+    "Marvel": 1798549906.9392436,
     "Academy Genius Blinker": 1798548050.6481304,
     "Reverend Insanity": 1798548055.6814501,
     "Lord of the Mysteries": 1798548059.6639974,
@@ -7071,5 +7035,5 @@
     "Oshi no Ko": 1798549321.8384454,
     "Sword of Coming": 1798549339.0119884
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
