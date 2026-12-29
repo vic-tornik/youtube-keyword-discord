@@ -110,7 +110,11 @@
     "pQPmQ7clNZ4",
     "V6fvGgtFD18",
     "58mb2hucJE8",
-    "SXgXi076Q2g"
+    "SXgXi076Q2g",
+    "JGL2obAjV9I",
+    "KwXAkq9cW50",
+    "PfZoOGRtIZk",
+    "5YrTyrrQ9G0"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
@@ -125,10 +129,18 @@
     "Marvel": [
       1798548046.845679
     ],
-    "Academy Genius Blinker": [],
-    "Reverend Insanity": [],
-    "Lord of the Mysteries": [],
-    "Roblox": [],
+    "Academy Genius Blinker": [
+      1798548643.5405416
+    ],
+    "Reverend Insanity": [
+      1798548644.3764029
+    ],
+    "Lord of the Mysteries": [
+      1798548645.1766844
+    ],
+    "Roblox": [
+      1798548643.048548
+    ],
     "Minecraft": [],
     "Wuthering Waves": [],
     "Doraemon": [],
@@ -138,5 +150,5 @@
     "Oshi no Ko": [],
     "Sword of Coming": []
   },
-  "next_keyword_index": 7
+  "next_keyword_index": 8
 }
