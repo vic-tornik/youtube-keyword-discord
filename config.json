@@ -13,7 +13,8 @@
     "queue_file": "data/queues.json",
     "queue_refill_threshold": 10,
     "queue_discovery_interval_minutes": 30,
-    "max_queue_items_per_keyword": 200
+    "max_queue_items_per_keyword": 200,
+    "queue_low_refresh_interval_minutes": 20
   },
   "keywords": [
     {
