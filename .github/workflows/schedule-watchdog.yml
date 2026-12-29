@@ -96,9 +96,20 @@ jobs:
               try:
                   with urllib.request.urlopen(alert, timeout=15) as response:
                       print(f"Watchdog alert sent (HTTP {response.status}).")
-              except urllib.error.HTTPError as exc:
-                  print(f"Discord alert failed with HTTP {exc.code}.", file=sys.stderr)
-                  sys.exit(1)
+          except urllib.error.HTTPError as exc:
+              # Discord's JSON error explains the rejection without exposing the webhook URL.
+              try:
+                  error_body = exc.read(2048).decode("utf-8", errors="replace")
+              except Exception:
+                  error_body = ""
+              print(f"Discord alert failed with HTTP {exc.code}.", file=sys.stderr)
+              if error_body:
+                  try:
+                      error_payload = json.loads(error_body)
+                      print("Discord response: " + json.dumps(error_payload, ensure_ascii=False), file=sys.stderr)
+                  except json.JSONDecodeError:
+                      print("Discord response body: " + error_body[:500], file=sys.stderr)
+              sys.exit(1)
           else:
               print(f"Schedule healthy. {details}")
           PY
