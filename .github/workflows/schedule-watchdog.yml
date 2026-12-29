@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  actions: read
+  actions: write
 
 concurrency:
   group: youtube-schedule-watchdog
@@ -78,6 +78,76 @@ jobs:
               reason = "No scheduled relay run exists for the main branch."
 
           if reason:
+              # Recover a missed schedule automatically, but avoid dispatching
+              # another relay while a recent manual/recovery relay is underway.
+              dispatch_api = f"https://api.github.com/repos/{repo}/actions/workflows/youtube-relay.yml/dispatches"
+              recent_api = f"https://api.github.com/repos/{repo}/actions/workflows/youtube-relay.yml/runs?branch=main&per_page=20"
+              recent_request = urllib.request.Request(
+                  recent_api,
+                  headers={
+                      "Accept": "application/vnd.github+json",
+                      "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(recent_request, timeout=15) as response:
+                      recent_runs = json.load(response).get("workflow_runs", [])
+              except Exception as exc:
+                  print(f"Could not inspect recent relay runs before recovery: {exc}", file=sys.stderr)
+                  sys.exit(1)
+
+              active_relay = any(
+                  run.get("status") in ("queued", "in_progress")
+                  for run in recent_runs
+                  if run.get("event") in ("schedule", "workflow_dispatch")
+              )
+              latest_recovery = max(
+                  (
+                      run for run in recent_runs
+                      if run.get("event") == "workflow_dispatch"
+                  ),
+                  key=lambda run: run.get("created_at", ""),
+                  default=None,
+              )
+              recovery_recent = False
+              if latest_recovery and runs:
+                  recovery_created = datetime.fromisoformat(
+                      latest_recovery["created_at"].replace("Z", "+00:00")
+                  )
+                  scheduled_created = datetime.fromisoformat(
+                      latest["created_at"].replace("Z", "+00:00")
+                  )
+                  recovery_recent = (
+                      recovery_created > scheduled_created
+                      and (now - recovery_created).total_seconds() < 25 * 60
+                  )
+
+              if not active_relay and not recovery_recent:
+                  dispatch_body = json.dumps({"ref": "main"}).encode("utf-8")
+                  dispatch_request = urllib.request.Request(
+                      dispatch_api,
+                      data=dispatch_body,
+                      headers={
+                          "Accept": "application/vnd.github+json",
+                          "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                          "X-GitHub-Api-Version": "2022-11-28",
+                          "Content-Type": "application/json",
+                      },
+                      method="POST",
+                  )
+                  try:
+                      with urllib.request.urlopen(dispatch_request, timeout=15) as response:
+                          print(f"Automatic relay recovery dispatched (HTTP {response.status}).")
+                          reason += " Automatic recovery run dispatched."
+                  except Exception as exc:
+                      print(f"Automatic relay recovery dispatch failed: {exc}", file=sys.stderr)
+                      reason += " Automatic recovery dispatch failed."
+              elif active_relay:
+                  print("Recovery suppressed: a relay run is already queued or in progress.")
+              else:
+                  print("Recovery suppressed: a recent recovery/manual relay was already dispatched.")
+
               webhook = os.environ.get("ALERT_WEBHOOK", "")
               if not webhook:
                   print(f"ALERT WEBHOOK MISSING: {reason}\n{details}")
