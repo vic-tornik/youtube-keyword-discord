@@ -106,13 +106,25 @@
     "ibPUto2oGno",
     "4C-prXM102I",
     "zAdULpiSl4U",
-    "qfp8ZMglYvQ"
+    "qfp8ZMglYvQ",
+    "pQPmQ7clNZ4",
+    "V6fvGgtFD18",
+    "58mb2hucJE8",
+    "SXgXi076Q2g"
   ],
   "delivery_timestamps_by_keyword": {
-    "One Piece": [],
-    "Omniscient Reader": [],
-    "Harry Potter": [],
-    "Marvel": [],
+    "One Piece": [
+      1798548045.6499674
+    ],
+    "Omniscient Reader": [
+      1798548046.1479077
+    ],
+    "Harry Potter": [
+      1798548046.4800463
+    ],
+    "Marvel": [
+      1798548046.845679
+    ],
     "Academy Genius Blinker": [],
     "Reverend Insanity": [],
     "Lord of the Mysteries": [],
@@ -126,5 +138,5 @@
     "Oshi no Ko": [],
     "Sword of Coming": []
   },
-  "next_keyword_index": 6
+  "next_keyword_index": 7
 }
