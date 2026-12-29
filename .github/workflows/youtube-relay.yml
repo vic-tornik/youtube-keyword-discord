@@ -14,6 +14,7 @@ jobs:
   relay:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     env:
       ONE_PIECE_DISCORD_WEBHOOK: ${{ secrets.ONE_PIECE_DISCORD_WEBHOOK }}
       OMNISCIENT_READER_DISCORD_WEBHOOK: ${{ secrets.OMNISCIENT_READER_DISCORD_WEBHOOK }}
@@ -49,7 +50,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/seen.json
+          git add data/seen.json data/queues.json
           git diff --cached --quiet || git commit -m 'Update YouTube delivery history'
           git push
       - name: Send failure alert to Discord
@@ -67,11 +68,11 @@ jobs:
 
           webhook = os.environ["FEED_ALERTS_DISCORD_WEBHOOK"]
           message = (
-              "⚠️ **YouTube Keyword Relay failed**\\n"
-              f"Run: #{os.environ['RUN_NUMBER']}\\n"
-              f"Event: {os.environ['WORKFLOW_EVENT']}\\n"
-              f"Branch: {os.environ['BRANCH_NAME']}\\n"
-              f"Details: {os.environ['RUN_URL']}\\n"
+              "⚠️ **YouTube Keyword Relay failed**\n"
+              f"Run: #{os.environ['RUN_NUMBER']}\n"
+              f"Event: {os.environ['WORKFLOW_EVENT']}\n"
+              f"Branch: {os.environ['BRANCH_NAME']}\n"
+              f"Details: {os.environ['RUN_URL']}\n"
               "Check the failed step in GitHub Actions."
           )
           payload = json.dumps({"content": message}).encode("utf-8")
