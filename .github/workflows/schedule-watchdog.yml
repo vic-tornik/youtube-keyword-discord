@@ -1,0 +1,104 @@
+name: External Schedule Watchdog
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+
+concurrency:
+  group: youtube-schedule-watchdog
+  cancel-in-progress: true
+
+jobs:
+  check-schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check latest scheduled relay run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERT_WEBHOOK: ${{ secrets.FEED_ALERTS_DISCORD_WEBHOOK }}
+          REPOSITORY: ${{ github.repository }}
+          WATCHDOG_WORKFLOW: youtube-relay.yml
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import sys
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+          from datetime import datetime, timezone
+
+          repo = os.environ["REPOSITORY"]
+          workflow = urllib.parse.quote(os.environ["WATCHDOG_WORKFLOW"], safe="")
+          api = f"https://api.github.com/repos/{repo}/actions/workflows/{workflow}/runs?branch=main&event=schedule&per_page=10"
+          request = urllib.request.Request(
+              api,
+              headers={
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                  "X-GitHub-Api-Version": "2022-11-28",
+              },
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  payload = json.load(response)
+          except Exception as exc:
+              print(f"Watchdog could not query GitHub Actions: {exc}", file=sys.stderr)
+              sys.exit(1)
+
+          runs = payload.get("workflow_runs", [])
+          now = datetime.now(timezone.utc)
+          threshold_minutes = 25
+          reason = None
+          details = "No scheduled relay run was found."
+
+          if runs:
+              latest = max(runs, key=lambda item: item.get("created_at", ""))
+              created = datetime.fromisoformat(latest["created_at"].replace("Z", "+00:00"))
+              age_minutes = (now - created).total_seconds() / 60
+              status = latest.get("status", "unknown")
+              conclusion = latest.get("conclusion")
+              details = (
+                  f"Latest scheduled run: #{latest.get('run_number')}\n"
+                  f"Created: {latest['created_at']}\n"
+                  f"Status: {status}; conclusion: {conclusion or 'pending'}\n"
+                  f"Age: {age_minutes:.1f} minutes"
+              )
+
+              if age_minutes > threshold_minutes:
+                  if status in ("queued", "in_progress"):
+                      reason = "Scheduled relay run appears stuck."
+                  else:
+                      reason = "No recent scheduled relay run; the schedule may have been delayed or skipped."
+
+          else:
+              reason = "No scheduled relay run exists for the main branch."
+
+          if reason:
+              webhook = os.environ.get("ALERT_WEBHOOK", "")
+              if not webhook:
+                  print(f"ALERT WEBHOOK MISSING: {reason}\n{details}")
+                  sys.exit(1)
+              message = (
+                  f"🚨 **YouTube feed schedule watchdog**\n{reason}\n{details}\n"
+                  f"Actions: https://github.com/{repo}/actions"
+              )
+              body = json.dumps({"content": message}).encode("utf-8")
+              alert = urllib.request.Request(
+                  webhook,
+                  data=body,
+                  headers={"Content-Type": "application/json"},
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(alert, timeout=15) as response:
+                      print(f"Watchdog alert sent (HTTP {response.status}).")
+              except urllib.error.HTTPError as exc:
+                  print(f"Discord alert failed with HTTP {exc.code}.", file=sys.stderr)
+                  sys.exit(1)
+          else:
+              print(f"Schedule healthy. {details}")
+          PY
