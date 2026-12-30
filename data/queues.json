@@ -3793,6 +3793,15 @@
         "published": "2026-12-30 03:31 UTC",
         "published_at": 1798601469,
         "summary": ""
+      },
+      {
+        "id": "_pRUYV11o0E",
+        "title": "SHAVE THE GIANT’S HEAD IN ROBLOX!",
+        "link": "https://www.youtube.com/watch?v=_pRUYV11o0E",
+        "author": "MoreBlox",
+        "published": "2026-12-29 13:11 UTC",
+        "published_at": 1798549910,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -5274,15 +5283,6 @@
       }
     ],
     "Wuthering Waves": [
-      {
-        "id": "Mg-XMwvgn5g",
-        "title": "Wuthering Waves Special Record | Commitment to Tomorrow",
-        "link": "https://www.youtube.com/watch?v=Mg-XMwvgn5g",
-        "author": "Wuthering Waves",
-        "published": "2026-12-15 12:50 UTC",
-        "published_at": 1797339050,
-        "summary": ""
-      },
       {
         "id": "k2PUm5v-BxQ",
         "title": "How I've Got Almost EVERY CHARACTER As A F2P In Wuthering Waves",
@@ -18686,10 +18686,10 @@
     "Omniscient Reader": 1798622446.8734984,
     "Harry Potter": 1798622448.9198873,
     "Marvel": 1798622450.9299052,
-    "Academy Genius Blinker": 1798620666.5324802,
-    "Reverend Insanity": 1798620681.7787693,
-    "Lord of the Mysteries": 1798620697.0365248,
-    "Roblox": 1798620712.0441957,
+    "Academy Genius Blinker": 1798623065.1194859,
+    "Reverend Insanity": 1798623066.7023463,
+    "Lord of the Mysteries": 1798623068.6318448,
+    "Roblox": 1798623071.5614963,
     "Minecraft": 1798621307.4424005,
     "Wuthering Waves": 1798621322.4413831,
     "Doraemon": 1798621337.4489768,
@@ -18699,5 +18699,5 @@
     "Oshi no Ko": 1798621855.8367262,
     "Sword of Coming": 1798621857.9461281
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
