@@ -142,8 +142,27 @@
       "keyword": "Short Drama",
       "enabled": true,
       "webhook_secret": "SHORT_DRAMA_DISCORD_WEBHOOK",
-      "include_terms": [],
-      "exclude_terms": []
+      "include_terms": [
+        "manhwa",
+        "manga",
+        "webtoon",
+        "comic",
+        "recap",
+        "dub"
+      ],
+      "exclude_terms": [
+        "live action",
+        "short drama episode",
+        "chinese mini drama",
+        "korean mini drama"
+      ],
+      "search_terms": [
+        "manhwa recap",
+        "manga recap",
+        "webtoon recap",
+        "manhwa dub",
+        "manga dub"
+      ]
     }
   ]
 }
