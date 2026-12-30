@@ -5901,6 +5901,15 @@
         "published": "2026-12-30 13:31 UTC",
         "published_at": 1798637460,
         "summary": ""
+      },
+      {
+        "id": "47C5scgRxHU",
+        "title": "I Found an ABANDONED HELICOPTER in Minecraft!",
+        "link": "https://www.youtube.com/watch?v=47C5scgRxHU",
+        "author": "Junkeyy",
+        "published": "2026-12-30 15:01 UTC",
+        "published_at": 1798642875,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7316,6 +7325,24 @@
         "published": "2026-10-30 19:20 UTC",
         "published_at": 1793388051,
         "summary": ""
+      },
+      {
+        "id": "XEGWxPmWTYs",
+        "title": "No One Told Me",
+        "link": "https://www.youtube.com/watch?v=XEGWxPmWTYs",
+        "author": "Wuthering Waves - Topic",
+        "published": "2026-12-30 20:01 UTC",
+        "published_at": 1798660880,
+        "summary": ""
+      },
+      {
+        "id": "Yhf9ur3xPQA",
+        "title": "Wuthering Waves EP3.7 — Hsin - \"Ode to Hsin and Moon\"",
+        "link": "https://www.youtube.com/watch?v=Yhf9ur3xPQA",
+        "author": "Wuthering Waves",
+        "published": "2026-09-30 20:01 UTC",
+        "published_at": 1790798480,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -8524,6 +8551,24 @@
         "published": "2026-03-30 19:20 UTC",
         "published_at": 1774898453,
         "summary": ""
+      },
+      {
+        "id": "3SXU6Na6PX0",
+        "title": "doremon new ep in hindi | doraemon new episode | doraemon movie in hindi",
+        "link": "https://www.youtube.com/watch?v=3SXU6Na6PX0",
+        "author": "Islamic_hub 2m",
+        "published": "2026-12-30 02:11 UTC",
+        "published_at": 1798596669,
+        "summary": ""
+      },
+      {
+        "id": "WCVMfdM9g5A",
+        "title": "Doraemon (1979) Opening Theme Song HD",
+        "link": "https://www.youtube.com/watch?v=WCVMfdM9g5A",
+        "author": "Angel Pink",
+        "published": "2021-12-30 20:11 UTC",
+        "published_at": 1640895077,
+        "summary": ""
       }
     ],
     "Ben 10": [
@@ -9686,6 +9731,51 @@
         "author": "SETC",
         "published": "2017-12-30 19:20 UTC",
         "published_at": 1514661656,
+        "summary": ""
+      },
+      {
+        "id": "Xzwd0v-aeaQ",
+        "title": "Ben & Gwen Fight Each Other Over Kevin | Absolute Power: Part 1 | Ben 10: Ultimate Alien",
+        "link": "https://www.youtube.com/watch?v=Xzwd0v-aeaQ",
+        "author": "Ben 10",
+        "published": "2026-10-30 20:11 UTC",
+        "published_at": 1793391093,
+        "summary": ""
+      },
+      {
+        "id": "p7y28wWP57k",
+        "title": "Best of the Omniverse | Ben 10’s Absolute Madness 👾 | Cartoon Network",
+        "link": "https://www.youtube.com/watch?v=p7y28wWP57k",
+        "author": "Ben 10",
+        "published": "2025-12-30 20:11 UTC",
+        "published_at": 1767125493,
+        "summary": ""
+      },
+      {
+        "id": "l8vKEoBQrbY",
+        "title": "THE BEST BEN 10 VILLAINS (Compilation) | Ben 10 Classic | Cartoon Network",
+        "link": "https://www.youtube.com/watch?v=l8vKEoBQrbY",
+        "author": "Ben 10",
+        "published": "2024-12-30 20:11 UTC",
+        "published_at": 1735589493,
+        "summary": ""
+      },
+      {
+        "id": "xxf8SEIUZA4",
+        "title": "Ben 10 | Humungousaur Transformation - NEW ALIEN | This One Goes to 11 | Cartoon Network",
+        "link": "https://www.youtube.com/watch?v=xxf8SEIUZA4",
+        "author": "Ben 10",
+        "published": "2019-12-30 20:11 UTC",
+        "published_at": 1577736693,
+        "summary": ""
+      },
+      {
+        "id": "f7LpIvNaeok",
+        "title": "Classic Ben 10 | Ben 10K | Cartoon Network",
+        "link": "https://www.youtube.com/watch?v=f7LpIvNaeok",
+        "author": "Cartoon Network UK",
+        "published": "2015-12-30 20:11 UTC",
+        "published_at": 1451506293,
         "summary": ""
       }
     ],
@@ -22663,10 +22753,10 @@
     "Reverend Insanity": 1798663278.7410848,
     "Lord of the Mysteries": 1798663294.018091,
     "Roblox": 1798663310.6664457,
-    "Minecraft": 1798660876.691163,
-    "Wuthering Waves": 1798660880.1193395,
-    "Doraemon": 1798661476.9790797,
-    "Ben 10": 1798661492.694374,
+    "Minecraft": 1798663873.476373,
+    "Wuthering Waves": 1798663888.4898565,
+    "Doraemon": 1798663903.499,
+    "Ben 10": 1798663918.5090783,
     "Pokémon": 1798661500.936737,
     "Tensura": 1798661518.9406304,
     "Oshi no Ko": 1798662062.111056,
@@ -22674,5 +22764,5 @@
     "Power Rangers": 1798662068.4168782,
     "Short Drama": 1798662075.4028218
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
