@@ -14359,6 +14359,15 @@
         "published": "2026-12-09 08:01 UTC",
         "published_at": 1796803270,
         "summary": ""
+      },
+      {
+        "id": "Y3ee2WBGvbs",
+        "title": "The Most Legendary Entrances in One Piece",
+        "link": "https://www.youtube.com/watch?v=Y3ee2WBGvbs",
+        "author": "animize",
+        "published": "2026-07-30 08:40 UTC",
+        "published_at": 1785400846,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -16460,6 +16469,51 @@
         "published": "2026-12-19 07:20 UTC",
         "published_at": 1797664851,
         "summary": ""
+      },
+      {
+        "id": "sU8m7lvDlc4",
+        "title": "Harry Potter Episode 1 & 2 Major Hidden Details You Missed 🔥",
+        "link": "https://www.youtube.com/watch?v=sU8m7lvDlc4",
+        "author": "DesiNerd",
+        "published": "2026-12-30 03:40 UTC",
+        "published_at": 1798602053,
+        "summary": ""
+      },
+      {
+        "id": "pfc426ZljSw",
+        "title": "Review Phim: Harry Potter Bản Truyền Hình (2026) | Tập 1+2 | Huyền Thoại Harry Potter Đã Ra Mắt",
+        "link": "https://www.youtube.com/watch?v=pfc426ZljSw",
+        "author": "Lao Công Review",
+        "published": "2026-12-26 08:40 UTC",
+        "published_at": 1798274451,
+        "summary": ""
+      },
+      {
+        "id": "wZ7CnZoxY7U",
+        "title": "Harry Potter and the Sorcerer's Stone (2001) Full Movie in English Review & Facts",
+        "link": "https://www.youtube.com/watch?v=wZ7CnZoxY7U",
+        "author": "Cine E Pals ",
+        "published": "2026-09-30 08:40 UTC",
+        "published_at": 1790757651,
+        "summary": ""
+      },
+      {
+        "id": "Wwc2ak6jf4o",
+        "title": "Every Defence Against the Dark Arts Lesson | Compilation | Harry Potter",
+        "link": "https://www.youtube.com/watch?v=Wwc2ak6jf4o",
+        "author": "Harry Potter",
+        "published": "2026-07-30 08:40 UTC",
+        "published_at": 1785400851,
+        "summary": ""
+      },
+      {
+        "id": "znmw_lOWnaA",
+        "title": "Karkaroff exposes Barty Crouch Jr. | Full Scene | Harry Potter and the Goblet of Fire",
+        "link": "https://www.youtube.com/watch?v=znmw_lOWnaA",
+        "author": "Harry Potter",
+        "published": "2025-12-30 08:40 UTC",
+        "published_at": 1767084051,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -17532,6 +17586,15 @@
         "author": "GermainTheNerd",
         "published": "2025-12-30 07:20 UTC",
         "published_at": 1767079255,
+        "summary": ""
+      },
+      {
+        "id": "y8aMx1nFxxo",
+        "title": "10 Marvel Heroes We're Still Waiting For In The MCU",
+        "link": "https://www.youtube.com/watch?v=y8aMx1nFxxo",
+        "author": "Film Royalty",
+        "published": "2026-12-16 08:40 UTC",
+        "published_at": 1797410458,
         "summary": ""
       }
     ],
@@ -18619,10 +18682,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798620045.9254806,
-    "Omniscient Reader": 1798620048.2928307,
-    "Harry Potter": 1798620052.0296254,
-    "Marvel": 1798620059.1035507,
+    "One Piece": 1798622444.8918667,
+    "Omniscient Reader": 1798622446.8734984,
+    "Harry Potter": 1798622448.9198873,
+    "Marvel": 1798622450.9299052,
     "Academy Genius Blinker": 1798620666.5324802,
     "Reverend Insanity": 1798620681.7787693,
     "Lord of the Mysteries": 1798620697.0365248,
@@ -18636,5 +18699,5 @@
     "Oshi no Ko": 1798621855.8367262,
     "Sword of Coming": 1798621857.9461281
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
