@@ -16042,6 +16042,15 @@
         "published": "2026-10-30 19:41 UTC",
         "published_at": 1793389260,
         "summary": ""
+      },
+      {
+        "id": "S4wGd-0WfjE",
+        "title": "USOPP'S NEW DEADLY AWAKENING CHANGES EVERYTHING! HOW IS BRO BEATING IMU??? 💀✌️💔",
+        "link": "https://www.youtube.com/watch?v=S4wGd-0WfjE",
+        "author": "Anime Balls Deep",
+        "published": "2026-12-27 21:10 UTC",
+        "published_at": 1798405856,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18440,6 +18449,24 @@
         "published": "2026-12-26 19:50 UTC",
         "published_at": 1798314648,
         "summary": ""
+      },
+      {
+        "id": "ST1WuG-K8uA",
+        "title": "The remaining and bigoted fanbase of Harry Potter",
+        "link": "https://www.youtube.com/watch?v=ST1WuG-K8uA",
+        "author": "The Serf Times",
+        "published": "2026-12-29 21:20 UTC",
+        "published_at": 1798579256,
+        "summary": ""
+      },
+      {
+        "id": "H6wmIoyIJ_M",
+        "title": "Harry Potter Episode 1 & 2 Breakdown - Hidden Details, Easter Eggs & Book Changes!",
+        "link": "https://www.youtube.com/watch?v=H6wmIoyIJ_M",
+        "author": "SuperSuper",
+        "published": "2026-12-28 21:20 UTC",
+        "published_at": 1798492855,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -19782,6 +19809,24 @@
         "author": "Marvel Entertainment",
         "published": "2026-06-30 19:50 UTC",
         "published_at": 1782849050,
+        "summary": ""
+      },
+      {
+        "id": "aCYbky1mCrM",
+        "title": "Ranking EVERY MARVEL ITEM In FORTNITE HISTORY From WORST To BEST",
+        "link": "https://www.youtube.com/watch?v=aCYbky1mCrM",
+        "author": "TyluhFryz ",
+        "published": "2026-12-27 21:20 UTC",
+        "published_at": 1798406459,
+        "summary": ""
+      },
+      {
+        "id": "NA0EKTTmvZU",
+        "title": "'Avengers: Doomsday' Cast Answer Burning Questions",
+        "link": "https://www.youtube.com/watch?v=NA0EKTTmvZU",
+        "author": "IMDb",
+        "published": "2026-12-19 21:20 UTC",
+        "published_at": 1797715258,
         "summary": ""
       }
     ],
@@ -22862,10 +22907,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798665055.0691667,
-    "Omniscient Reader": 1798665058.0999458,
-    "Harry Potter": 1798665655.6296356,
-    "Marvel": 1798665658.3454661,
+    "One Piece": 1798668063.5089197,
+    "Omniscient Reader": 1798668067.0595582,
+    "Harry Potter": 1798668072.0964537,
+    "Marvel": 1798668076.4783661,
     "Academy Genius Blinker": 1798665661.6379163,
     "Reverend Insanity": 1798665666.3661056,
     "Lord of the Mysteries": 1798666258.445624,
@@ -22881,5 +22926,5 @@
     "Power Rangers": 1798667514.7063942,
     "Short Drama": 1798667551.0549755
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
