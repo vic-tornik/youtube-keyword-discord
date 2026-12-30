@@ -177,60 +177,68 @@ def send(webhook, keyword, entry):
 def discover_for_keyword(item, keyword, instances, queue, queued_ids, counters):
     max_pages = max(1, int(SETTINGS.get("max_search_pages_per_keyword", 10)))
     max_candidates = max(1, int(SETTINGS.get("max_candidates_per_keyword", max_pages * 20)))
+    search_terms = item.get("search_terms") or [keyword]
+    search_terms = [str(term).strip() for term in search_terms if str(term).strip()]
+    if not search_terms:
+        search_terms = [keyword]
+
     eligible = []
     scanned_ids = set()
     keyword_candidates = keyword_duplicates = keyword_filtered = keyword_pages = 0
 
-    for page in range(1, max_pages + 1):
-        if keyword_candidates >= max_candidates:
-            break
-        try:
-            videos = search_page(
-                keyword,
-                page,
-                instances,
-                (counters["keyword_index"] + page - 1) % max(1, len(instances)),
-            )
-            counters["pages_fetched"] += 1
-            keyword_pages += 1
-        except Exception as exc:
-            counters["search_errors"] += 1
-            log(f"[SEARCH WARNING] {keyword!r} page {page}: {exc}")
-            log(f"[SEARCH WARNING] Stopping pagination for {keyword}; continuing with the next keyword.")
-            break
-
-        if not videos:
-            log(f"[PAGINATION] {keyword}: page {page} empty; stopping")
-            break
-
-        for entry in videos:
+    for search_term in search_terms:
+        for page in range(1, max_pages + 1):
             if keyword_candidates >= max_candidates:
                 break
-            video_id = entry["id"]
-            if video_id in scanned_ids:
-                continue
-            scanned_ids.add(video_id)
-            keyword_candidates += 1
-            counters["candidates_scanned"] += 1
+            try:
+                videos = search_page(
+                    search_term,
+                    page,
+                    instances,
+                    (counters["keyword_index"] + page - 1) % max(1, len(instances)),
+                )
+                counters["pages_fetched"] += 1
+                keyword_pages += 1
+            except Exception as exc:
+                counters["search_errors"] += 1
+                log(f"[SEARCH WARNING] {keyword!r} query {search_term!r} page {page}: {exc}")
+                log(f"[SEARCH WARNING] Stopping this query for {keyword}; continuing with the next query.")
+                break
 
-            if video_id in seen or video_id in queued_ids:
-                keyword_duplicates += 1
-                counters["duplicates"] += 1
-                continue
+            if not videos:
+                log(f"[PAGINATION] {keyword} ({search_term}): page {page} empty; stopping query")
+                break
 
-            searchable_text = (entry["title"] + " " + entry["summary"]).lower()
-            include = item.get("include_terms", [])
-            exclude = item.get("exclude_terms", [])
-            if (
-                (include and not any(str(term).lower() in searchable_text for term in include))
-                or any(str(term).lower() in searchable_text for term in exclude)
-            ):
-                keyword_filtered += 1
-                counters["filtered"] += 1
-                continue
-            eligible.append(entry)
+            for entry in videos:
+                if keyword_candidates >= max_candidates:
+                    break
+                video_id = entry["id"]
+                if video_id in scanned_ids:
+                    continue
+                scanned_ids.add(video_id)
+                keyword_candidates += 1
+                counters["candidates_scanned"] += 1
 
-        time.sleep(float(SETTINGS.get("page_delay_seconds", 1.0)))
+                if video_id in seen or video_id in queued_ids:
+                    keyword_duplicates += 1
+                    counters["duplicates"] += 1
+                    continue
+
+                searchable_text = (entry["title"] + " " + entry["summary"]).lower()
+                include = item.get("include_terms", [])
+                exclude = item.get("exclude_terms", [])
+                if (
+                    (include and not any(str(term).lower() in searchable_text for term in include))
+                    or any(str(term).lower() in searchable_text for term in exclude)
+                ):
+                    keyword_filtered += 1
+                    counters["filtered"] += 1
+                    continue
+                eligible.append(entry)
+
+            time.sleep(float(SETTINGS.get("page_delay_seconds", 1.0)))
+        if keyword_candidates >= max_candidates:
+            break
 
     # New discoveries are sorted newest-first, then appended behind existing
     # pending items so periodic refreshes cannot starve the older backlog.
@@ -241,14 +249,13 @@ def discover_for_keyword(item, keyword, instances, queue, queued_ids, counters):
     queue.extend(additions)
 
     log(
-        f"[DISCOVERY SUMMARY] {keyword}: pages={keyword_pages}; scanned={keyword_candidates}; "
-        f"duplicates={keyword_duplicates}; filtered={keyword_filtered}; "
+        f"[DISCOVERY SUMMARY] {keyword}: queries={len(search_terms)}; pages={keyword_pages}; "
+        f"scanned={keyword_candidates}; duplicates={keyword_duplicates}; filtered={keyword_filtered}; "
         f"newly_queued={len(additions)}; queue_size={len(queue)}"
     )
     if len(eligible) > len(additions):
         log(f"[QUEUE LIMIT] {keyword}: {len(eligible) - len(additions)} new results not queued (queue capacity reached).")
     return keyword_pages
-
 
 def main():
     keywords = [
