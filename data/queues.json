@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "y2U59NIQlkk",
-        "title": "Reverend Insanity Audiobook | Chapter 1741 to 1750 | (Master of Gu / Daoist Gu)",
-        "link": "https://www.youtube.com/watch?v=y2U59NIQlkk",
-        "author": "Audiobooks To Go",
-        "published": "2025-12-29 12:40 UTC",
-        "published_at": 1767012051,
-        "summary": ""
-      },
-      {
         "id": "ypcZ77jqQwA",
         "title": "Reverend Insanity Audiobook chapters 123-175",
         "link": "https://www.youtube.com/watch?v=ypcZ77jqQwA",
@@ -1218,15 +1209,6 @@
       }
     ],
     "Lord of the Mysteries": [
-      {
-        "id": "-Q-3Nd6YdBg",
-        "title": "Lord of the Mysteries | Volume 2 | Chapter 214-300 Condensed | Audiobook [Download]",
-        "link": "https://www.youtube.com/watch?v=-Q-3Nd6YdBg",
-        "author": "elesiie",
-        "published": "2025-12-29 12:40 UTC",
-        "published_at": 1767012059,
-        "summary": ""
-      },
       {
         "id": "fJdEaDNp-MM",
         "title": "Lord of the Mysteries Audiobook | Chapters (211-215)",
@@ -7316,18 +7298,45 @@
         "published": "2026-09-30 20:01 UTC",
         "published_at": 1790798480,
         "summary": ""
+      },
+      {
+        "id": "Q3fs1rJ5ctE",
+        "title": "I Almost Forgot How Strong S6 Qingxiao Was... | ENDSTATE MATRIX | WUTHERING WAVES",
+        "link": "https://www.youtube.com/watch?v=Q3fs1rJ5ctE",
+        "author": "NotHyunnn",
+        "published": "2026-12-30 18:31 UTC",
+        "published_at": 1798655475,
+        "summary": ""
+      },
+      {
+        "id": "QWqnZfU_8tc",
+        "title": "NEW Endstate Matrix 4.0 - 100K Points & Rewards (WORST BUFFS OF ALL TIME?!) | Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=QWqnZfU_8tc",
+        "author": "ItsDaveTV",
+        "published": "2026-12-30 08:31 UTC",
+        "published_at": 1798619475,
+        "summary": ""
+      },
+      {
+        "id": "7hTNwtZNwRg",
+        "title": "Streamers React To WuWa Powercreeping Its Own Intros Again",
+        "link": "https://www.youtube.com/watch?v=7hTNwtZNwRg",
+        "author": "Meme O' Keepers",
+        "published": "2026-12-29 21:31 UTC",
+        "published_at": 1798579875,
+        "summary": ""
+      },
+      {
+        "id": "_BKpViJh50s",
+        "title": "NEW Endstate Matrix 4.0 - 146K Points, 14 S0R1 Teams, 12 Enemy Waves | Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=_BKpViJh50s",
+        "author": "SpolyM",
+        "published": "2026-12-29 21:31 UTC",
+        "published_at": 1798579875,
+        "summary": ""
       }
     ],
     "Doraemon": [
-      {
-        "id": "saKt2mmFtLI",
-        "title": "Doraemon New Episode 08-05-2025 - Episode 01 - Doraemon Cartoon - Doraemon In Hindi - Doraemon Movie",
-        "link": "https://www.youtube.com/watch?v=saKt2mmFtLI",
-        "author": "The Truth Detector",
-        "published": "2025-12-29 12:50 UTC",
-        "published_at": 1767012653,
-        "summary": ""
-      },
       {
         "id": "Dma9-BfBqm4",
         "title": "new episode Doraemon cartoon Hindi Doraemon aur Nobita new 2024 episode 356",
@@ -8537,15 +8546,6 @@
     ],
     "Ben 10": [
       {
-        "id": "_iIUGEOreiw",
-        "title": "Ben 10 - Season 1-2 | Opening Theme (English) (HD)",
-        "link": "https://www.youtube.com/watch?v=_iIUGEOreiw",
-        "author": "Ben10Petya",
-        "published": "2021-12-29 12:50 UTC",
-        "published_at": 1640782257,
-        "summary": ""
-      },
-      {
         "id": "XP9MhS0ppO8",
         "title": "Ben 10 | Incredible Ben 10 Transformation | Hole in 10 | Cartoon Network",
         "link": "https://www.youtube.com/watch?v=XP9MhS0ppO8",
@@ -9732,18 +9732,18 @@
         "published": "2015-12-30 20:11 UTC",
         "published_at": 1451506293,
         "summary": ""
+      },
+      {
+        "id": "AnlFtDSRCss",
+        "title": "Ben 10 GALVAN Mobile Install Tutorial & Download 🔥",
+        "link": "https://www.youtube.com/watch?v=AnlFtDSRCss",
+        "author": "Akhil Unfiltered",
+        "published": "2026-12-30 14:40 UTC",
+        "published_at": 1798641648,
+        "summary": ""
       }
     ],
     "Pokémon": [
-      {
-        "id": "WopeFJ_pI60",
-        "title": "I Caught Pokémon in Real Life",
-        "link": "https://www.youtube.com/watch?v=WopeFJ_pI60",
-        "author": "Nick Kratka",
-        "published": "2026-09-29 13:01 UTC",
-        "published_at": 1790686879,
-        "summary": ""
-      },
       {
         "id": "Nj4CbpVT7jQ",
         "title": "If We Laugh, a Pokémon Dies ft. @PM7",
@@ -22915,10 +22915,10 @@
     "Reverend Insanity": 1798668664.3018677,
     "Lord of the Mysteries": 1798668669.4165063,
     "Roblox": 1798668673.908244,
-    "Minecraft": 1798666270.1789567,
-    "Wuthering Waves": 1798666276.684755,
-    "Doraemon": 1798666847.685611,
-    "Ben 10": 1798666850.1121101,
+    "Minecraft": 1798669252.5901518,
+    "Wuthering Waves": 1798669255.4686623,
+    "Doraemon": 1798669257.4562304,
+    "Ben 10": 1798669259.92301,
     "Pokémon": 1798666854.025683,
     "Tensura": 1798666856.3849807,
     "Oshi no Ko": 1798667485.0349264,
@@ -22926,5 +22926,5 @@
     "Power Rangers": 1798667514.7063942,
     "Short Drama": 1798667551.0549755
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
