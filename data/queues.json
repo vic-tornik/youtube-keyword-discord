@@ -7181,6 +7181,51 @@
         "published": "2026-12-30 13:20 UTC",
         "published_at": 1798636852,
         "summary": ""
+      },
+      {
+        "id": "nL0ZWIdPaug",
+        "title": "REINICIE ATÉ SER PERFEITO ! - Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=nL0ZWIdPaug",
+        "author": "Nunzyo",
+        "published": "2026-12-30 15:01 UTC",
+        "published_at": 1798642890,
+        "summary": ""
+      },
+      {
+        "id": "MrjnNo8Kexs",
+        "title": "Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, Westbound\"",
+        "link": "https://www.youtube.com/watch?v=MrjnNo8Kexs",
+        "author": "Wuthering Waves",
+        "published": "2026-12-28 17:01 UTC",
+        "published_at": 1798477292,
+        "summary": ""
+      },
+      {
+        "id": "VaoVeNdJcZ8",
+        "title": "OKAY...LETS TALK ABOUT 2.7 OF WUTHERING WAVES!!",
+        "link": "https://www.youtube.com/watch?v=VaoVeNdJcZ8",
+        "author": "Brad Hahn",
+        "published": "2026-12-27 17:01 UTC",
+        "published_at": 1798390891,
+        "summary": ""
+      },
+      {
+        "id": "1Lr41l-eJUw",
+        "title": "Wuthering Waves Version 3.0 Official Trailer | We Who See the Stars",
+        "link": "https://www.youtube.com/watch?v=1Lr41l-eJUw",
+        "author": "Wuthering Waves",
+        "published": "2025-12-30 17:01 UTC",
+        "published_at": 1767114092,
+        "summary": ""
+      },
+      {
+        "id": "R8htow_6tRc",
+        "title": "Wuthering Waves Official Release Trailer | Waking of a World",
+        "link": "https://www.youtube.com/watch?v=R8htow_6tRc",
+        "author": "Wuthering Waves",
+        "published": "2024-12-30 17:01 UTC",
+        "published_at": 1735578092,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -8343,6 +8388,15 @@
         "author": "Monon",
         "published": "2026-09-30 16:20 UTC",
         "published_at": 1790785258,
+        "summary": ""
+      },
+      {
+        "id": "5dB6C525GNc",
+        "title": "Nobita vs Fourarms ll Ben Ten vs Doremon ",
+        "link": "https://www.youtube.com/watch?v=5dB6C525GNc",
+        "author": "TOJI AE",
+        "published": "2026-12-29 17:10 UTC",
+        "published_at": 1798564251,
         "summary": ""
       }
     ],
@@ -20374,15 +20428,6 @@
     ],
     "Power Rangers": [
       {
-        "id": "fkpqAvdgjeM",
-        "title": "🔴 LIVE 24/7 | Power Rangers Megaforce & SuperMega Force | Full Episodes | Power Rangers Official",
-        "link": "https://www.youtube.com/watch?v=fkpqAvdgjeM",
-        "author": "Power Rangers Official",
-        "published": "2026-12-30 16:40 UTC",
-        "published_at": 1798648845,
-        "summary": ""
-      },
-      {
         "id": "v7vmB-9tLHI",
         "title": "10 Power Rangers Who Had Their Helmets Destroyed in the Most Brutal Ways | NERD EMPIRE",
         "link": "https://www.youtube.com/watch?v=v7vmB-9tLHI",
@@ -20844,15 +20889,6 @@
     ],
     "Short Drama": [
       {
-        "id": "Io2Wg7uyngY",
-        "title": "Suamiku Ternyata Raja Iblis Full Movie | New Short Drama Movie | All Episode 2026 Story breakdown",
-        "link": "https://www.youtube.com/watch?v=Io2Wg7uyngY",
-        "author": "Cine Manzar",
-        "published": "2026-12-29 16:40 UTC",
-        "published_at": 1798562449,
-        "summary": ""
-      },
-      {
         "id": "h9TpMa_j8Zo",
         "title": "Everyone Thought She Was Crazy to Call the Aloof Heartthrob Her Husband—But He Called Her 'Wifey'!",
         "link": "https://www.youtube.com/watch?v=h9TpMa_j8Zo",
@@ -21268,10 +21304,10 @@
     "Reverend Insanity": 1798652506.1595242,
     "Lord of the Mysteries": 1798652520.9942183,
     "Roblox": 1798652535.8270218,
-    "Minecraft": 1798650087.9868267,
-    "Wuthering Waves": 1798650091.2388968,
-    "Doraemon": 1798650652.4732416,
-    "Ben 10": 1798650654.7818735,
+    "Minecraft": 1798653050.4298563,
+    "Wuthering Waves": 1798653053.7280426,
+    "Doraemon": 1798653055.9016533,
+    "Ben 10": 1798653057.8521268,
     "Pokémon": 1798650657.2493074,
     "Tensura": 1798650659.3107166,
     "Oshi no Ko": 1798651248.527965,
@@ -21279,5 +21315,5 @@
     "Power Rangers": 1798651252.3299358,
     "Short Drama": 1798651254.9450963
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
