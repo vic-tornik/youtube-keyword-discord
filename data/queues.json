@@ -4027,6 +4027,15 @@
         "published": "2026-12-29 20:10 UTC",
         "published_at": 1798575059,
         "summary": ""
+      },
+      {
+        "id": "2sgMiEhYlh8",
+        "title": "Roblox's Hacking Situation Got F*cking Worse",
+        "link": "https://www.youtube.com/watch?v=2sgMiEhYlh8",
+        "author": "RbxCola",
+        "published": "2026-12-30 16:01 UTC",
+        "published_at": 1798646483,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -5820,6 +5829,15 @@
         "published": "2026-12-30 11:20 UTC",
         "published_at": 1798629648,
         "summary": ""
+      },
+      {
+        "id": "ID4ZUAPrSGU",
+        "title": "Carry and Doorbin Found Buried Granny in Minecraft(Horror)..",
+        "link": "https://www.youtube.com/watch?v=ID4ZUAPrSGU",
+        "author": "Karry Kraft",
+        "published": "2026-12-30 12:50 UTC",
+        "published_at": 1798635049,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7180,6 +7198,15 @@
         "author": "Wuthering Waves",
         "published": "2024-12-30 17:01 UTC",
         "published_at": 1735578092,
+        "summary": ""
+      },
+      {
+        "id": "85TaHg_DQvs",
+        "title": "Amethyst & Cairn Revealed: 4.1 Looks HUGE! | Wuthering Waves FR",
+        "link": "https://www.youtube.com/watch?v=85TaHg_DQvs",
+        "author": "AsPig",
+        "published": "2026-12-30 09:50 UTC",
+        "published_at": 1798624252,
         "summary": ""
       }
     ],
@@ -22004,10 +22031,10 @@
     "Marvel": 1798654878.7318282,
     "Academy Genius Blinker": 1798654893.9969437,
     "Reverend Insanity": 1798654909.5873628,
-    "Lord of the Mysteries": 1798652520.9942183,
-    "Roblox": 1798652535.8270218,
-    "Minecraft": 1798653050.4298563,
-    "Wuthering Waves": 1798653053.7280426,
+    "Lord of the Mysteries": 1798655455.0189633,
+    "Roblox": 1798655458.569755,
+    "Minecraft": 1798655461.5588753,
+    "Wuthering Waves": 1798655464.5799117,
     "Doraemon": 1798653055.9016533,
     "Ben 10": 1798653057.8521268,
     "Pokémon": 1798653710.3206854,
@@ -22017,5 +22044,5 @@
     "Power Rangers": 1798654252.9091134,
     "Short Drama": 1798654259.2241597
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
