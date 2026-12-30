@@ -13855,6 +13855,24 @@
         "published": "2026-12-29 05:20 UTC",
         "published_at": 1798521647,
         "summary": ""
+      },
+      {
+        "id": "3rL8KUongSk",
+        "title": "One Piece - World of Pure Imagination",
+        "link": "https://www.youtube.com/watch?v=3rL8KUongSk",
+        "author": "lordlook",
+        "published": "2026-12-25 06:01 UTC",
+        "published_at": 1798178460,
+        "summary": ""
+      },
+      {
+        "id": "eWx1tFjU3oM",
+        "title": "[One Piece] FULL Opening 26 \"Us\" by Hiroshi Kitadani Egghead Arc | Lyrics (romaji-english-kanji)",
+        "link": "https://www.youtube.com/watch?v=eWx1tFjU3oM",
+        "author": "『SHUSUI』ᶻᵉʳᵒ",
+        "published": "2024-12-30 06:01 UTC",
+        "published_at": 1735538463,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -15974,6 +15992,15 @@
         "published": "2024-12-30 05:20 UTC",
         "published_at": 1735536050,
         "summary": ""
+      },
+      {
+        "id": "shXI84UxhPo",
+        "title": "Harry Potter HBO: Episode 2 FULL BREAKDOWN (Hidden Details, Easter Eggs, & Things You Missed)",
+        "link": "https://www.youtube.com/watch?v=shXI84UxhPo",
+        "author": "MovieFlame",
+        "published": "2026-12-30 03:01 UTC",
+        "published_at": 1798599666,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -17047,6 +17074,15 @@
         "published": "2026-11-30 05:20 UTC",
         "published_at": 1796016053,
         "summary": ""
+      },
+      {
+        "id": "L_uItAgVukE",
+        "title": "How Every Marvel Villain Got Their Powers Explained in 23 Minutes",
+        "link": "https://www.youtube.com/watch?v=L_uItAgVukE",
+        "author": "Stickman 616",
+        "published": "2026-09-30 06:01 UTC",
+        "published_at": 1790748069,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -18016,10 +18052,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798610462.595655,
-    "Omniscient Reader": 1798610464.9508002,
-    "Harry Potter": 1798610467.3643944,
-    "Marvel": 1798610469.7089703,
+    "One Piece": 1798612868.1693733,
+    "Omniscient Reader": 1798612870.4602787,
+    "Harry Potter": 1798612873.9430118,
+    "Marvel": 1798612877.3705218,
     "Academy Genius Blinker": 1798611046.4369495,
     "Reverend Insanity": 1798611048.2311893,
     "Lord of the Mysteries": 1798611050.2111073,
@@ -18033,5 +18069,5 @@
     "Oshi no Ko": 1798612263.2694533,
     "Sword of Coming": 1798612265.4984481
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
