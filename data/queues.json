@@ -14890,6 +14890,15 @@
         "published": "2026-12-29 23:40 UTC",
         "published_at": 1798587648,
         "summary": ""
+      },
+      {
+        "id": "GDnqqLqHmo4",
+        "title": "When One Piece Animators Totally Forgot Their Budget",
+        "link": "https://www.youtube.com/watch?v=GDnqqLqHmo4",
+        "author": "Anime General",
+        "published": "2026-10-30 11:21 UTC",
+        "published_at": 1793359285,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -17117,6 +17126,15 @@
         "published": "2026-12-29 17:20 UTC",
         "published_at": 1798564847,
         "summary": ""
+      },
+      {
+        "id": "7OnESOLIiBw",
+        "title": "Harry Potter cast being exactly like their characters for 10 minutes straight",
+        "link": "https://www.youtube.com/watch?v=7OnESOLIiBw",
+        "author": "alexa edits",
+        "published": "2026-12-27 11:21 UTC",
+        "published_at": 1798370508,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -18262,6 +18280,42 @@
         "published": "2026-12-28 10:40 UTC",
         "published_at": 1798454453,
         "summary": ""
+      },
+      {
+        "id": "1Pmts6pL76o",
+        "title": "Marvel Studios\" THOR 5: VALHALLA - Fast look Teaser (2028) 4K HD ",
+        "link": "https://www.youtube.com/watch?v=1Pmts6pL76o",
+        "author": "LEBO Culture 2.0",
+        "published": "2026-12-30 10:22 UTC",
+        "published_at": 1798626132,
+        "summary": ""
+      },
+      {
+        "id": "AxqPyFq4DN0",
+        "title": "AVENGERS All Movies (2027–2200) 🔥 | Marvel Future Movies Concept",
+        "link": "https://www.youtube.com/watch?v=AxqPyFq4DN0",
+        "author": "Dooms Timeline and New World",
+        "published": "2026-12-20 11:22 UTC",
+        "published_at": 1797765732,
+        "summary": ""
+      },
+      {
+        "id": "KMaugc9JQyY",
+        "title": "The Best and Worst Retcons in Marvel Comics",
+        "link": "https://www.youtube.com/watch?v=KMaugc9JQyY",
+        "author": "Sammy's Shelf",
+        "published": "2026-10-30 11:22 UTC",
+        "published_at": 1793359332,
+        "summary": ""
+      },
+      {
+        "id": "nxDMRvDr4AQ",
+        "title": "Avengers: Doomsday | Silence Your Phones | In Theaters December 18",
+        "link": "https://www.youtube.com/watch?v=nxDMRvDr4AQ",
+        "author": "Marvel Entertainment",
+        "published": "2026-09-30 11:22 UTC",
+        "published_at": 1790767332,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -19339,10 +19393,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798629684.8910203,
-    "Omniscient Reader": 1798629700.563179,
-    "Harry Potter": 1798629716.274377,
-    "Marvel": 1798629731.7676473,
+    "One Piece": 1798632067.3699615,
+    "Omniscient Reader": 1798632070.347293,
+    "Harry Potter": 1798632072.927247,
+    "Marvel": 1798632075.0173757,
     "Academy Genius Blinker": 1798630256.5555804,
     "Reverend Insanity": 1798630258.5812173,
     "Lord of the Mysteries": 1798630260.7167344,
@@ -19356,5 +19410,5 @@
     "Oshi no Ko": 1798631450.7595823,
     "Sword of Coming": 1798631454.3453553
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
