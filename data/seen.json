@@ -498,26 +498,36 @@
     "-drWJED_E90",
     "qT9glgb5ESM",
     "JIiqOrCyhFs",
-    "KjiBUFwiKXM"
+    "KjiBUFwiKXM",
+    "3IbS5Hbp76w",
+    "aSaRJa19s8M",
+    "6V6QUDldJn4",
+    "jsZBAdCKyX0",
+    "8eLe5KDNtkQ",
+    "-to43mD29NI",
+    "OUZLjpfgzgc",
+    "fRlriEpLuPw",
+    "pynly6dgc8M",
+    "dgnpyAzeZno"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
-      1798617058.0986273
+      1798621287.3436406
     ],
     "Omniscient Reader": [
-      1798617058.4502711
+      1798621287.8286288
     ],
     "Harry Potter": [
-      1798617058.8827372
+      1798621288.4240627
     ],
     "Marvel": [
-      1798617059.2372727
+      1798621288.8449516
     ],
     "Academy Genius Blinker": [
-      1798617059.5745327
+      1798621289.2547052
     ],
     "Reverend Insanity": [
-      1798617060.2333753
+      1798621290.1347628
     ],
     "Lord of the Mysteries": [
       1798618241.5566576
@@ -538,17 +548,17 @@
       1798618241.0938308
     ],
     "Pokémon": [
-      1798617056.5705261
+      1798621290.5827088
     ],
     "Tensura": [
-      1798617056.9650223
+      1798621291.1068518
     ],
     "Oshi no Ko": [
-      1798617057.3065515
+      1798621291.5758066
     ],
     "Sword of Coming": [
-      1798617057.6842697
+      1798621286.9044535
     ]
   },
-  "next_keyword_index": 15
+  "next_keyword_index": 0
 }
