@@ -3964,6 +3964,15 @@
         "published": "2026-12-30 13:10 UTC",
         "published_at": 1798636253,
         "summary": ""
+      },
+      {
+        "id": "8nAiWgCPkBw",
+        "title": "My DAD vs 100 Men!",
+        "link": "https://www.youtube.com/watch?v=8nAiWgCPkBw",
+        "author": "Atlas Documentary",
+        "published": "2026-12-29 17:31 UTC",
+        "published_at": 1798565464,
+        "summary": "A world-record strength competitor faces an elaborate gauntlet of physical trials against one hundred participants. Atlas Documentary explores whether these collective opponents can overcome a series of rigorous, creative challenges to claim the prize money before a strictly enforced dinner deadline."
       }
     ],
     "Minecraft": [
@@ -20054,10 +20063,10 @@
     "Omniscient Reader": 1798646486.2490568,
     "Harry Potter": 1798646489.6037285,
     "Marvel": 1798646492.0821,
-    "Academy Genius Blinker": 1798644656.536484,
-    "Reverend Insanity": 1798644659.3986218,
-    "Lord of the Mysteries": 1798644662.4276865,
-    "Roblox": 1798644665.3795698,
+    "Academy Genius Blinker": 1798647053.0600908,
+    "Reverend Insanity": 1798647055.1692142,
+    "Lord of the Mysteries": 1798647057.5467482,
+    "Roblox": 1798647061.2739902,
     "Minecraft": 1798645250.1439974,
     "Wuthering Waves": 1798645252.52377,
     "Doraemon": 1798645255.2673452,
@@ -20067,5 +20076,5 @@
     "Oshi no Ko": 1798645912.1849325,
     "Sword of Coming": 1798645927.2030132
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
