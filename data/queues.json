@@ -16595,6 +16595,15 @@
         "published": "2025-12-30 08:40 UTC",
         "published_at": 1767084051,
         "summary": ""
+      },
+      {
+        "id": "qwn__el3tss",
+        "title": "The New HBO Harry Potter Series - I Have THOUGHTS",
+        "link": "https://www.youtube.com/watch?v=qwn__el3tss",
+        "author": "The Potter Collector",
+        "published": "2026-12-29 17:20 UTC",
+        "published_at": 1798564847,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -17676,6 +17685,60 @@
         "author": "Film Royalty",
         "published": "2026-12-16 08:40 UTC",
         "published_at": 1797410458,
+        "summary": ""
+      },
+      {
+        "id": "xTELdcePHYE",
+        "title": "Every UPCOMING Marvel Movie After Doomsday",
+        "link": "https://www.youtube.com/watch?v=xTELdcePHYE",
+        "author": "MrWasted and The Robot-Man",
+        "published": "2026-12-29 19:20 UTC",
+        "published_at": 1798572050,
+        "summary": ""
+      },
+      {
+        "id": "ptfvo6krUF8",
+        "title": "Avengers: Secret Wars – Teaser Trailer #2 (2027) | Thor, Loki & Spider-Man Return | Fan Made Concept",
+        "link": "https://www.youtube.com/watch?v=ptfvo6krUF8",
+        "author": "HD TRAILER",
+        "published": "2026-12-27 09:20 UTC",
+        "published_at": 1798363250,
+        "summary": ""
+      },
+      {
+        "id": "tMCty6RA9iY",
+        "title": "How Marvel Ruined Something So Beautiful ",
+        "link": "https://www.youtube.com/watch?v=tMCty6RA9iY",
+        "author": "Novrel",
+        "published": "2026-12-18 09:20 UTC",
+        "published_at": 1797585651,
+        "summary": ""
+      },
+      {
+        "id": "Ko3-uZNm894",
+        "title": "The ENTIRE Story of WHAT IF (Marvel) in 122 Minutes",
+        "link": "https://www.youtube.com/watch?v=Ko3-uZNm894",
+        "author": "JarToon",
+        "published": "2026-10-30 09:20 UTC",
+        "published_at": 1793352051,
+        "summary": ""
+      },
+      {
+        "id": "e4-Xhgm8qCw",
+        "title": "LEGO Official Trailer Recreation | Avengers: Doomsday | In Theaters December 18",
+        "link": "https://www.youtube.com/watch?v=e4-Xhgm8qCw",
+        "author": "Marvel Entertainment",
+        "published": "2026-08-30 09:20 UTC",
+        "published_at": 1788081651,
+        "summary": ""
+      },
+      {
+        "id": "hGI_eWHMVX4",
+        "title": "Hand-to-Hand Combat in the MCU | Compilation",
+        "link": "https://www.youtube.com/watch?v=hGI_eWHMVX4",
+        "author": "Marvel Entertainment",
+        "published": "2026-05-30 09:20 UTC",
+        "published_at": 1780132851,
         "summary": ""
       }
     ],
@@ -18763,10 +18826,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798622444.8918667,
-    "Omniscient Reader": 1798622446.8734984,
-    "Harry Potter": 1798622448.9198873,
-    "Marvel": 1798622450.9299052,
+    "One Piece": 1798624870.0421262,
+    "Omniscient Reader": 1798624872.1103857,
+    "Harry Potter": 1798624874.8097036,
+    "Marvel": 1798624878.2805352,
     "Academy Genius Blinker": 1798623065.1194859,
     "Reverend Insanity": 1798623066.7023463,
     "Lord of the Mysteries": 1798623068.6318448,
@@ -18780,5 +18843,5 @@
     "Oshi no Ko": 1798624253.1791675,
     "Sword of Coming": 1798624254.948136
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
