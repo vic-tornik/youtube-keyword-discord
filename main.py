@@ -186,9 +186,11 @@ def discover_for_keyword(item, keyword, instances, queue, queued_ids, counters):
     scanned_ids = set()
     keyword_candidates = keyword_duplicates = keyword_filtered = keyword_pages = 0
 
+    per_query_limit = max(1, (max_candidates + len(search_terms) - 1) // len(search_terms))
     for search_term in search_terms:
+        query_candidates = 0
         for page in range(1, max_pages + 1):
-            if keyword_candidates >= max_candidates:
+            if keyword_candidates >= max_candidates or query_candidates >= per_query_limit:
                 break
             try:
                 videos = search_page(
@@ -210,13 +212,14 @@ def discover_for_keyword(item, keyword, instances, queue, queued_ids, counters):
                 break
 
             for entry in videos:
-                if keyword_candidates >= max_candidates:
+                if keyword_candidates >= max_candidates or query_candidates >= per_query_limit:
                     break
                 video_id = entry["id"]
                 if video_id in scanned_ids:
                     continue
                 scanned_ids.add(video_id)
                 keyword_candidates += 1
+                query_candidates += 1
                 counters["candidates_scanned"] += 1
 
                 if video_id in seen or video_id in queued_ids:
