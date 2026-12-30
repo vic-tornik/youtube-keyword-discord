@@ -16710,6 +16710,24 @@
         "published": "2022-12-30 16:01 UTC",
         "published_at": 1672416087,
         "summary": ""
+      },
+      {
+        "id": "ORpBMzD0t68",
+        "title": "Awesome LITRPG Fantasy That Subverts EVERYTHING! | Omniscient Reader’s Viewpoint Review",
+        "link": "https://www.youtube.com/watch?v=ORpBMzD0t68",
+        "author": "Andrew’s Wizardly Reads",
+        "published": "2026-11-30 16:40 UTC",
+        "published_at": 1796056857,
+        "summary": ""
+      },
+      {
+        "id": "g8Jkty7T_qo",
+        "title": "Omniscient Reader s Viewpoint Vol 1 Audiobook",
+        "link": "https://www.youtube.com/watch?v=g8Jkty7T_qo",
+        "author": "Storybound Audiobooks",
+        "published": "2026-08-30 16:40 UTC",
+        "published_at": 1788108057,
+        "summary": ""
       }
     ],
     "Harry Potter": [
@@ -17926,6 +17944,42 @@
         "author": "MinstrelCool",
         "published": "2026-08-30 16:01 UTC",
         "published_at": 1788105689,
+        "summary": ""
+      },
+      {
+        "id": "a6KEczR-cKQ",
+        "title": "Harry Potter: The Official Series Podcast | Episode 2, “The Sorting Hat” | HBO Max",
+        "link": "https://www.youtube.com/watch?v=a6KEczR-cKQ",
+        "author": "Harry Potter",
+        "published": "2026-12-25 16:50 UTC",
+        "published_at": 1798217451,
+        "summary": ""
+      },
+      {
+        "id": "jPwYt3S7aig",
+        "title": "Harry Potter Creator COLLAPSED As New HBO Harry Potter Trailer EXPOSED Their Lies!?",
+        "link": "https://www.youtube.com/watch?v=jPwYt3S7aig",
+        "author": "Buzzline",
+        "published": "2026-12-16 16:50 UTC",
+        "published_at": 1797439851,
+        "summary": ""
+      },
+      {
+        "id": "JXnbo4Ce2uI",
+        "title": "\"Voldemort is COOL\" - Harry Potter's new Neville & Draco",
+        "link": "https://www.youtube.com/watch?v=JXnbo4Ce2uI",
+        "author": "Official Pop Drop",
+        "published": "2026-12-09 16:50 UTC",
+        "published_at": 1796835051,
+        "summary": ""
+      },
+      {
+        "id": "QYi0kEnC7lM",
+        "title": "The Problem With Harry Potter World Is Getting Worse",
+        "link": "https://www.youtube.com/watch?v=QYi0kEnC7lM",
+        "author": "Park Thesis and Theme Park News",
+        "published": "2026-08-30 16:50 UTC",
+        "published_at": 1788108651,
         "summary": ""
       }
     ],
@@ -19170,6 +19224,24 @@
         "author": "SpideyParker",
         "published": "2026-12-29 23:01 UTC",
         "published_at": 1798585291,
+        "summary": ""
+      },
+      {
+        "id": "PdFSzxjHoH0",
+        "title": "Iron Man Theme (From \"Marvel Symphony) | Imperial Orchestra",
+        "link": "https://www.youtube.com/watch?v=PdFSzxjHoH0",
+        "author": "Imperial Orchestra",
+        "published": "2026-12-29 17:50 UTC",
+        "published_at": 1798566655,
+        "summary": ""
+      },
+      {
+        "id": "OoecM4XSWtw",
+        "title": "You're WRONG About Doctor Doom's Role in Marvel Rivals",
+        "link": "https://www.youtube.com/watch?v=OoecM4XSWtw",
+        "author": "RavenSPCR",
+        "published": "2026-12-29 16:50 UTC",
+        "published_at": 1798563055,
         "summary": ""
       }
     ],
@@ -21170,10 +21242,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798648855.7456546,
-    "Omniscient Reader": 1798648857.664782,
-    "Harry Potter": 1798649450.2896764,
-    "Marvel": 1798649454.4602559,
+    "One Piece": 1798651857.4939427,
+    "Omniscient Reader": 1798651859.5113187,
+    "Harry Potter": 1798651862.379034,
+    "Marvel": 1798651870.3455503,
     "Academy Genius Blinker": 1798649458.794682,
     "Reverend Insanity": 1798649463.4092705,
     "Lord of the Mysteries": 1798650081.312718,
@@ -21189,5 +21261,5 @@
     "Power Rangers": 1798651252.3299358,
     "Short Drama": 1798651254.9450963
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
