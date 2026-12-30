@@ -2279,6 +2279,24 @@
         "published": "2025-12-30 20:01 UTC",
         "published_at": 1767124870,
         "summary": ""
+      },
+      {
+        "id": "bu__csqnQ04",
+        "title": "Klein vs Amon | Lord of the Mysteries Fan Animation",
+        "link": "https://www.youtube.com/watch?v=bu__csqnQ04",
+        "author": "JP THAKUR",
+        "published": "2026-12-17 22:11 UTC",
+        "published_at": 1797545470,
+        "summary": ""
+      },
+      {
+        "id": "FaSMdcB1ScA",
+        "title": "Lord of the Mysteries Season 7 Full Explained | Amon’s Godhood & Klein Attendant of Mysteries",
+        "link": "https://www.youtube.com/watch?v=FaSMdcB1ScA",
+        "author": "Mr. Fool Explains",
+        "published": "2026-04-30 22:11 UTC",
+        "published_at": 1777587067,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -4071,6 +4089,15 @@
         "author": "ProjectSupreme 4",
         "published": "2026-12-30 20:32 UTC",
         "published_at": 1798662770,
+        "summary": ""
+      },
+      {
+        "id": "6BfZf62FiVw",
+        "title": "MAKING A ROBLOX GAME WITH CLAUDE",
+        "link": "https://www.youtube.com/watch?v=6BfZf62FiVw",
+        "author": "steak",
+        "published": "2026-12-30 22:11 UTC",
+        "published_at": 1798668671,
         "summary": ""
       }
     ],
@@ -5865,6 +5892,15 @@
         "published": "2026-12-30 14:01 UTC",
         "published_at": 1798639275,
         "summary": ""
+      },
+      {
+        "id": "A8vEvOfsTl4",
+        "title": "Minecraft, But One Block Is Secretly OP...",
+        "link": "https://www.youtube.com/watch?v=A8vEvOfsTl4",
+        "author": "Wisp",
+        "published": "2026-12-30 17:20 UTC",
+        "published_at": 1798651251,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7315,6 +7351,15 @@
         "author": "SpolyM",
         "published": "2026-12-29 21:31 UTC",
         "published_at": 1798579875,
+        "summary": ""
+      },
+      {
+        "id": "YC8z5Pjp-go",
+        "title": "REACTING to Wuthering Waves OFFICIAL Version Trailers! | Combat, Landscapes and Story Teasers!",
+        "link": "https://www.youtube.com/watch?v=YC8z5Pjp-go",
+        "author": "J Bro Also Draws",
+        "published": "2026-12-30 17:20 UTC",
+        "published_at": 1798651255,
         "summary": ""
       }
     ],
@@ -22877,10 +22922,10 @@
     "Marvel": 1798671046.8094764,
     "Academy Genius Blinker": 1798671048.8592467,
     "Reverend Insanity": 1798671052.2074277,
-    "Lord of the Mysteries": 1798668669.4165063,
-    "Roblox": 1798668673.908244,
-    "Minecraft": 1798669252.5901518,
-    "Wuthering Waves": 1798669255.4686623,
+    "Lord of the Mysteries": 1798671666.730755,
+    "Roblox": 1798671670.8100357,
+    "Minecraft": 1798671675.8240683,
+    "Wuthering Waves": 1798671679.935175,
     "Doraemon": 1798669257.4562304,
     "Ben 10": 1798669259.92301,
     "Pokémon": 1798669866.6136758,
@@ -22890,5 +22935,5 @@
     "Power Rangers": 1798670443.115753,
     "Short Drama": 1798670446.4187925
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
