@@ -14287,6 +14287,15 @@
         "published": "2026-11-30 07:20 UTC",
         "published_at": 1796023248,
         "summary": ""
+      },
+      {
+        "id": "AsIGyFNtneI",
+        "title": "The definitive DEATH of Monkey D. Luffy in One Piece - Chapter 1201",
+        "link": "https://www.youtube.com/watch?v=AsIGyFNtneI",
+        "author": "Mont Corvo",
+        "published": "2026-12-09 08:01 UTC",
+        "published_at": 1796803270,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18520,10 +18529,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798617669.980564,
-    "Omniscient Reader": 1798617672.4530735,
-    "Harry Potter": 1798617675.1027954,
-    "Marvel": 1798617677.6050937,
+    "One Piece": 1798620045.9254806,
+    "Omniscient Reader": 1798620048.2928307,
+    "Harry Potter": 1798620052.0296254,
+    "Marvel": 1798620059.1035507,
     "Academy Genius Blinker": 1798618260.5334187,
     "Reverend Insanity": 1798618276.3446803,
     "Lord of the Mysteries": 1798618294.3601472,
@@ -18537,5 +18546,5 @@
     "Oshi no Ko": 1798619517.579944,
     "Sword of Coming": 1798619532.6013277
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
