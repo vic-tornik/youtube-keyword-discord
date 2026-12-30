@@ -5824,15 +5824,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "hSSIe5SbksE",
-        "title": "Wuthering Waves EP3.8 — Lily - \"Lily Grace\"",
-        "link": "https://www.youtube.com/watch?v=hSSIe5SbksE",
-        "author": "Wuthering Waves",
-        "published": "2026-11-29 12:50 UTC",
-        "published_at": 1795956651,
-        "summary": ""
-      },
-      {
         "id": "B0bvwJhiAAk",
         "title": "I Played Wuthering Waves Since Beta... Here's The Truth",
         "link": "https://www.youtube.com/watch?v=B0bvwJhiAAk",
@@ -18080,6 +18071,24 @@
         "published": "2026-08-30 16:50 UTC",
         "published_at": 1788108651,
         "summary": ""
+      },
+      {
+        "id": "xkGKeU6nwBU",
+        "title": "THE NEW HARRY POTTER SERIES IS HERE!!! | Harry Potter 1x2 FIRST TIME REACTION! SNAPE IS TROUBLE!!",
+        "link": "https://www.youtube.com/watch?v=xkGKeU6nwBU",
+        "author": "Everyday Negroes and Adison Hardyway",
+        "published": "2026-12-27 17:31 UTC",
+        "published_at": 1798392664,
+        "summary": ""
+      },
+      {
+        "id": "cSxO4ov89NY",
+        "title": "Why Did Hogwarts Erase Its Fifth Founder? | Harry Potter",
+        "link": "https://www.youtube.com/watch?v=cSxO4ov89NY",
+        "author": "Torn Page",
+        "published": "2026-12-26 17:31 UTC",
+        "published_at": 1798306262,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -19332,6 +19341,15 @@
         "author": "RavenSPCR",
         "published": "2026-12-29 16:50 UTC",
         "published_at": 1798563055,
+        "summary": ""
+      },
+      {
+        "id": "r2pGorH3TGQ",
+        "title": "Marvel Memes",
+        "link": "https://www.youtube.com/watch?v=r2pGorH3TGQ",
+        "author": "Dumbas",
+        "published": "2026-12-09 17:31 UTC",
+        "published_at": 1796837467,
         "summary": ""
       }
     ],
@@ -21982,10 +22000,10 @@
   "last_discovered_at": {
     "One Piece": 1798654261.186999,
     "Omniscient Reader": 1798654263.8991392,
-    "Harry Potter": 1798651862.379034,
-    "Marvel": 1798651870.3455503,
-    "Academy Genius Blinker": 1798652491.3264327,
-    "Reverend Insanity": 1798652506.1595242,
+    "Harry Potter": 1798654863.0286453,
+    "Marvel": 1798654878.7318282,
+    "Academy Genius Blinker": 1798654893.9969437,
+    "Reverend Insanity": 1798654909.5873628,
     "Lord of the Mysteries": 1798652520.9942183,
     "Roblox": 1798652535.8270218,
     "Minecraft": 1798653050.4298563,
@@ -21999,5 +22017,5 @@
     "Power Rangers": 1798654252.9091134,
     "Short Drama": 1798654259.2241597
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
