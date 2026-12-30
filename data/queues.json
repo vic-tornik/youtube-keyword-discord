@@ -5883,6 +5883,15 @@
         "published": "2026-12-30 17:20 UTC",
         "published_at": 1798651251,
         "summary": ""
+      },
+      {
+        "id": "aYCGgNoryK8",
+        "title": "CAN 1000 ZOMBIES SURVIVE 10 WAVES OF PILLAGERS?",
+        "link": "https://www.youtube.com/watch?v=aYCGgNoryK8",
+        "author": "SquareEyes",
+        "published": "2026-12-30 11:01 UTC",
+        "published_at": 1798628474,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -23140,10 +23149,10 @@
     "Reverend Insanity": 1798674079.3888505,
     "Lord of the Mysteries": 1798674094.8375747,
     "Roblox": 1798674110.7937596,
-    "Minecraft": 1798671675.8240683,
-    "Wuthering Waves": 1798671679.935175,
-    "Doraemon": 1798672281.3802645,
-    "Ben 10": 1798672296.3926277,
+    "Minecraft": 1798674648.76593,
+    "Wuthering Waves": 1798674652.4105973,
+    "Doraemon": 1798674655.4693892,
+    "Ben 10": 1798674657.7386894,
     "Pokémon": 1798672311.521375,
     "Tensura": 1798672326.5303533,
     "Oshi no Ko": 1798672846.8086288,
@@ -23151,5 +23160,5 @@
     "Power Rangers": 1798672853.7889705,
     "Short Drama": 1798672858.2447965
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
