@@ -4717,15 +4717,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "AQkuWYyymQQ",
-        "title": "Wuthering Waves Resonator Combat Showcase | Anna",
-        "link": "https://www.youtube.com/watch?v=AQkuWYyymQQ",
-        "author": "Wuthering Waves",
-        "published": "2026-12-18 12:50 UTC",
-        "published_at": 1797598250,
-        "summary": ""
-      },
-      {
         "id": "Kb8wSnPD7FE",
         "title": "Wuthering Waves Version 4.0 Preview Special Broadcast",
         "link": "https://www.youtube.com/watch?v=Kb8wSnPD7FE",
@@ -16747,10 +16738,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798596096.144047,
-    "Omniscient Reader": 1798596111.1450589,
-    "Harry Potter": 1798596126.1395664,
-    "Marvel": 1798596141.14522,
+    "One Piece": 1798598476.099261,
+    "Omniscient Reader": 1798598491.4677315,
+    "Harry Potter": 1798598507.1194935,
+    "Marvel": 1798598522.7009706,
     "Academy Genius Blinker": 1798596648.6720932,
     "Reverend Insanity": 1798596650.914118,
     "Lord of the Mysteries": 1798596653.3893497,
@@ -16764,5 +16755,5 @@
     "Oshi no Ko": 1798597901.3491044,
     "Sword of Coming": 1798597916.6086788
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
