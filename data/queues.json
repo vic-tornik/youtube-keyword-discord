@@ -5865,18 +5865,18 @@
         "published": "2026-12-30 12:50 UTC",
         "published_at": 1798635049,
         "summary": ""
+      },
+      {
+        "id": "ynOsHlp8avA",
+        "title": "Minecraft, But Mining Enchants EVERYTHING...",
+        "link": "https://www.youtube.com/watch?v=ynOsHlp8avA",
+        "author": "Wallibear",
+        "published": "2026-12-30 13:31 UTC",
+        "published_at": 1798637460,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
-      {
-        "id": "B0bvwJhiAAk",
-        "title": "I Played Wuthering Waves Since Beta... Here's The Truth",
-        "link": "https://www.youtube.com/watch?v=B0bvwJhiAAk",
-        "author": "west",
-        "published": "2026-11-29 12:50 UTC",
-        "published_at": 1795956651,
-        "summary": ""
-      },
       {
         "id": "UeKn7dHtBhE",
         "title": "Everything We Thought We Knew About WuWa, But Didn't.",
@@ -7234,6 +7234,60 @@
         "author": "AsPig",
         "published": "2026-12-30 09:50 UTC",
         "published_at": 1798624252,
+        "summary": ""
+      },
+      {
+        "id": "hAURBN1pDmA",
+        "title": "Cairn Has Arrived! - Wuthering Waves Drip Market Reaction",
+        "link": "https://www.youtube.com/watch?v=hAURBN1pDmA",
+        "author": "Neon Infinity",
+        "published": "2026-12-30 13:31 UTC",
+        "published_at": 1798637464,
+        "summary": ""
+      },
+      {
+        "id": "tZ7mB3dSJNA",
+        "title": "WATCH THIS Or You'll WASTE ALOT OF ASTERITES | Wuthering Waves 4.0",
+        "link": "https://www.youtube.com/watch?v=tZ7mB3dSJNA",
+        "author": "west",
+        "published": "2026-12-21 18:31 UTC",
+        "published_at": 1797877865,
+        "summary": ""
+      },
+      {
+        "id": "WVHonClIMY0",
+        "title": "WUTHERING WAVES 4.0 LOOKS INSANE!!",
+        "link": "https://www.youtube.com/watch?v=WVHonClIMY0",
+        "author": "Nicholas Light TV",
+        "published": "2026-12-16 18:31 UTC",
+        "published_at": 1797445865,
+        "summary": ""
+      },
+      {
+        "id": "PxStevd69SU",
+        "title": "10 Beginner Mistakes to Fix Before Wuthering Waves 4.0 Drops",
+        "link": "https://www.youtube.com/watch?v=PxStevd69SU",
+        "author": "FanticSama",
+        "published": "2026-12-16 18:31 UTC",
+        "published_at": 1797445865,
+        "summary": ""
+      },
+      {
+        "id": "_X0h4ZhueqQ",
+        "title": "How Kurobots Reacted to the Sunbringer Gameplay leak in Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=_X0h4ZhueqQ",
+        "author": "CosmosZR and Hackoru",
+        "published": "2026-11-30 18:31 UTC",
+        "published_at": 1796063465,
+        "summary": ""
+      },
+      {
+        "id": "r6v5t0MQr4Y",
+        "title": "The ONLY FUTURE PROOF UNITS In Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=r6v5t0MQr4Y",
+        "author": "west",
+        "published": "2026-10-30 18:31 UTC",
+        "published_at": 1793385065,
         "summary": ""
       }
     ],
@@ -22087,10 +22141,10 @@
     "Reverend Insanity": 1798657860.4721391,
     "Lord of the Mysteries": 1798657863.012257,
     "Roblox": 1798657866.3528879,
-    "Minecraft": 1798655461.5588753,
-    "Wuthering Waves": 1798655464.5799117,
-    "Doraemon": 1798656077.8676782,
-    "Ben 10": 1798656092.8772106,
+    "Minecraft": 1798658447.9760904,
+    "Wuthering Waves": 1798658451.344405,
+    "Doraemon": 1798658453.4784715,
+    "Ben 10": 1798658458.913682,
     "Pokémon": 1798656107.885632,
     "Tensura": 1798656122.896001,
     "Oshi no Ko": 1798656648.4487395,
@@ -22098,5 +22152,5 @@
     "Power Rangers": 1798656662.5054588,
     "Short Drama": 1798656665.5877378
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
