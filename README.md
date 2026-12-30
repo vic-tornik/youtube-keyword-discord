@@ -4,7 +4,7 @@ Keyword-driven YouTube search relay using the Invidious Search API, GitHub Actio
 
 ## Keyword-to-channel routing
 
-Every keyword has its own `webhook_secret` in `config.json`. The matching GitHub Actions secret contains the Discord webhook URL for that keyword's fixed destination channel.
+Every keyword has its own `webhook_secret` in `config.json`. The matching GitHub Actions secret contains the Discord webhook URL for that keyword's fixed destination channel. A category may also define multiple `search_terms`; the worker distributes its candidate scan budget across those queries.
 
 All 18 configured keywords remain enabled:
 
@@ -25,7 +25,7 @@ All 18 configured keywords remain enabled:
 - `Oshi no Ko` → `OSHI_NO_KO_DISCORD_WEBHOOK`
 - `Sword of Coming` → `SWORD_OF_COMING_DISCORD_WEBHOOK`
 - `Power Rangers` → `POWER_RANGERS_DISCORD_WEBHOOK`
-- `Short Drama` → `SHORT_DRAMA_DISCORD_WEBHOOK`
+- `Short Drama` → `SHORT_DRAMA_DISCORD_WEBHOOK` (illustrated manhwa/manga/webtoon recaps and dubbed comics only; searches `manhwa recap`, `manga recap`, `webtoon recap`, `manhwa dub`, and `manga dub`)
 
 ### Missing webhook behaviour
 
