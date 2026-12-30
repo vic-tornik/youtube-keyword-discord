@@ -14998,6 +14998,24 @@
         "published": "2026-10-30 11:21 UTC",
         "published_at": 1793359285,
         "summary": ""
+      },
+      {
+        "id": "RQssm6pE6ko",
+        "title": "All One Piece Characters Who Ate the Same Devil Fruit!",
+        "link": "https://www.youtube.com/watch?v=RQssm6pE6ko",
+        "author": "Yeagerists",
+        "published": "2026-05-30 12:01 UTC",
+        "published_at": 1780142468,
+        "summary": ""
+      },
+      {
+        "id": "K4DDHxvsmZE",
+        "title": "The Life Story of the One Piece Pirates",
+        "link": "https://www.youtube.com/watch?v=K4DDHxvsmZE",
+        "author": "Crafty Hacks Plus",
+        "published": "2023-12-30 12:01 UTC",
+        "published_at": 1703937668,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -17215,6 +17233,33 @@
         "author": "alexa edits",
         "published": "2026-12-27 11:21 UTC",
         "published_at": 1798370508,
+        "summary": ""
+      },
+      {
+        "id": "WQ8Uq4rL3IE",
+        "title": "Harry Potter HBO Episode 1 & 2 REVIEW with SPOILERS",
+        "link": "https://www.youtube.com/watch?v=WQ8Uq4rL3IE",
+        "author": "Beyond The Trailer",
+        "published": "2026-12-29 12:01 UTC",
+        "published_at": 1798545673,
+        "summary": ""
+      },
+      {
+        "id": "iWNnhcYFRS0",
+        "title": "Harry Potter - IN REAL LIFE! | ToneFrance & Friends",
+        "link": "https://www.youtube.com/watch?v=iWNnhcYFRS0",
+        "author": "ToneFrance and Mark Ryan",
+        "published": "2026-12-26 12:01 UTC",
+        "published_at": 1798286473,
+        "summary": ""
+      },
+      {
+        "id": "8UcMWcdTIC4",
+        "title": "Harry Potter And The Chamber Of Secrets | Epic Moments Compilation | ClipZone: Heroes & Villains",
+        "link": "https://www.youtube.com/watch?v=8UcMWcdTIC4",
+        "author": "ClipZone: Heroes & Villains",
+        "published": "2026-08-30 12:01 UTC",
+        "published_at": 1788091271,
         "summary": ""
       }
     ],
@@ -19456,10 +19501,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798632067.3699615,
-    "Omniscient Reader": 1798632070.347293,
-    "Harry Potter": 1798632072.927247,
-    "Marvel": 1798632075.0173757,
+    "One Piece": 1798634470.3821328,
+    "Omniscient Reader": 1798634485.3931596,
+    "Harry Potter": 1798634500.4032745,
+    "Marvel": 1798634515.410481,
     "Academy Genius Blinker": 1798632646.1539817,
     "Reverend Insanity": 1798632648.5323043,
     "Lord of the Mysteries": 1798632650.86587,
@@ -19473,5 +19518,5 @@
     "Oshi no Ko": 1798633871.1987336,
     "Sword of Coming": 1798633873.2523112
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
