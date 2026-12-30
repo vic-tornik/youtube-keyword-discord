@@ -6,7 +6,7 @@ Keyword-driven YouTube search relay using the Invidious Search API, GitHub Actio
 
 Every keyword has its own `webhook_secret` in `config.json`. The matching GitHub Actions secret contains the Discord webhook URL for that keyword's fixed destination channel.
 
-All 16 configured keywords remain enabled:
+All 18 configured keywords remain enabled:
 
 - `One Piece` → `ONE_PIECE_DISCORD_WEBHOOK`
 - `Omniscient Reader` → `OMNISCIENT_READER_DISCORD_WEBHOOK`
@@ -24,6 +24,8 @@ All 16 configured keywords remain enabled:
 - `Tensura` → `TENSURA_DISCORD_WEBHOOK`
 - `Oshi no Ko` → `OSHI_NO_KO_DISCORD_WEBHOOK`
 - `Sword of Coming` → `SWORD_OF_COMING_DISCORD_WEBHOOK`
+- `Power Rangers` → `POWER_RANGERS_DISCORD_WEBHOOK`
+- `Short Drama` → `SHORT_DRAMA_DISCORD_WEBHOOK`
 
 ### Missing webhook behaviour
 
@@ -61,15 +63,15 @@ Discovery is periodic even when a queue still has pending videos, so fresh resul
 Default behaviour:
 
 - GitHub Actions runs the relay every 10 minutes (best-effort schedule).
-- At most **1 successful video post per keyword in any rolling 10-minute window**.
-- Every keyword has an independent limit. With 16 configured keywords, the theoretical maximum is 16 posts per 10-minute window if every keyword has a webhook and queued content.
+- At most **1 successful video post per keyword in any rolling 60-minute window**.
+- Every keyword has an independent limit. With 18 configured keywords, the theoretical maximum is 18 posts per delivery window if every keyword has a webhook and queued content.
 - Delivery timestamps are persisted per keyword in `data/seen.json`; manual workflow runs cannot bypass the rolling-window limit.
 - A failed Discord delivery does not consume the successful-delivery slot.
 
 Change these values in `config.json`:
 
 - `settings.max_videos_per_keyword_per_window`
-- `settings.delivery_window_minutes`
+- `settings.delivery_window_minutes` (currently `60`).
 
 The Actions schedule is configured separately in `.github/workflows/youtube-relay.yml`. The current cron is staggered at minutes `3,13,23,33,43,53` each hour. GitHub schedule events are best-effort and may be delayed or skipped. The workflow has a 20-minute job timeout and sends a failure alert when `FEED_ALERTS_DISCORD_WEBHOOK` is configured.
 
