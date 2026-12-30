@@ -7307,6 +7307,15 @@
         "published": "2026-10-30 18:31 UTC",
         "published_at": 1793385065,
         "summary": ""
+      },
+      {
+        "id": "jpT845AfvtU",
+        "title": "All 60 Character Ultimate Animations (1.0 to 3.7) In Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=jpT845AfvtU",
+        "author": "FanticSama",
+        "published": "2026-10-30 19:20 UTC",
+        "published_at": 1793388051,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -22418,10 +22427,10 @@
     "Marvel": 1798660250.5690424,
     "Academy Genius Blinker": 1798660252.663948,
     "Reverend Insanity": 1798660254.798958,
-    "Lord of the Mysteries": 1798657863.012257,
-    "Roblox": 1798657866.3528879,
-    "Minecraft": 1798658447.9760904,
-    "Wuthering Waves": 1798658451.344405,
+    "Lord of the Mysteries": 1798660869.8668005,
+    "Roblox": 1798660873.226582,
+    "Minecraft": 1798660876.691163,
+    "Wuthering Waves": 1798660880.1193395,
     "Doraemon": 1798658453.4784715,
     "Ben 10": 1798658458.913682,
     "Pokémon": 1798659057.6795478,
@@ -22431,5 +22440,5 @@
     "Power Rangers": 1798659652.6433022,
     "Short Drama": 1798659656.7718575
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
