@@ -5761,15 +5761,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "k8X8Gt5KhKI",
-        "title": "Wuthering Waves: Embers of the Everbright - Official Gameplay Reveal",
-        "link": "https://www.youtube.com/watch?v=k8X8Gt5KhKI",
-        "author": "IGN",
-        "published": "2026-11-29 12:50 UTC",
-        "published_at": 1795956651,
-        "summary": ""
-      },
-      {
         "id": "NYb7A2Wlerc",
         "title": "The Current State Of Wuthering Waves in 2026",
         "link": "https://www.youtube.com/watch?v=NYb7A2Wlerc",
@@ -16458,6 +16449,42 @@
         "published": "2020-12-30 10:40 UTC",
         "published_at": 1609324850,
         "summary": ""
+      },
+      {
+        "id": "Zu9uHdc9-80",
+        "title": "Omniscient Reader's Viewpoint Anime SEASON 1 Part-1 | NTC Anime | MAHAA Episode ",
+        "link": "https://www.youtube.com/watch?v=Zu9uHdc9-80",
+        "author": "NTC Anime Explain and NTC Anime Shorts",
+        "published": "2026-07-30 15:20 UTC",
+        "published_at": 1785424855,
+        "summary": ""
+      },
+      {
+        "id": "8mB7N3nH34o",
+        "title": "[1-125] The only reader of (Omniscient Reader's Viewpoint) Three Ways of Survival in Another World\"",
+        "link": "https://www.youtube.com/watch?v=8mB7N3nH34o",
+        "author": "OyeAmitMishra",
+        "published": "2026-06-30 15:20 UTC",
+        "published_at": 1782832855,
+        "summary": ""
+      },
+      {
+        "id": "NX47f9pz1VU",
+        "title": "Kim Dokja Was Everything He Hated | Omniscient Reader's Viewpoint ORV",
+        "link": "https://www.youtube.com/watch?v=NX47f9pz1VU",
+        "author": "Obey Stories",
+        "published": "2026-05-30 15:20 UTC",
+        "published_at": 1780154455,
+        "summary": ""
+      },
+      {
+        "id": "gZ1CoUQ08PM",
+        "title": "[Omniscient Reader/전독시] - Who Broke It Animatic",
+        "link": "https://www.youtube.com/watch?v=gZ1CoUQ08PM",
+        "author": "miilkcandies",
+        "published": "2023-12-30 15:20 UTC",
+        "published_at": 1703949655,
+        "summary": ""
       }
     ],
     "Harry Potter": [
@@ -18892,6 +18919,24 @@
         "published": "2026-09-30 14:40 UTC",
         "published_at": 1790779253,
         "summary": ""
+      },
+      {
+        "id": "nUonPUFAPdc",
+        "title": "Why Are Mutants SO HATED?",
+        "link": "https://www.youtube.com/watch?v=nUonPUFAPdc",
+        "author": "aizon",
+        "published": "2026-12-29 15:21 UTC",
+        "published_at": 1798557676,
+        "summary": ""
+      },
+      {
+        "id": "yyvlW_ogHBQ",
+        "title": "Only Secret Wars Can Save Marvel",
+        "link": "https://www.youtube.com/watch?v=yyvlW_ogHBQ",
+        "author": "PJ Explained",
+        "published": "2026-12-27 15:21 UTC",
+        "published_at": 1798384880,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -20005,10 +20050,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798644049.3918052,
-    "Omniscient Reader": 1798644051.4482586,
-    "Harry Potter": 1798644065.6256218,
-    "Marvel": 1798644076.321443,
+    "One Piece": 1798646484.200626,
+    "Omniscient Reader": 1798646486.2490568,
+    "Harry Potter": 1798646489.6037285,
+    "Marvel": 1798646492.0821,
     "Academy Genius Blinker": 1798644656.536484,
     "Reverend Insanity": 1798644659.3986218,
     "Lord of the Mysteries": 1798644662.4276865,
@@ -20022,5 +20067,5 @@
     "Oshi no Ko": 1798645912.1849325,
     "Sword of Coming": 1798645927.2030132
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
