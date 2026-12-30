@@ -14602,6 +14602,33 @@
         "published": "2026-07-30 08:40 UTC",
         "published_at": 1785400846,
         "summary": ""
+      },
+      {
+        "id": "wncYV4SQCwA",
+        "title": "One Piece Top 30 Strongest Characters (2026)",
+        "link": "https://www.youtube.com/watch?v=wncYV4SQCwA",
+        "author": "Mr Morj",
+        "published": "2026-12-30 05:01 UTC",
+        "published_at": 1798606868,
+        "summary": ""
+      },
+      {
+        "id": "jKKTafOj5l0",
+        "title": "I Love One Piece Filler Episode Beacuse It’s Funny 😂😂😂",
+        "link": "https://www.youtube.com/watch?v=jKKTafOj5l0",
+        "author": "Repost",
+        "published": "2026-12-16 10:01 UTC",
+        "published_at": 1797415269,
+        "summary": ""
+      },
+      {
+        "id": "lNMSqxQtO0w",
+        "title": "ONE PIECE | Official Teaser Trailer | Netflix",
+        "link": "https://www.youtube.com/watch?v=lNMSqxQtO0w",
+        "author": "Netflix",
+        "published": "2023-12-30 10:01 UTC",
+        "published_at": 1703930470,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -17866,6 +17893,15 @@
         "published": "2026-05-30 09:20 UTC",
         "published_at": 1780132851,
         "summary": ""
+      },
+      {
+        "id": "-htnBIywgfM",
+        "title": "Avengers: Doomsday | “DESTINY” TRAILER CONCEPT | Marvel Studios",
+        "link": "https://www.youtube.com/watch?v=-htnBIywgfM",
+        "author": "MovieTrailers Entertainment",
+        "published": "2026-11-30 10:01 UTC",
+        "published_at": 1796032879,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -18943,10 +18979,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798624870.0421262,
-    "Omniscient Reader": 1798624872.1103857,
-    "Harry Potter": 1798624874.8097036,
-    "Marvel": 1798624878.2805352,
+    "One Piece": 1798627247.721411,
+    "Omniscient Reader": 1798627250.075367,
+    "Harry Potter": 1798627252.5427237,
+    "Marvel": 1798627254.7275538,
     "Academy Genius Blinker": 1798625469.7833054,
     "Reverend Insanity": 1798625471.6439776,
     "Lord of the Mysteries": 1798625473.6324682,
@@ -18960,5 +18996,5 @@
     "Oshi no Ko": 1798626722.5025094,
     "Sword of Coming": 1798626737.5188408
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
