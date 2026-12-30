@@ -1206,6 +1206,15 @@
         "published": "2025-12-30 19:50 UTC",
         "published_at": 1767124255,
         "summary": ""
+      },
+      {
+        "id": "VfjO2WT4OVY",
+        "title": "مقطوعة حرب القدر | فينغ جيو جي | Reverend Insanity",
+        "link": "https://www.youtube.com/watch?v=VfjO2WT4OVY",
+        "author": "Story To be Told ",
+        "published": "2026-07-30 22:50 UTC",
+        "published_at": 1785451851,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -18431,6 +18440,15 @@
         "published": "2026-12-28 21:20 UTC",
         "published_at": 1798492855,
         "summary": ""
+      },
+      {
+        "id": "2vnZqdOC-rA",
+        "title": "HARRY POTTER🔥Neuer kompletter Film auf Deutsch🔥 Kein Zoom bei gutem Klang",
+        "link": "https://www.youtube.com/watch?v=2vnZqdOC-rA",
+        "author": "YouTube",
+        "published": "2026-12-27 22:01 UTC",
+        "published_at": 1798408869,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -19782,6 +19800,24 @@
         "author": "IMDb",
         "published": "2026-12-19 21:20 UTC",
         "published_at": 1797715258,
+        "summary": ""
+      },
+      {
+        "id": "W5rM--rJReQ",
+        "title": "The TRUTH About Tony Stark in Avengers Secret Wars!",
+        "link": "https://www.youtube.com/watch?v=W5rM--rJReQ",
+        "author": "SuperSuper",
+        "published": "2026-12-29 22:01 UTC",
+        "published_at": 1798581679,
+        "summary": ""
+      },
+      {
+        "id": "o3p5dkuFtxI",
+        "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
+        "link": "https://www.youtube.com/watch?v=o3p5dkuFtxI",
+        "author": "Emergency Awesome",
+        "published": "2026-12-29 22:01 UTC",
+        "published_at": 1798581674,
         "summary": ""
       }
     ],
@@ -22837,10 +22873,10 @@
   "last_discovered_at": {
     "One Piece": 1798670448.8269749,
     "Omniscient Reader": 1798670450.84025,
-    "Harry Potter": 1798668072.0964537,
-    "Marvel": 1798668076.4783661,
-    "Academy Genius Blinker": 1798668663.6223931,
-    "Reverend Insanity": 1798668664.3018677,
+    "Harry Potter": 1798671043.9289966,
+    "Marvel": 1798671046.8094764,
+    "Academy Genius Blinker": 1798671048.8592467,
+    "Reverend Insanity": 1798671052.2074277,
     "Lord of the Mysteries": 1798668669.4165063,
     "Roblox": 1798668673.908244,
     "Minecraft": 1798669252.5901518,
@@ -22854,5 +22890,5 @@
     "Power Rangers": 1798670443.115753,
     "Short Drama": 1798670446.4187925
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
