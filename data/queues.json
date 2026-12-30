@@ -20110,7 +20110,9 @@
         "published_at": 1798640616,
         "summary": ""
       }
-    ]
+    ],
+    "Power Rangers": [],
+    "Short Drama": []
   },
   "last_discovered_at": {
     "One Piece": 1798646484.200626,
@@ -20125,10 +20127,10 @@
     "Wuthering Waves": 1798647654.0704348,
     "Doraemon": 1798647657.247686,
     "Ben 10": 1798647662.4339392,
-    "Pokémon": 1798645882.142903,
-    "Tensura": 1798645897.1623883,
-    "Oshi no Ko": 1798645912.1849325,
-    "Sword of Coming": 1798645927.2030132
+    "Pokémon": 1798648257.1623113,
+    "Tensura": 1798648260.480451,
+    "Oshi no Ko": 1798648262.604747,
+    "Sword of Coming": 1798648264.9730291
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 16
 }
