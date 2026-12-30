@@ -545,7 +545,8 @@
     "QExdeYpXHnc",
     "KCMa7uGaAMw",
     "Xl9anG-jbpA",
-    "osPtmKN5U1c"
+    "osPtmKN5U1c",
+    "b3n6VvCsGxg"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
@@ -576,7 +577,7 @@
       1798629667.6159832
     ],
     "Wuthering Waves": [
-      1798626676.3861547
+      1798630863.2202432
     ],
     "Doraemon": [
       1798629667.9988687
@@ -597,5 +598,5 @@
       1798629663.148972
     ]
   },
-  "next_keyword_index": 15
+  "next_keyword_index": 0
 }
