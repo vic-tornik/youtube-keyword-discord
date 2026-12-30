@@ -2292,15 +2292,6 @@
     ],
     "Roblox": [
       {
-        "id": "k_CHZT1-hZ4",
-        "title": "I'm The Only Human Left In This World.. (Roblox)",
-        "link": "https://www.youtube.com/watch?v=k_CHZT1-hZ4",
-        "author": "Ashyyy",
-        "published": "2026-12-15 12:41 UTC",
-        "published_at": 1797338463,
-        "summary": ""
-      },
-      {
         "id": "DPB_Y0YdVpw",
         "title": "ESCAPING SQUISHY DUMPLING KEYBOARD TOWER IN ROBLOX (OBBY)",
         "link": "https://www.youtube.com/watch?v=DPB_Y0YdVpw",
@@ -4090,18 +4081,18 @@
         "published": "2026-12-30 14:01 UTC",
         "published_at": 1798639274,
         "summary": ""
+      },
+      {
+        "id": "RRL3L054NpE",
+        "title": "ROBLOX RIDEOUT GANG STORYMODE (ALL CHAPTERS)",
+        "link": "https://www.youtube.com/watch?v=RRL3L054NpE",
+        "author": "ProjectSupreme 4",
+        "published": "2026-12-30 20:32 UTC",
+        "published_at": 1798662770,
+        "summary": ""
       }
     ],
     "Minecraft": [
-      {
-        "id": "hLofeuhaO2s",
-        "title": "Minecraft But Health = Mob Size",
-        "link": "https://www.youtube.com/watch?v=hLofeuhaO2s",
-        "author": "aCookieGod",
-        "published": "2026-12-18 12:50 UTC",
-        "published_at": 1797598249,
-        "summary": ""
-      },
       {
         "id": "S6EUw6iClU4",
         "title": "Mikey and JJ Built an Anti-SNAKE BUNKER in Minecraft... Maizen",
@@ -5892,18 +5883,18 @@
         "published": "2026-12-30 15:01 UTC",
         "published_at": 1798642875,
         "summary": ""
+      },
+      {
+        "id": "fJonvBLQQtA",
+        "title": "I Mastered Minecraft's New God Disc",
+        "link": "https://www.youtube.com/watch?v=fJonvBLQQtA",
+        "author": "Freshlol",
+        "published": "2026-12-30 14:01 UTC",
+        "published_at": 1798639275,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
-      {
-        "id": "cChHhTZMWlI",
-        "title": "Beneath Promeus's Embrace",
-        "link": "https://www.youtube.com/watch?v=cChHhTZMWlI",
-        "author": "Wuthering Waves",
-        "published": "2026-11-29 12:50 UTC",
-        "published_at": 1795956650,
-        "summary": ""
-      },
       {
         "id": "aWD_d4R58LA",
         "title": "I Quit Genshin Impact For Wuthering Waves AFTER 6 YEARS…Here’s Why",
@@ -22760,10 +22751,10 @@
     "Marvel": 1798665658.3454661,
     "Academy Genius Blinker": 1798665661.6379163,
     "Reverend Insanity": 1798665666.3661056,
-    "Lord of the Mysteries": 1798663294.018091,
-    "Roblox": 1798663310.6664457,
-    "Minecraft": 1798663873.476373,
-    "Wuthering Waves": 1798663888.4898565,
+    "Lord of the Mysteries": 1798666258.445624,
+    "Roblox": 1798666261.556202,
+    "Minecraft": 1798666270.1789567,
+    "Wuthering Waves": 1798666276.684755,
     "Doraemon": 1798663903.499,
     "Ben 10": 1798663918.5090783,
     "Pokémon": 1798664180.5713084,
@@ -22773,5 +22764,5 @@
     "Power Rangers": 1798665046.277536,
     "Short Drama": 1798665051.94753
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
