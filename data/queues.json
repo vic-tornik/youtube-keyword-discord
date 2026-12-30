@@ -14179,6 +14179,15 @@
         "published": "2025-12-30 06:41 UTC",
         "published_at": 1767076865,
         "summary": ""
+      },
+      {
+        "id": "OAzmfFB5l0Q",
+        "title": "I Was Reborn In One Piece's ROCKS Era With A Body That Can Eat 3 DEVIL FRUITS!",
+        "link": "https://www.youtube.com/watch?v=OAzmfFB5l0Q",
+        "author": "Kido Manhwa recap",
+        "published": "2026-11-30 07:20 UTC",
+        "published_at": 1796023248,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -16289,6 +16298,15 @@
         "published": "2026-12-30 03:01 UTC",
         "published_at": 1798599666,
         "summary": ""
+      },
+      {
+        "id": "PbxbkeUC2LA",
+        "title": "Daniel Radcliffe On Meeting New Harry Potter 25 Years After Taking On Role | The View",
+        "link": "https://www.youtube.com/watch?v=PbxbkeUC2LA",
+        "author": "The View",
+        "published": "2026-12-19 07:20 UTC",
+        "published_at": 1797664851,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -17353,6 +17371,24 @@
         "published": "2026-09-30 06:01 UTC",
         "published_at": 1790748069,
         "summary": ""
+      },
+      {
+        "id": "nrTwNucy1qM",
+        "title": "WATCH OUT FOR THIS GEAR TRAP! BIGGER PROBLEM THAN YOU THINK! MARVEL Strike Force",
+        "link": "https://www.youtube.com/watch?v=nrTwNucy1qM",
+        "author": "Boilon",
+        "published": "2026-12-29 14:20 UTC",
+        "published_at": 1798554055,
+        "summary": ""
+      },
+      {
+        "id": "K4Iy4XJBUYw",
+        "title": "I Tried Reading All Of Marvel's Comics Here's How Its Going",
+        "link": "https://www.youtube.com/watch?v=K4Iy4XJBUYw",
+        "author": "GermainTheNerd",
+        "published": "2025-12-30 07:20 UTC",
+        "published_at": 1767079255,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -18340,10 +18376,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798615248.9073672,
-    "Omniscient Reader": 1798615250.762669,
-    "Harry Potter": 1798615252.922073,
-    "Marvel": 1798615255.3830605,
+    "One Piece": 1798617669.980564,
+    "Omniscient Reader": 1798617672.4530735,
+    "Harry Potter": 1798617675.1027954,
+    "Marvel": 1798617677.6050937,
     "Academy Genius Blinker": 1798615863.9169142,
     "Reverend Insanity": 1798615865.5151122,
     "Lord of the Mysteries": 1798615866.6320138,
@@ -18357,5 +18393,5 @@
     "Oshi no Ko": 1798617105.5610867,
     "Sword of Coming": 1798617120.3851113
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
