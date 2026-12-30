@@ -679,7 +679,10 @@
     "oRanGUkWth8",
     "9QoHscJEHI0",
     "Qlruoas7bs0",
-    "_4U0BIq9lUQ"
+    "_4U0BIq9lUQ",
+    "TbpZm7cMYL0",
+    "keB27GK61cQ",
+    "UeKn7dHtBhE"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
@@ -704,13 +707,13 @@
       1798661457.5087578
     ],
     "Roblox": [
-      1798657853.4341397
+      1798662058.2977908
     ],
     "Minecraft": [
-      1798657853.9214199
+      1798662058.76793
     ],
     "Wuthering Waves": [
-      1798658445.0636325
+      1798662059.4176328
     ],
     "Doraemon": [
       1798661457.9729145
@@ -737,5 +740,5 @@
       1798661454.3581443
     ]
   },
-  "next_keyword_index": 17
+  "next_keyword_index": 0
 }
