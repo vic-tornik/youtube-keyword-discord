@@ -4807,15 +4807,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "Kb8wSnPD7FE",
-        "title": "Wuthering Waves Version 4.0 Preview Special Broadcast",
-        "link": "https://www.youtube.com/watch?v=Kb8wSnPD7FE",
-        "author": "Wuthering Waves",
-        "published": "2026-12-15 12:50 UTC",
-        "published_at": 1797339050,
-        "summary": ""
-      },
-      {
         "id": "U54jwLn3sko",
         "title": "The Current State of Wuthering Waves META: Why Veterans Are Leaving",
         "link": "https://www.youtube.com/watch?v=U54jwLn3sko",
@@ -9176,6 +9167,15 @@
         "published": "2026-12-29 13:31 UTC",
         "published_at": 1798551064,
         "summary": ""
+      },
+      {
+        "id": "-7arFnFL2Oo",
+        "title": "Thieves steal $300k in Pokémon cards",
+        "link": "https://www.youtube.com/watch?v=-7arFnFL2Oo",
+        "author": "CTV News",
+        "published": "2026-12-30 02:38 UTC",
+        "published_at": 1798598335,
+        "summary": ""
       }
     ],
     "Tensura": [
@@ -10068,6 +10068,24 @@
         "author": "Animevibes ",
         "published": "2024-12-30 00:31 UTC",
         "published_at": 1735518706,
+        "summary": ""
+      },
+      {
+        "id": "5cUkpA9-p0M",
+        "title": "Why Is Diablo so Loyal to Rimuru? | Tensura",
+        "link": "https://www.youtube.com/watch?v=5cUkpA9-p0M",
+        "author": "Nibun Lore",
+        "published": "2026-11-30 03:10 UTC",
+        "published_at": 1796008258,
+        "summary": ""
+      },
+      {
+        "id": "CwUDRbA2_Dg",
+        "title": "That Time I Got Reincarnated as a Slime Season 4 Part 2 - Opening FULL \"TACTIC\" by Daoko (Lyrics)",
+        "link": "https://www.youtube.com/watch?v=CwUDRbA2_Dg",
+        "author": "Jamong",
+        "published": "2026-07-30 03:10 UTC",
+        "published_at": 1785381059,
         "summary": ""
       }
     ],
@@ -12034,6 +12052,15 @@
         "author": "สหายเซียน Podcast",
         "published": "2026-10-30 02:31 UTC",
         "published_at": 1793327517,
+        "summary": ""
+      },
+      {
+        "id": "4pE7aqTfouw",
+        "title": "Black Clover: Sword of the Wizard King | Movie Recap & Ending Explained",
+        "link": "https://www.youtube.com/watch?v=4pE7aqTfouw",
+        "author": "PlotLynx",
+        "published": "2026-12-30 01:11 UTC",
+        "published_at": 1798593062,
         "summary": ""
       }
     ],
@@ -17119,10 +17146,10 @@
     "Wuthering Waves": 1798602051.1460907,
     "Doraemon": 1798602054.6603317,
     "Ben 10": 1798602059.3075602,
-    "Pokémon": 1798600256.3830783,
-    "Tensura": 1798600258.8028007,
-    "Oshi no Ko": 1798600260.710164,
-    "Sword of Coming": 1798600262.6859868
+    "Pokémon": 1798602674.2885733,
+    "Tensura": 1798602689.130327,
+    "Oshi no Ko": 1798602703.9728608,
+    "Sword of Coming": 1798602718.8144865
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 0
 }
