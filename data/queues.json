@@ -15205,6 +15205,60 @@
         "published": "2023-12-30 12:01 UTC",
         "published_at": 1703937668,
         "summary": ""
+      },
+      {
+        "id": "ViOzYSYWCMM",
+        "title": "New Genesis (UTA from ONE PIECE FILM RED)",
+        "link": "https://www.youtube.com/watch?v=ViOzYSYWCMM",
+        "author": "Ado",
+        "published": "2026-12-30 13:20 UTC",
+        "published_at": 1798636847,
+        "summary": ""
+      },
+      {
+        "id": "j-vWr8wRcmo",
+        "title": "EIICHIRO ODA: LUFFY MUST MAKE A CHOICE...",
+        "link": "https://www.youtube.com/watch?v=j-vWr8wRcmo",
+        "author": "One Piece Theoretiker",
+        "published": "2026-12-30 11:20 UTC",
+        "published_at": 1798629647,
+        "summary": ""
+      },
+      {
+        "id": "JlsLWDYelU4",
+        "title": "TOP 10 CHAPTERS 2026! | One Piece Tagalog Analysis",
+        "link": "https://www.youtube.com/watch?v=JlsLWDYelU4",
+        "author": "EneruReview PH",
+        "published": "2026-12-30 11:20 UTC",
+        "published_at": 1798629646,
+        "summary": ""
+      },
+      {
+        "id": "96f42O0DL9U",
+        "title": "WHITEBEARD | They Called Him Pops | One Piece Original Song by The All Blue Tavern",
+        "link": "https://www.youtube.com/watch?v=96f42O0DL9U",
+        "author": "The All Blue Tavern",
+        "published": "2026-08-30 13:20 UTC",
+        "published_at": 1788096047,
+        "summary": ""
+      },
+      {
+        "id": "Wei9LZPEsnw",
+        "title": "ONE PIECE - Opening 26 (Egghead)",
+        "link": "https://www.youtube.com/watch?v=Wei9LZPEsnw",
+        "author": "Shadowar",
+        "published": "2024-12-30 13:20 UTC",
+        "published_at": 1735564847,
+        "summary": ""
+      },
+      {
+        "id": "t7xHamn5inQ",
+        "title": "One Piece Opening 21 | Super Powers by V6",
+        "link": "https://www.youtube.com/watch?v=t7xHamn5inQ",
+        "author": "Crunchyroll",
+        "published": "2018-12-30 13:20 UTC",
+        "published_at": 1546176047,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -17431,6 +17485,15 @@
         "author": "ClipZone: Heroes & Villains",
         "published": "2026-08-30 12:01 UTC",
         "published_at": 1788091271,
+        "summary": ""
+      },
+      {
+        "id": "aZX-np9jo-4",
+        "title": "Harry Potter Backlash Goes NUCLEAR",
+        "link": "https://www.youtube.com/watch?v=aZX-np9jo-4",
+        "author": "ENDYMIONtv",
+        "published": "2026-12-29 16:20 UTC",
+        "published_at": 1798561252,
         "summary": ""
       }
     ],
@@ -19717,10 +19780,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798636846.8378465,
-    "Omniscient Reader": 1798636849.0403874,
-    "Harry Potter": 1798636851.4977407,
-    "Marvel": 1798636854.9111042,
+    "One Piece": 1798639300.9003909,
+    "Omniscient Reader": 1798639315.7355573,
+    "Harry Potter": 1798639330.5690923,
+    "Marvel": 1798639345.403744,
     "Academy Genius Blinker": 1798637459.192769,
     "Reverend Insanity": 1798637461.9875872,
     "Lord of the Mysteries": 1798637467.406631,
@@ -19734,5 +19797,5 @@
     "Oshi no Ko": 1798638704.1574183,
     "Sword of Coming": 1798638704.505521
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
