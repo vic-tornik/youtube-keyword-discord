@@ -13603,6 +13603,15 @@
         "published": "2026-12-29 21:01 UTC",
         "published_at": 1798578068,
         "summary": ""
+      },
+      {
+        "id": "lRBzRvbAywY",
+        "title": "All 79 Crews In One Piece Ranked!",
+        "link": "https://www.youtube.com/watch?v=lRBzRvbAywY",
+        "author": "Yeagerists",
+        "published": "2024-12-30 04:40 UTC",
+        "published_at": 1735533653,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -15668,6 +15677,15 @@
         "published": "2026-12-24 04:01 UTC",
         "published_at": 1798084874,
         "summary": ""
+      },
+      {
+        "id": "ncK-pYr7-ow",
+        "title": "Harry Potter HBO Episode 2 Recap – Where's the Magic?",
+        "link": "https://www.youtube.com/watch?v=ncK-pYr7-ow",
+        "author": "Adam Does Movies",
+        "published": "2026-12-29 18:40 UTC",
+        "published_at": 1798569659,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -16732,6 +16750,15 @@
         "published": "2026-12-30 02:01 UTC",
         "published_at": 1798596078,
         "summary": ""
+      },
+      {
+        "id": "EUjaZtrYXHw",
+        "title": "LEGO Marvel Spider-Man vs Demogoblin (67001) - 2027 Set Review",
+        "link": "https://www.youtube.com/watch?v=EUjaZtrYXHw",
+        "author": "Ashnflash",
+        "published": "2026-12-29 17:41 UTC",
+        "published_at": 1798566060,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -17548,10 +17575,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798605654.1963465,
-    "Omniscient Reader": 1798605656.346898,
-    "Harry Potter": 1798605658.8608181,
-    "Marvel": 1798605661.720921,
+    "One Piece": 1798608046.4806159,
+    "Omniscient Reader": 1798608048.3723195,
+    "Harry Potter": 1798608050.5325298,
+    "Marvel": 1798608052.93442,
     "Academy Genius Blinker": 1798606246.9935699,
     "Reverend Insanity": 1798606248.72036,
     "Lord of the Mysteries": 1798606250.7912228,
@@ -17565,5 +17592,5 @@
     "Oshi no Ko": 1798607448.2595706,
     "Sword of Coming": 1798607450.8545794
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
