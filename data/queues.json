@@ -1883,6 +1883,15 @@
         "published": "2026-12-30 01:50 UTC",
         "published_at": 1798595451,
         "summary": ""
+      },
+      {
+        "id": "Z0J5c8jRrIs",
+        "title": "An Exclusive Interview with the Creator of 'Lord of Mysteries'",
+        "link": "https://www.youtube.com/watch?v=Z0J5c8jRrIs",
+        "author": "CGTN Podcasts",
+        "published": "2025-12-30 03:31 UTC",
+        "published_at": 1767065469,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -3576,6 +3585,33 @@
         "author": "DJHatesGames",
         "published": "2026-12-09 02:50 UTC",
         "published_at": 1796784656,
+        "summary": ""
+      },
+      {
+        "id": "IIAtz64xMVs",
+        "title": "Roblox El Silbon Is Terrifying...",
+        "link": "https://www.youtube.com/watch?v=IIAtz64xMVs",
+        "author": "JollyZ",
+        "published": "2026-12-29 03:31 UTC",
+        "published_at": 1798515075,
+        "summary": ""
+      },
+      {
+        "id": "cw5MyVIoVLg",
+        "title": "roblox liminal roguelike horror is peak...?",
+        "link": "https://www.youtube.com/watch?v=cw5MyVIoVLg",
+        "author": "Rogurt",
+        "published": "2026-12-28 03:31 UTC",
+        "published_at": 1798428675,
+        "summary": ""
+      },
+      {
+        "id": "ZNcmgod2MTM",
+        "title": "I Played the Most Popular Roblox Game From Every Year",
+        "link": "https://www.youtube.com/watch?v=ZNcmgod2MTM",
+        "author": "Mike",
+        "published": "2026-12-23 03:31 UTC",
+        "published_at": 1797996675,
         "summary": ""
       }
     ],
@@ -17255,10 +17291,10 @@
     "Omniscient Reader": 1798603270.4565382,
     "Harry Potter": 1798603273.7883458,
     "Marvel": 1798603277.5556161,
-    "Academy Genius Blinker": 1798601464.6944933,
-    "Reverend Insanity": 1798601467.3420415,
-    "Lord of the Mysteries": 1798601469.7693462,
-    "Roblox": 1798601474.3937235,
+    "Academy Genius Blinker": 1798603862.1759105,
+    "Reverend Insanity": 1798603877.4679718,
+    "Lord of the Mysteries": 1798603892.8245444,
+    "Roblox": 1798603908.6419206,
     "Minecraft": 1798602047.8720665,
     "Wuthering Waves": 1798602051.1460907,
     "Doraemon": 1798602054.6603317,
@@ -17268,5 +17304,5 @@
     "Oshi no Ko": 1798602703.9728608,
     "Sword of Coming": 1798602718.8144865
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
