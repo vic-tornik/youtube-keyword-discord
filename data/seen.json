@@ -382,20 +382,23 @@
     "lifsgCy_TDs",
     "FHeRTJCi_i8",
     "b4AJMNuihGc",
-    "3mAWS_s1T3g"
+    "3mAWS_s1T3g",
+    "890lhqg093c",
+    "DCwfsk0uOyo",
+    "SJJaiyBbuRI"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
       1798589453.7381747
     ],
     "Omniscient Reader": [
-      1798585850.9739885
+      1798589792.9555533
     ],
     "Harry Potter": [
-      1798585851.676859
+      1798589793.3753288
     ],
     "Marvel": [
-      1798585852.1222386
+      1798589793.8330014
     ],
     "Academy Genius Blinker": [
       1798589454.3581598
@@ -434,5 +437,5 @@
       1798589453.3051484
     ]
   },
-  "next_keyword_index": 11
+  "next_keyword_index": 12
 }
