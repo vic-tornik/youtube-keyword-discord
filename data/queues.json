@@ -10652,6 +10652,24 @@
         "published": "2026-04-30 11:50 UTC",
         "published_at": 1777549845,
         "summary": ""
+      },
+      {
+        "id": "396umGoowZU",
+        "title": "Pokémon Battle: Ash and Serena Vs Cynthia and Leon",
+        "link": "https://www.youtube.com/watch?v=396umGoowZU",
+        "author": "BroGamerChannel",
+        "published": "2026-12-30 12:01 UTC",
+        "published_at": 1798632067,
+        "summary": ""
+      },
+      {
+        "id": "4GHQtiQQFYo",
+        "title": "Chikorita Rescue! | POKÉMON FULL EPISODE 10 | Season 3",
+        "link": "https://www.youtube.com/watch?v=4GHQtiQQFYo",
+        "author": "Pokémon TV",
+        "published": "2025-12-30 12:31 UTC",
+        "published_at": 1767097865,
+        "summary": ""
       }
     ],
     "Tensura": [
@@ -12572,6 +12590,24 @@
         "author": "Kupnoodls",
         "published": "2024-12-30 11:10 UTC",
         "published_at": 1735557053,
+        "summary": ""
+      },
+      {
+        "id": "ejK6H8ZcS3Q",
+        "title": "We watched *OSHI NO KO* for the FIRST TIME!! | Episode 1 REACTION",
+        "link": "https://www.youtube.com/watch?v=ejK6H8ZcS3Q",
+        "author": "Ralaz",
+        "published": "2026-11-30 12:31 UTC",
+        "published_at": 1796041870,
+        "summary": ""
+      },
+      {
+        "id": "ShiRRuDbF5U",
+        "title": "Oshi no ko season 3 in hindi | Kyoka Dusk",
+        "link": "https://www.youtube.com/watch?v=ShiRRuDbF5U",
+        "author": "Kyoka Dusk",
+        "published": "2026-09-30 12:31 UTC",
+        "published_at": 1790771470,
         "summary": ""
       }
     ],
@@ -19657,10 +19693,10 @@
     "Wuthering Waves": 1798635673.2652862,
     "Doraemon": 1798635675.0468593,
     "Ben 10": 1798635677.5581958,
-    "Pokémon": 1798633867.3481216,
-    "Tensura": 1798633869.313337,
-    "Oshi no Ko": 1798633871.1987336,
-    "Sword of Coming": 1798633873.2523112
+    "Pokémon": 1798636242.3694103,
+    "Tensura": 1798636244.4307408,
+    "Oshi no Ko": 1798636246.2285707,
+    "Sword of Coming": 1798636249.6376133
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 0
 }
