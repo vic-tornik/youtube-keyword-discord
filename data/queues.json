@@ -7594,15 +7594,6 @@
     ],
     "Pokémon": [
       {
-        "id": "M1bf8zOGhjM",
-        "title": "Guess the Pokemon Imposter!",
-        "link": "https://www.youtube.com/watch?v=M1bf8zOGhjM",
-        "author": "PM7",
-        "published": "2026-12-20 13:01 UTC",
-        "published_at": 1797771670,
-        "summary": ""
-      },
-      {
         "id": "8SBYWKqaQ50",
         "title": "Which Starter wins the Ultimate Evolution Race?",
         "link": "https://www.youtube.com/watch?v=8SBYWKqaQ50",
@@ -8915,18 +8906,18 @@
         "published": "2023-12-30 00:31 UTC",
         "published_at": 1703896287,
         "summary": ""
+      },
+      {
+        "id": "qDzeF6TyFtY",
+        "title": "Pokémon Theories that have been Officially Confirmed by Pokémon!",
+        "link": "https://www.youtube.com/watch?v=qDzeF6TyFtY",
+        "author": "Emperor Cubone",
+        "published": "2026-12-29 13:50 UTC",
+        "published_at": 1798552247,
+        "summary": ""
       }
     ],
     "Tensura": [
-      {
-        "id": "sdWjq0AEAvA",
-        "title": "The Battle That Even Rimuru Couldn’t Control | TENSURA Season 4 Cut Content",
-        "link": "https://www.youtube.com/watch?v=sdWjq0AEAvA",
-        "author": "AniNews",
-        "published": "2026-11-29 13:01 UTC",
-        "published_at": 1795957303,
-        "summary": ""
-      },
       {
         "id": "4WIzyR3Fcbs",
         "title": "I Survived 100 Days as a GREAT HERO in TENSURA Minecraft",
@@ -9829,15 +9820,6 @@
       }
     ],
     "Oshi no Ko": [
-      {
-        "id": "nNAYluY0ht0",
-        "title": "Oshi no ko - Ruby FINALLY FOUND OUT Aqua was her doctor (SEASON FINALE)",
-        "link": "https://www.youtube.com/watch?v=nNAYluY0ht0",
-        "author": "Pmglory Ch. ピエムギ",
-        "published": "2026-03-29 13:01 UTC",
-        "published_at": 1774789311,
-        "summary": ""
-      },
       {
         "id": "wOXKP-voGH0",
         "title": "Aqua Hurts Kana |【OSHI NO KO】Season 3",
@@ -10764,18 +10746,18 @@
         "published": "2026-11-30 01:10 UTC",
         "published_at": 1796001050,
         "summary": ""
+      },
+      {
+        "id": "b8dO0D6b4II",
+        "title": "\"We Own You.\" |【OSHI NO KO】Season 3",
+        "link": "https://www.youtube.com/watch?v=b8dO0D6b4II",
+        "author": "Crunchyroll",
+        "published": "2026-05-30 01:50 UTC",
+        "published_at": 1780105851,
+        "summary": ""
       }
     ],
     "Sword of Coming": [
-      {
-        "id": "44dg4KabV44",
-        "title": "2026吳磊新劇【劍來也】EP01 | 吳磊演繹熱血仙俠！少年一劍出鞘，整個江湖都震驚了！#costume       #cdrama",
-        "link": "https://www.youtube.com/watch?v=44dg4KabV44",
-        "author": "瓜哥甜剧",
-        "published": "2026-11-29 13:02 UTC",
-        "published_at": 1795957322,
-        "summary": ""
-      },
       {
         "id": "1uEoqcDrYFU",
         "title": "【Trailer】《剑来》The One｜笼中雀预告：陈平安只想安稳度日，却要与命运争个明天｜吴磊",
@@ -11795,15 +11777,6 @@
       }
     ],
     "One Piece": [
-      {
-        "id": "MjphDFX3x8U",
-        "title": "Oda: \"THAT MAN will END One Piece!\"",
-        "link": "https://www.youtube.com/watch?v=MjphDFX3x8U",
-        "author": "GrandLineReview",
-        "published": "2026-12-21 12:21 UTC",
-        "published_at": 1797855663,
-        "summary": ""
-      },
       {
         "id": "WlURHx6oG3M",
         "title": "Brooke Has Been UNLEASHED! | One Piece 1202",
@@ -16786,10 +16759,10 @@
     "Wuthering Waves": 1798597255.6079907,
     "Doraemon": 1798597257.7593899,
     "Ben 10": 1798597261.2301989,
-    "Pokémon": 1798595447.363044,
-    "Tensura": 1798595449.8753471,
-    "Oshi no Ko": 1798595452.0681841,
-    "Sword of Coming": 1798595454.0485
+    "Pokémon": 1798597870.8140278,
+    "Tensura": 1798597886.1140711,
+    "Oshi no Ko": 1798597901.3491044,
+    "Sword of Coming": 1798597916.6086788
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 0
 }
