@@ -610,7 +610,9 @@
     "Ccume0mkv-k",
     "cZuFxekPD0Q",
     "HPxNEHxmyLs",
-    "k8X8Gt5KhKI"
+    "k8X8Gt5KhKI",
+    "BgQYhxnexFk",
+    "oWkn2jDg-NA"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
@@ -661,8 +663,12 @@
     "Sword of Coming": [
       1798645861.736122
     ],
-    "Power Rangers": [],
-    "Short Drama": []
+    "Power Rangers": [
+      1798649445.2452655
+    ],
+    "Short Drama": [
+      1798649445.7453637
+    ]
   },
-  "next_keyword_index": 14
+  "next_keyword_index": 15
 }
