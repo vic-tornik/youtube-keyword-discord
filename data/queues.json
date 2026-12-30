@@ -1197,6 +1197,33 @@
         "published": "2026-12-09 19:11 UTC",
         "published_at": 1796843460,
         "summary": ""
+      },
+      {
+        "id": "dh_HaC1vQos",
+        "title": "【Reverend Insanity】\"Fang Yuan, is there also sadness hidden in your heart?\"",
+        "link": "https://www.youtube.com/watch?v=dh_HaC1vQos",
+        "author": "LYF",
+        "published": "2026-11-30 19:50 UTC",
+        "published_at": 1796068255,
+        "summary": ""
+      },
+      {
+        "id": "y7JEpRC7ufs",
+        "title": "Reverend Insanity Volume 1 in a Nutshell (Full Reaction)",
+        "link": "https://www.youtube.com/watch?v=y7JEpRC7ufs",
+        "author": "Jeffmar Gamingg",
+        "published": "2026-10-30 19:50 UTC",
+        "published_at": 1793389855,
+        "summary": ""
+      },
+      {
+        "id": "A_4DtmkpbGc",
+        "title": "Reverend Insanity Fan Animation (Fate War 2 End)",
+        "link": "https://www.youtube.com/watch?v=A_4DtmkpbGc",
+        "author": "Awawa",
+        "published": "2025-12-30 19:50 UTC",
+        "published_at": 1767124255,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -2269,6 +2296,15 @@
         "author": "ItsYuiDayo",
         "published": "2026-08-30 18:30 UTC",
         "published_at": 1788114655,
+        "summary": ""
+      },
+      {
+        "id": "jOo_HEwf__Y",
+        "title": "Gigguk’s Thoughts on Lord of the Mysteries (So Far)",
+        "link": "https://www.youtube.com/watch?v=jOo_HEwf__Y",
+        "author": "SleepyClips",
+        "published": "2025-12-30 20:01 UTC",
+        "published_at": 1767124870,
         "summary": ""
       }
     ],
@@ -4062,6 +4098,15 @@
         "author": "highlywanted",
         "published": "2026-12-30 18:30 UTC",
         "published_at": 1798655459,
+        "summary": ""
+      },
+      {
+        "id": "QpiPan7fbQ4",
+        "title": "Is Roblox FINALLY Safe to Play?",
+        "link": "https://www.youtube.com/watch?v=QpiPan7fbQ4",
+        "author": "Codes2",
+        "published": "2026-12-30 14:01 UTC",
+        "published_at": 1798639274,
         "summary": ""
       }
     ],
@@ -22614,10 +22659,10 @@
     "Omniscient Reader": 1798662702.0728612,
     "Harry Potter": 1798662716.9026542,
     "Marvel": 1798662731.7358708,
-    "Academy Genius Blinker": 1798660252.663948,
-    "Reverend Insanity": 1798660254.798958,
-    "Lord of the Mysteries": 1798660869.8668005,
-    "Roblox": 1798660873.226582,
+    "Academy Genius Blinker": 1798663261.3095367,
+    "Reverend Insanity": 1798663278.7410848,
+    "Lord of the Mysteries": 1798663294.018091,
+    "Roblox": 1798663310.6664457,
     "Minecraft": 1798660876.691163,
     "Wuthering Waves": 1798660880.1193395,
     "Doraemon": 1798661476.9790797,
@@ -22629,5 +22674,5 @@
     "Power Rangers": 1798662068.4168782,
     "Short Drama": 1798662075.4028218
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
