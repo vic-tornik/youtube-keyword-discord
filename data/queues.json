@@ -17131,6 +17131,15 @@
         "published": "2023-12-31 21:11 UTC",
         "published_at": 1704057075,
         "summary": ""
+      },
+      {
+        "id": "RUq3bOVAlfg",
+        "title": "One Piece X Loud House",
+        "link": "https://www.youtube.com/watch?v=RUq3bOVAlfg",
+        "author": "Strawhat",
+        "published": "2026-12-29 22:01 UTC",
+        "published_at": 1798581661,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18257,6 +18266,33 @@
         "author": "Guardian",
         "published": "2026-12-31 21:11 UTC",
         "published_at": 1798751477,
+        "summary": ""
+      },
+      {
+        "id": "p1_xsNVh_hs",
+        "title": "WIP | Past Omniscient Reader’s Viewpoint Reacts to the Future (Gacha Reactions, GCRV, Gacha Club)",
+        "link": "https://www.youtube.com/watch?v=p1_xsNVh_hs",
+        "author": "akira",
+        "published": "2026-12-17 22:01 UTC",
+        "published_at": 1797544863,
+        "summary": ""
+      },
+      {
+        "id": "MhmKpofaOLc",
+        "title": "Omniscient Reader's Viewpoint Manhwa Part 131 | Season 2 | Chapter 314 To 315",
+        "link": "https://www.youtube.com/watch?v=MhmKpofaOLc",
+        "author": "Manga After Dark 2.0 and Manga After Dark",
+        "published": "2026-12-10 22:01 UTC",
+        "published_at": 1796940063,
+        "summary": ""
+      },
+      {
+        "id": "U8SZBcB4ZHs",
+        "title": "Omniscient Reader's Viewpoint React to Kim Dokja as Dazai Osamu || yoohankim || 2X || discontinued ",
+        "link": "https://www.youtube.com/watch?v=U8SZBcB4ZHs",
+        "author": "꒰ঌ surrovnded ໒꒱",
+        "published": "2026-12-10 22:01 UTC",
+        "published_at": 1796940063,
         "summary": ""
       }
     ],
@@ -25666,12 +25702,21 @@
         "published": "2026-12-31 16:22 UTC",
         "published_at": 1798734129,
         "summary": ""
+      },
+      {
+        "id": "lYpxwPpJkHw",
+        "title": "[Manga Dub] The CEO Next Door Used My Parking Spot Every Day! So I Left for a Year and... [RomCom]",
+        "link": "https://www.youtube.com/watch?v=lYpxwPpJkHw",
+        "author": "Hana's Romance Journal",
+        "published": "2026-12-31 14:11 UTC",
+        "published_at": 1798726273,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798754459.369832,
-    "Omniscient Reader": 1798754463.3187757,
+    "One Piece": 1798756845.8000364,
+    "Omniscient Reader": 1798756848.7548609,
     "Harry Potter": 1798754466.0993237,
     "Marvel": 1798754468.4936152,
     "Academy Genius Blinker": 1798755056.7397625,
@@ -25686,8 +25731,8 @@
     "Tensura": 1798756299.7811155,
     "Oshi no Ko": 1798756314.7916305,
     "Sword of Coming": 1798756329.8067799,
-    "Power Rangers": 1798753904.4847174,
-    "Short Drama": 1798753940.837675
+    "Power Rangers": 1798756836.9447105,
+    "Short Drama": 1798756842.8233933
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
