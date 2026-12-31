@@ -1305,6 +1305,33 @@
         "published": "2026-12-31 10:16 UTC",
         "published_at": 1798712161,
         "summary": ""
+      },
+      {
+        "id": "cbpef_d-ifE",
+        "title": "Reverend Insanity Chapter 2038",
+        "link": "https://www.youtube.com/watch?v=cbpef_d-ifE",
+        "author": "Novel Wave",
+        "published": "2026-12-31 11:30 UTC",
+        "published_at": 1798716647,
+        "summary": ""
+      },
+      {
+        "id": "MEiPrb4ykBQ",
+        "title": "Reverend Insanity Chapter 1920",
+        "link": "https://www.youtube.com/watch?v=MEiPrb4ykBQ",
+        "author": "Novel Wave",
+        "published": "2026-11-30 11:40 UTC",
+        "published_at": 1796038847,
+        "summary": ""
+      },
+      {
+        "id": "EF34GlImrqU",
+        "title": "[ 2x] Reverend Insanity React To Fang Yuan| Part:1",
+        "link": "https://www.youtube.com/watch?v=EF34GlImrqU",
+        "author": "VOID SOVEREIGN",
+        "published": "2026-10-31 11:40 UTC",
+        "published_at": 1793446847,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -19385,6 +19412,24 @@
         "published": "2026-03-31 10:50 UTC",
         "published_at": 1774954256,
         "summary": ""
+      },
+      {
+        "id": "qzpp-RWbZv8",
+        "title": "HBO Harry Potter TV Series - Angry Review",
+        "link": "https://www.youtube.com/watch?v=qzpp-RWbZv8",
+        "author": "AngryJoeShow",
+        "published": "2026-12-29 11:31 UTC",
+        "published_at": 1798543866,
+        "summary": ""
+      },
+      {
+        "id": "S3LCoKWwo7k",
+        "title": "Harry Potter and the Philosopher's Stone (2001) Full Movie in English | Facts & Explanation",
+        "link": "https://www.youtube.com/watch?v=S3LCoKWwo7k",
+        "author": "FilmScope",
+        "published": "2026-11-30 11:31 UTC",
+        "published_at": 1796038264,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -20853,6 +20898,24 @@
         "author": "Marvel HQ",
         "published": "2026-06-30 10:02 UTC",
         "published_at": 1782813721,
+        "summary": ""
+      },
+      {
+        "id": "yd4rofMo0Wg",
+        "title": "The Most Evil Versions of Marvel Heroes Explained",
+        "link": "https://www.youtube.com/watch?v=yd4rofMo0Wg",
+        "author": "The Robot-Man",
+        "published": "2026-12-30 11:31 UTC",
+        "published_at": 1798630268,
+        "summary": ""
+      },
+      {
+        "id": "l1VpAQNt8uE",
+        "title": "The Most Evil Versions of Marvel Characters Explained in Detail",
+        "link": "https://www.youtube.com/watch?v=l1VpAQNt8uE",
+        "author": "Stickman 616",
+        "published": "2026-11-30 11:31 UTC",
+        "published_at": 1796038268,
         "summary": ""
       }
     ],
@@ -24943,10 +25006,10 @@
   "last_discovered_at": {
     "One Piece": 1798719112.5844889,
     "Omniscient Reader": 1798719127.9256763,
-    "Harry Potter": 1798716664.8279505,
-    "Marvel": 1798716668.750535,
-    "Academy Genius Blinker": 1798717245.3547707,
-    "Reverend Insanity": 1798717247.2523925,
+    "Harry Potter": 1798719660.7645023,
+    "Marvel": 1798719672.324495,
+    "Academy Genius Blinker": 1798719679.4314337,
+    "Reverend Insanity": 1798719683.8176754,
     "Lord of the Mysteries": 1798717249.6005461,
     "Roblox": 1798717252.3774526,
     "Minecraft": 1798717845.494498,
@@ -24960,5 +25023,5 @@
     "Power Rangers": 1798719060.7817535,
     "Short Drama": 1798719097.0490968
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
