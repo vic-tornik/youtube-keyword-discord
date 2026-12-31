@@ -1368,6 +1368,15 @@
         "published": "2026-12-31 10:21 UTC",
         "published_at": 1798712482,
         "summary": ""
+      },
+      {
+        "id": "9BjAFy_7Gns",
+        "title": "Reverend Insanity Chapter 2039",
+        "link": "https://www.youtube.com/watch?v=9BjAFy_7Gns",
+        "author": "Novel Wave",
+        "published": "2026-12-31 12:11 UTC",
+        "published_at": 1798719060,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -20989,6 +20998,24 @@
         "published": "2026-11-30 12:21 UTC",
         "published_at": 1796041272,
         "summary": ""
+      },
+      {
+        "id": "otB-DfRHkMw",
+        "title": "AVENGERS SECRET WARS: MARVEL'S REBOOT",
+        "link": "https://www.youtube.com/watch?v=otB-DfRHkMw",
+        "author": "Kevin Bukkart",
+        "published": "2026-12-30 18:01 UTC",
+        "published_at": 1798653667,
+        "summary": ""
+      },
+      {
+        "id": "Gerv-u_we0A",
+        "title": "Marvel Universe Character Ending In Avengers Doomsday",
+        "link": "https://www.youtube.com/watch?v=Gerv-u_we0A",
+        "author": "Again Data",
+        "published": "2026-12-30 13:01 UTC",
+        "published_at": 1798635667,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -25222,10 +25249,10 @@
   "last_discovered_at": {
     "One Piece": 1798724456.3511877,
     "Omniscient Reader": 1798724458.4652483,
-    "Harry Potter": 1798722066.7147381,
-    "Marvel": 1798722069.288033,
-    "Academy Genius Blinker": 1798722658.6439726,
-    "Reverend Insanity": 1798722661.0276523,
+    "Harry Potter": 1798725050.0619814,
+    "Marvel": 1798725052.7550037,
+    "Academy Genius Blinker": 1798725055.5519972,
+    "Reverend Insanity": 1798725057.9124775,
     "Lord of the Mysteries": 1798722663.2813745,
     "Roblox": 1798722666.2472014,
     "Minecraft": 1798723240.6526823,
@@ -25239,5 +25266,5 @@
     "Power Rangers": 1798724449.572472,
     "Short Drama": 1798724453.4953294
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
