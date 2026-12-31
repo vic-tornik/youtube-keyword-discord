@@ -4261,6 +4261,15 @@
         "published": "2026-12-31 00:40 UTC",
         "published_at": 1798677652,
         "summary": ""
+      },
+      {
+        "id": "PoYUTUsRhG8",
+        "title": "Would You Rather BABY TOWER in Roblox!",
+        "link": "https://www.youtube.com/watch?v=PoYUTUsRhG8",
+        "author": "Angelazz",
+        "published": "2026-12-31 12:52 UTC",
+        "published_at": 1798721524,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -25206,10 +25215,10 @@
     "Omniscient Reader": 1798727466.9391685,
     "Harry Potter": 1798727470.5414762,
     "Marvel": 1798727473.4684231,
-    "Academy Genius Blinker": 1798725055.5519972,
-    "Reverend Insanity": 1798725057.9124775,
-    "Lord of the Mysteries": 1798725689.4642375,
-    "Roblox": 1798725704.4819093,
+    "Academy Genius Blinker": 1798728048.2713714,
+    "Reverend Insanity": 1798728053.546374,
+    "Lord of the Mysteries": 1798728059.8842494,
+    "Roblox": 1798728067.2559166,
     "Minecraft": 1798725719.4940267,
     "Wuthering Waves": 1798725734.509684,
     "Doraemon": 1798726279.54915,
@@ -25221,5 +25230,5 @@
     "Power Rangers": 1798726863.0628088,
     "Short Drama": 1798726869.510624
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
