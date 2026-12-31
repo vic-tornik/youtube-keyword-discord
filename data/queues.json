@@ -20296,6 +20296,15 @@
         "published": "2026-12-30 16:31 UTC",
         "published_at": 1798648287,
         "summary": ""
+      },
+      {
+        "id": "LOV6SWidO18",
+        "title": "CARRYING Tilted Toxic Celestial Streamers! | Marvel Rivals Toxicity",
+        "link": "https://www.youtube.com/watch?v=LOV6SWidO18",
+        "author": "Grotech Gaming",
+        "published": "2026-12-30 22:50 UTC",
+        "published_at": 1798671048,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -24275,10 +24284,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798692050.6356936,
-    "Omniscient Reader": 1798692053.4019163,
-    "Harry Potter": 1798692644.7250402,
-    "Marvel": 1798692649.365976,
+    "One Piece": 1798695053.9136596,
+    "Omniscient Reader": 1798695056.1882002,
+    "Harry Potter": 1798695058.4826734,
+    "Marvel": 1798695060.8603382,
     "Academy Genius Blinker": 1798692651.7759843,
     "Reverend Insanity": 1798692654.136618,
     "Lord of the Mysteries": 1798693281.2109816,
@@ -24294,5 +24303,5 @@
     "Power Rangers": 1798694445.429072,
     "Short Drama": 1798694448.4440453
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
