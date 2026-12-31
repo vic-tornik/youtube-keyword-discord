@@ -11885,6 +11885,15 @@
         "published": "2026-12-31 05:01 UTC",
         "published_at": 1798693262,
         "summary": ""
+      },
+      {
+        "id": "d0xsjsBAzU0",
+        "title": "I Opened The Most Expensive Pokemon Box Ever",
+        "link": "https://www.youtube.com/watch?v=d0xsjsBAzU0",
+        "author": "Max Does Pokemon",
+        "published": "2026-12-30 19:40 UTC",
+        "published_at": 1798659652,
+        "summary": ""
       }
     ],
     "Tensura": [
@@ -24503,12 +24512,12 @@
     "Wuthering Waves": 1798701704.1804552,
     "Doraemon": 1798701719.1879983,
     "Ben 10": 1798701734.1971564,
-    "Pokémon": 1798699252.5954258,
-    "Tensura": 1798699254.5966167,
-    "Oshi no Ko": 1798699870.052175,
-    "Sword of Coming": 1798699885.0796497,
+    "Pokémon": 1798702279.3810394,
+    "Tensura": 1798702294.3901725,
+    "Oshi no Ko": 1798702309.397897,
+    "Sword of Coming": 1798702324.4058166,
     "Power Rangers": 1798699900.0886374,
     "Short Drama": 1798699936.7078161
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 16
 }
