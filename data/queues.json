@@ -2459,6 +2459,33 @@
         "published": "2023-12-31 11:01 UTC",
         "published_at": 1704020467,
         "summary": ""
+      },
+      {
+        "id": "gc9HXrm2ndE",
+        "title": "Lord of the Mysteries - Vol 2 - Chapters 250-253",
+        "link": "https://www.youtube.com/watch?v=gc9HXrm2ndE",
+        "author": "Bamboo Grove",
+        "published": "2026-12-31 10:11 UTC",
+        "published_at": 1798711862,
+        "summary": ""
+      },
+      {
+        "id": "FUv-0iJZyyU",
+        "title": "The Man Who Should Be Dead | Lord of the Mysteries, Episode 1 (Parts 1–6)",
+        "link": "https://www.youtube.com/watch?v=FUv-0iJZyyU",
+        "author": "Plot Rat",
+        "published": "2026-12-31 04:11 UTC",
+        "published_at": 1798690262,
+        "summary": ""
+      },
+      {
+        "id": "mj4HrfhVdGo",
+        "title": "I Was NOT Ready for This Lord of the Mysteries ED!! | 诡秘之主",
+        "link": "https://www.youtube.com/watch?v=mj4HrfhVdGo",
+        "author": "ShinByte",
+        "published": "2026-12-30 13:11 UTC",
+        "published_at": 1798636262,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -7837,6 +7864,15 @@
         "author": "AsPig",
         "published": "2026-12-31 08:50 UTC",
         "published_at": 1798707046,
+        "summary": ""
+      },
+      {
+        "id": "6eT88MdercE",
+        "title": "IF You Have These 5 Stars In Wuthering Waves 2026, You're READY FOR IT ALL!!",
+        "link": "https://www.youtube.com/watch?v=6eT88MdercE",
+        "author": "west",
+        "published": "2026-12-31 13:03 UTC",
+        "published_at": 1798722223,
         "summary": ""
       }
     ],
@@ -25253,10 +25289,10 @@
     "Marvel": 1798725052.7550037,
     "Academy Genius Blinker": 1798725055.5519972,
     "Reverend Insanity": 1798725057.9124775,
-    "Lord of the Mysteries": 1798722663.2813745,
-    "Roblox": 1798722666.2472014,
-    "Minecraft": 1798723240.6526823,
-    "Wuthering Waves": 1798723243.3577867,
+    "Lord of the Mysteries": 1798725689.4642375,
+    "Roblox": 1798725704.4819093,
+    "Minecraft": 1798725719.4940267,
+    "Wuthering Waves": 1798725734.509684,
     "Doraemon": 1798723245.4393063,
     "Ben 10": 1798723247.799426,
     "Pokémon": 1798723856.283843,
@@ -25266,5 +25302,5 @@
     "Power Rangers": 1798724449.572472,
     "Short Drama": 1798724453.4953294
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
