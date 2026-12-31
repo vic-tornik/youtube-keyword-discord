@@ -5892,6 +5892,15 @@
         "published": "2026-12-30 14:01 UTC",
         "published_at": 1798639312,
         "summary": ""
+      },
+      {
+        "id": "NZMpE358htg",
+        "title": "Designing Builds For My 3000 Day Hardcore Minecraft World!",
+        "link": "https://www.youtube.com/watch?v=NZMpE358htg",
+        "author": "Cryptozoology",
+        "published": "2026-12-31 02:31 UTC",
+        "published_at": 1798684264,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -9866,6 +9875,24 @@
         "author": "Ben 10",
         "published": "2019-12-31 02:51 UTC",
         "published_at": 1577760673,
+        "summary": ""
+      },
+      {
+        "id": "U3uAf4sBW8M",
+        "title": "‼️BEN 10 ⏳vs SPIDERVENOM 🕸️ | SE - 4 | FULL ",
+        "link": "https://www.youtube.com/watch?v=U3uAf4sBW8M",
+        "author": "poda goyyala",
+        "published": "2026-11-30 03:40 UTC",
+        "published_at": 1796010046,
+        "summary": ""
+      },
+      {
+        "id": "KdQqR4aAIeY",
+        "title": "Three Villains, One Runaway Train | Mock 10 | Ben 10",
+        "link": "https://www.youtube.com/watch?v=KdQqR4aAIeY",
+        "author": "Ben 10",
+        "published": "2026-10-31 03:40 UTC",
+        "published_at": 1793418048,
         "summary": ""
       }
     ],
@@ -24103,10 +24130,10 @@
     "Reverend Insanity": 1798690247.483906,
     "Lord of the Mysteries": 1798690251.5105531,
     "Roblox": 1798690254.8924546,
-    "Minecraft": 1798687862.8998532,
-    "Wuthering Waves": 1798687867.2238483,
-    "Doraemon": 1798688444.025271,
-    "Ben 10": 1798688448.2256522,
+    "Minecraft": 1798690865.2743483,
+    "Wuthering Waves": 1798690881.7290018,
+    "Doraemon": 1798690897.349219,
+    "Ben 10": 1798690913.2844315,
     "Pokémon": 1798688450.8367517,
     "Tensura": 1798688453.0802915,
     "Oshi no Ko": 1798689048.929701,
@@ -24114,5 +24141,5 @@
     "Power Rangers": 1798689054.315283,
     "Short Drama": 1798689058.514693
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
