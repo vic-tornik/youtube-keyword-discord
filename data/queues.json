@@ -16888,6 +16888,15 @@
         "published": "2026-09-30 10:40 UTC",
         "published_at": 1790764847,
         "summary": ""
+      },
+      {
+        "id": "4frfkxIubLc",
+        "title": "Luffy vs. Captain Smoker | ONE PIECE: Season 2 | Netflix",
+        "link": "https://www.youtube.com/watch?v=4frfkxIubLc",
+        "author": "Still Watching Netflix",
+        "published": "2026-03-31 13:01 UTC",
+        "published_at": 1774962061,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -23378,6 +23387,33 @@
         "published": "2012-12-31 12:11 UTC",
         "published_at": 1356955861,
         "summary": ""
+      },
+      {
+        "id": "597nOO8V8PE",
+        "title": "🔴 LIVE 24/7 | Power Rangers Jungle Fury ⚡️Full Season Episodes 1–38 | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=597nOO8V8PE",
+        "author": "Power Rangers Official",
+        "published": "2026-12-29 12:50 UTC",
+        "published_at": 1798548656,
+        "summary": ""
+      },
+      {
+        "id": "TmJb-EtdfQo",
+        "title": "Nasce uma Nova Equipe de Rangers! 🐆🤖 | Power Rangers Beast Morphers | Episódios Completos",
+        "link": "https://www.youtube.com/watch?v=TmJb-EtdfQo",
+        "author": "Power Rangers para Crianças - Canal Oficial",
+        "published": "2026-11-30 12:50 UTC",
+        "published_at": 1796043056,
+        "summary": ""
+      },
+      {
+        "id": "KAqX6Rmmiis",
+        "title": "Power Rangers SPD vs Dino Charge ⚡🦖 | THE ULTIMATE RANGER BATTLE!",
+        "link": "https://www.youtube.com/watch?v=KAqX6Rmmiis",
+        "author": "Multiverse showdown",
+        "published": "2026-10-31 12:50 UTC",
+        "published_at": 1793451057,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -25171,12 +25207,21 @@
         "published": "2026-12-31 12:00 UTC",
         "published_at": 1798718437,
         "summary": ""
+      },
+      {
+        "id": "ezYc-rY_quM",
+        "title": "[Manga Dub] I muttered \"I want a girlfriend\" and the school's ice princess volunteered...",
+        "link": "https://www.youtube.com/watch?v=ezYc-rY_quM",
+        "author": "Kanon's RomCom Mangas",
+        "published": "2026-12-31 12:01 UTC",
+        "published_at": 1798718460,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798722061.8431418,
-    "Omniscient Reader": 1798722063.9586122,
+    "One Piece": 1798724456.3511877,
+    "Omniscient Reader": 1798724458.4652483,
     "Harry Potter": 1798722066.7147381,
     "Marvel": 1798722069.288033,
     "Academy Genius Blinker": 1798722658.6439726,
@@ -25191,8 +25236,8 @@
     "Tensura": 1798723859.0559857,
     "Oshi no Ko": 1798723861.7944186,
     "Sword of Coming": 1798723866.2669942,
-    "Power Rangers": 1798721456.7971935,
-    "Short Drama": 1798721459.4864762
+    "Power Rangers": 1798724449.572472,
+    "Short Drama": 1798724453.4953294
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
