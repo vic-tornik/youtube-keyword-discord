@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "MHOVutBou3s",
-        "title": "Reverend Insanity Volume 6 FULLY Explained",
-        "link": "https://www.youtube.com/watch?v=MHOVutBou3s",
-        "author": "Mr.Mysteries",
-        "published": "2026-10-29 13:21 UTC",
-        "published_at": 1793280079,
-        "summary": ""
-      },
-      {
         "id": "-b4xzbYv--o",
         "title": "As 6 ATROCIDADES Mais CRUÉIS de FANG YUAN em Reverend Insanity!",
         "link": "https://www.youtube.com/watch?v=-b4xzbYv--o",
@@ -1390,15 +1381,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "5vV_x-l-xKY",
-        "title": "Lord of Mysteries Season 2 Trailer Reaction | 诡秘之主",
-        "link": "https://www.youtube.com/watch?v=5vV_x-l-xKY",
-        "author": "FreshestAnime",
-        "published": "2026-12-08 13:21 UTC",
-        "published_at": 1796736083,
-        "summary": ""
-      },
-      {
         "id": "FqaaGAIB6Dk",
         "title": "ဆန်းကြယ်မှုများရဲ့ အရှင်သခင် || (အစဆုံး) Lord of Mysteries 2025",
         "link": "https://www.youtube.com/watch?v=FqaaGAIB6Dk",
@@ -2507,15 +2489,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "wCNmOvAii9c",
-        "title": "BARRY’S ALIEN PRISON RUN EASY MODE! 🧟 JUSTICE BATON UNLOCK Challenge (Roblox Scary Obby)",
-        "link": "https://www.youtube.com/watch?v=wCNmOvAii9c",
-        "author": "WrenX",
-        "published": "2026-12-28 18:21 UTC",
-        "published_at": 1798482087,
-        "summary": ""
-      },
       {
         "id": "W-15ABT3gD8",
         "title": "Roblox FILL THE GRAND CANYON...",
@@ -4305,6 +4278,15 @@
         "author": "Alaska Violet",
         "published": "2026-12-30 19:01 UTC",
         "published_at": 1798657265,
+        "summary": ""
+      },
+      {
+        "id": "XaG80cfy9Rc",
+        "title": "I Built a Underground Secret Gaming Room in Roblox 🥵..!",
+        "link": "https://www.youtube.com/watch?v=XaG80cfy9Rc",
+        "author": "Toeox minus and 2 more",
+        "published": "2026-12-31 12:41 UTC",
+        "published_at": 1798720873,
         "summary": ""
       }
     ],
@@ -7882,6 +7864,24 @@
         "author": "Legion - Waves",
         "published": "2026-12-24 15:31 UTC",
         "published_at": 1798126267,
+        "summary": ""
+      },
+      {
+        "id": "cIQ2F90-xWA",
+        "title": "Amethyst Does WHAT? | Wuthering Waves Gameplay Teaser Reaction",
+        "link": "https://www.youtube.com/watch?v=cIQ2F90-xWA",
+        "author": "Sweetily",
+        "published": "2026-12-31 06:50 UTC",
+        "published_at": 1798699845,
+        "summary": ""
+      },
+      {
+        "id": "v32jzfNRYl8",
+        "title": "JUST IN! WUWA 4.1 - 4.6 BANNER ROADMAP & RERUNS... DONT MISS THESE RETURNING UNITS!",
+        "link": "https://www.youtube.com/watch?v=v32jzfNRYl8",
+        "author": "Nixo - WUWA",
+        "published": "2026-12-29 17:50 UTC",
+        "published_at": 1798566644,
         "summary": ""
       }
     ],
@@ -25586,10 +25586,10 @@
     "Marvel": 1798741247.0689082,
     "Academy Genius Blinker": 1798741249.2731922,
     "Reverend Insanity": 1798741253.143691,
-    "Lord of the Mysteries": 1798738868.701362,
-    "Roblox": 1798738872.46443,
-    "Minecraft": 1798739441.6918516,
-    "Wuthering Waves": 1798739445.7153797,
+    "Lord of the Mysteries": 1798741856.423038,
+    "Roblox": 1798741867.6597066,
+    "Minecraft": 1798741874.7192807,
+    "Wuthering Waves": 1798741884.7770996,
     "Doraemon": 1798739449.1801841,
     "Ben 10": 1798739454.2302608,
     "Pokémon": 1798740072.7135913,
@@ -25599,5 +25599,5 @@
     "Power Rangers": 1798740655.0938096,
     "Short Drama": 1798740661.6776671
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
