@@ -2459,6 +2459,24 @@
         "published": "2026-12-30 13:11 UTC",
         "published_at": 1798636262,
         "summary": ""
+      },
+      {
+        "id": "CTeTwkbLQ7Q",
+        "title": "Everyone Is Me. — Utopia Part 2 | Lord of the Mysteries",
+        "link": "https://www.youtube.com/watch?v=CTeTwkbLQ7Q",
+        "author": "Unadapted",
+        "published": "2026-12-31 13:40 UTC",
+        "published_at": 1798724458,
+        "summary": ""
+      },
+      {
+        "id": "9F0yyo6dL8g",
+        "title": "Utopia (Part 1): He Thought He Escaped | Lord of the Mysteries 1332",
+        "link": "https://www.youtube.com/watch?v=9F0yyo6dL8g",
+        "author": "Unadapted",
+        "published": "2026-12-27 14:40 UTC",
+        "published_at": 1798382458,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -4252,6 +4270,15 @@
         "published": "2026-12-31 12:52 UTC",
         "published_at": 1798721524,
         "summary": ""
+      },
+      {
+        "id": "r1fx1L30axE",
+        "title": "What If I BECOME RANDOM MONSTERS in Roblox Games?! | Roblox",
+        "link": "https://www.youtube.com/watch?v=r1fx1L30axE",
+        "author": "Zacko",
+        "published": "2026-12-31 14:18 UTC",
+        "published_at": 1798726687,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -6044,6 +6071,15 @@
         "author": "YesSmartyPie",
         "published": "2026-12-31 06:20 UTC",
         "published_at": 1798698039,
+        "summary": ""
+      },
+      {
+        "id": "DiDV0H8aZDo",
+        "title": "5 RAREST Scary Minecraft Mobs in Real Life!",
+        "link": "https://www.youtube.com/watch?v=DiDV0H8aZDo",
+        "author": "Carry Depie",
+        "published": "2026-12-31 13:50 UTC",
+        "published_at": 1798725042,
         "summary": ""
       }
     ],
@@ -25136,10 +25172,10 @@
     "Marvel": 1798730459.05291,
     "Academy Genius Blinker": 1798730463.8518784,
     "Reverend Insanity": 1798730466.4509945,
-    "Lord of the Mysteries": 1798728059.8842494,
-    "Roblox": 1798728067.2559166,
-    "Minecraft": 1798728643.0984461,
-    "Wuthering Waves": 1798728648.2921863,
+    "Lord of the Mysteries": 1798731057.8171735,
+    "Roblox": 1798731061.2413526,
+    "Minecraft": 1798731065.0269806,
+    "Wuthering Waves": 1798731068.0037775,
     "Doraemon": 1798728651.642838,
     "Ben 10": 1798728655.2799726,
     "Pokémon": 1798729268.285802,
@@ -25149,5 +25185,5 @@
     "Power Rangers": 1798729840.3582509,
     "Short Drama": 1798729844.7267032
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
