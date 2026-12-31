@@ -4297,6 +4297,15 @@
         "published": "2026-12-31 14:18 UTC",
         "published_at": 1798726687,
         "summary": ""
+      },
+      {
+        "id": "5a1USOHakqA",
+        "title": "ROBLOX FISCH ADMIN ABUSE LIVE! (New Years Update + Free Gift)",
+        "link": "https://www.youtube.com/watch?v=5a1USOHakqA",
+        "author": "TonyPlays",
+        "published": "2026-12-31 16:10 UTC",
+        "published_at": 1798733444,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -6089,6 +6098,15 @@
         "author": "Carry Depie",
         "published": "2026-12-31 13:50 UTC",
         "published_at": 1798725042,
+        "summary": ""
+      },
+      {
+        "id": "I2AQ_nu5qU8",
+        "title": "Minecraft Ideas So Good Mojang Should Steal Them",
+        "link": "https://www.youtube.com/watch?v=I2AQ_nu5qU8",
+        "author": "Skip Squared",
+        "published": "2026-12-31 04:20 UTC",
+        "published_at": 1798690845,
         "summary": ""
       }
     ],
@@ -25433,10 +25451,10 @@
     "Marvel": 1798735549.2466433,
     "Academy Genius Blinker": 1798735551.1950064,
     "Reverend Insanity": 1798735552.8781266,
-    "Lord of the Mysteries": 1798733441.431291,
-    "Roblox": 1798733444.441879,
-    "Minecraft": 1798734048.4396365,
-    "Wuthering Waves": 1798734050.9668736,
+    "Lord of the Mysteries": 1798736460.32661,
+    "Roblox": 1798736464.0341635,
+    "Minecraft": 1798736469.0805936,
+    "Wuthering Waves": 1798736473.562013,
     "Doraemon": 1798734053.1012774,
     "Ben 10": 1798734055.6048336,
     "Pokémon": 1798734667.986127,
@@ -25446,5 +25464,5 @@
     "Power Rangers": 1798735263.7204494,
     "Short Drama": 1798735300.0904067
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
