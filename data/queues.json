@@ -1188,6 +1188,24 @@
         "published": "2026-11-30 00:20 UTC",
         "published_at": 1795998055,
         "summary": ""
+      },
+      {
+        "id": "0QbYI17KfqI",
+        "title": "Reverse insanity— volume 2, part 1 explain in hindi|  #fangyuan #reverend_insanity  ",
+        "link": "https://www.youtube.com/watch?v=0QbYI17KfqI",
+        "author": "AD Explainer",
+        "published": "2026-10-31 02:40 UTC",
+        "published_at": 1793414446,
+        "summary": ""
+      },
+      {
+        "id": "W_qPm6L2LcU",
+        "title": "Reverend Insanity Audiobook chapters 874-926",
+        "link": "https://www.youtube.com/watch?v=W_qPm6L2LcU",
+        "author": "The Crazed Eccentric",
+        "published": "2025-12-31 02:40 UTC",
+        "published_at": 1767148846,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -18647,6 +18665,24 @@
         "published": "2026-12-30 15:01 UTC",
         "published_at": 1798642875,
         "summary": ""
+      },
+      {
+        "id": "a8c0Zzf5ZDg",
+        "title": "The Hogwarts Express | Compilation | Harry Potter",
+        "link": "https://www.youtube.com/watch?v=a8c0Zzf5ZDg",
+        "author": "Harry Potter",
+        "published": "2026-02-28 02:31 UTC",
+        "published_at": 1772245883,
+        "summary": ""
+      },
+      {
+        "id": "3qyT-EnPoac",
+        "title": "The Knight Bus | Full Scene | Harry Potter and the Prisoner of Azkaban",
+        "link": "https://www.youtube.com/watch?v=3qyT-EnPoac",
+        "author": "Harry Potter",
+        "published": "2026-02-28 02:31 UTC",
+        "published_at": 1772245883,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -20079,6 +20115,15 @@
         "author": "Marvel Doom",
         "published": "2026-12-28 01:50 UTC",
         "published_at": 1798422654,
+        "summary": ""
+      },
+      {
+        "id": "HGT5jfbmv1E",
+        "title": "AVENGERS 5: DOOMSDAY Official “Massive Marvel Sets” Special Look (2026)",
+        "link": "https://www.youtube.com/watch?v=HGT5jfbmv1E",
+        "author": "KinoCheck.com",
+        "published": "2026-12-30 16:31 UTC",
+        "published_at": 1798648287,
         "summary": ""
       }
     ],
@@ -23746,10 +23791,10 @@
   "last_discovered_at": {
     "One Piece": 1798686650.1585948,
     "Omniscient Reader": 1798686652.2308292,
-    "Harry Potter": 1798684283.8291314,
-    "Marvel": 1798684286.9979243,
-    "Academy Genius Blinker": 1798684844.7487576,
-    "Reverend Insanity": 1798684847.0572357,
+    "Harry Potter": 1798687249.8706276,
+    "Marvel": 1798687257.6828244,
+    "Academy Genius Blinker": 1798687264.8017812,
+    "Reverend Insanity": 1798687271.4875426,
     "Lord of the Mysteries": 1798684849.5276022,
     "Roblox": 1798684852.562699,
     "Minecraft": 1798685463.7845094,
@@ -23763,5 +23808,5 @@
     "Power Rangers": 1798686643.2016895,
     "Short Drama": 1798686646.4734023
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
