@@ -6063,6 +6063,15 @@
         "published": "2026-12-31 11:15 UTC",
         "published_at": 1798715744,
         "summary": ""
+      },
+      {
+        "id": "b50Al4kKBAo",
+        "title": "Himlands - We Built an ARMY to Conquer Minecraft!",
+        "link": "https://www.youtube.com/watch?v=b50Al4kKBAo",
+        "author": "YesSmartyPie",
+        "published": "2026-12-31 06:20 UTC",
+        "published_at": 1798698039,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -25219,10 +25228,10 @@
     "Reverend Insanity": 1798728053.546374,
     "Lord of the Mysteries": 1798728059.8842494,
     "Roblox": 1798728067.2559166,
-    "Minecraft": 1798725719.4940267,
-    "Wuthering Waves": 1798725734.509684,
-    "Doraemon": 1798726279.54915,
-    "Ben 10": 1798726294.3894632,
+    "Minecraft": 1798728643.0984461,
+    "Wuthering Waves": 1798728648.2921863,
+    "Doraemon": 1798728651.642838,
+    "Ben 10": 1798728655.2799726,
     "Pokémon": 1798726309.233873,
     "Tensura": 1798726324.0746608,
     "Oshi no Ko": 1798726853.1187103,
@@ -25230,5 +25239,5 @@
     "Power Rangers": 1798726863.0628088,
     "Short Drama": 1798726869.510624
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
