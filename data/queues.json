@@ -11615,6 +11615,15 @@
         "published": "2026-12-30 09:30 UTC",
         "published_at": 1798623056,
         "summary": ""
+      },
+      {
+        "id": "gTS6FLpTt3I",
+        "title": "I Finally Opened 30th Celebration",
+        "link": "https://www.youtube.com/watch?v=gTS6FLpTt3I",
+        "author": "Crispy Pokemon",
+        "published": "2026-12-31 00:10 UTC",
+        "published_at": 1798675855,
+        "summary": ""
       }
     ],
     "Tensura": [
@@ -12516,6 +12525,15 @@
         "author": "The True Gingershadow",
         "published": "2026-12-30 23:01 UTC",
         "published_at": 1798671680,
+        "summary": ""
+      },
+      {
+        "id": "8FnWHmHHBGA",
+        "title": "TENSURA: THE END OF THE WAR! THE EMPEROR WAS NOT WHO EVERYONE THOUGHT! SPOILERS",
+        "link": "https://www.youtube.com/watch?v=8FnWHmHHBGA",
+        "author": "BN4SS Animes",
+        "published": "2026-12-30 23:11 UTC",
+        "published_at": 1798672260,
         "summary": ""
       }
     ],
@@ -23639,12 +23657,12 @@
     "Wuthering Waves": 1798685466.706527,
     "Doraemon": 1798685469.7009723,
     "Ben 10": 1798685473.1187727,
-    "Pokémon": 1798683057.178234,
-    "Tensura": 1798683059.9382749,
-    "Oshi no Ko": 1798683647.1511962,
-    "Sword of Coming": 1798683649.107042,
+    "Pokémon": 1798686070.1168497,
+    "Tensura": 1798686073.0627036,
+    "Oshi no Ko": 1798686076.9616284,
+    "Sword of Coming": 1798686079.2074773,
     "Power Rangers": 1798683651.1081507,
     "Short Drama": 1798683655.0040555
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 16
 }
