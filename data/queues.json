@@ -16600,6 +16600,15 @@
         "published": "2026-12-17 07:01 UTC",
         "published_at": 1797490878,
         "summary": ""
+      },
+      {
+        "id": "P8VG4VbOKM4",
+        "title": "One Piece TCG's Biggest Design Flaw is Getting Worse.",
+        "link": "https://www.youtube.com/watch?v=P8VG4VbOKM4",
+        "author": "real_joshua",
+        "published": "2026-12-30 23:10 UTC",
+        "published_at": 1798672250,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -20538,6 +20547,33 @@
         "author": "SuperSuper",
         "published": "2026-12-26 07:50 UTC",
         "published_at": 1798271451,
+        "summary": ""
+      },
+      {
+        "id": "kb8ilXzFAhY",
+        "title": "MARVEL'S IRON MAN Official Trailer (2027)",
+        "link": "https://www.youtube.com/watch?v=kb8ilXzFAhY",
+        "author": "Movie Trailers Source",
+        "published": "2026-12-10 09:20 UTC",
+        "published_at": 1796894452,
+        "summary": ""
+      },
+      {
+        "id": "6KNlqWk_Kbw",
+        "title": "[4K Drone view] Avengers Assemble! 2026 Seoul Drone Light Show (2,000 drones) with MARVEL",
+        "link": "https://www.youtube.com/watch?v=6KNlqWk_Kbw",
+        "author": "서울시 · Seoul and MarvelKorea",
+        "published": "2026-11-30 09:20 UTC",
+        "published_at": 1796030450,
+        "summary": ""
+      },
+      {
+        "id": "E0p-dSCqtEw",
+        "title": "The Mighty Marvel Marathon",
+        "link": "https://www.youtube.com/watch?v=E0p-dSCqtEw",
+        "author": "Nostalgia Road Trip Channel",
+        "published": "2023-12-31 09:20 UTC",
+        "published_at": 1704014450,
         "summary": ""
       }
     ],
@@ -24572,10 +24608,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798708251.4017725,
-    "Omniscient Reader": 1798708253.2951982,
-    "Harry Potter": 1798708849.3740692,
-    "Marvel": 1798708852.2982075,
+    "One Piece": 1798711282.6414604,
+    "Omniscient Reader": 1798711297.812043,
+    "Harry Potter": 1798711313.2334454,
+    "Marvel": 1798711328.740199,
     "Academy Genius Blinker": 1798708854.2405858,
     "Reverend Insanity": 1798708856.8939683,
     "Lord of the Mysteries": 1798709455.1411803,
@@ -24591,5 +24627,5 @@
     "Power Rangers": 1798710652.7600546,
     "Short Drama": 1798710657.1719801
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
