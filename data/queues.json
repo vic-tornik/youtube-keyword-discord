@@ -4216,6 +4216,15 @@
         "published": "2026-12-31 10:05 UTC",
         "published_at": 1798711554,
         "summary": ""
+      },
+      {
+        "id": "I1IZyk7LNZc",
+        "title": "ROBLOX DO NOT FART!",
+        "link": "https://www.youtube.com/watch?v=I1IZyk7LNZc",
+        "author": "FoltynPlays",
+        "published": "2026-12-31 02:40 UTC",
+        "published_at": 1798684850,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -6009,6 +6018,15 @@
         "published": "2026-12-30 15:20 UTC",
         "published_at": 1798644042,
         "summary": ""
+      },
+      {
+        "id": "F7k2UaeZc4Y",
+        "title": "Minecraft new easy survival house full tutorial (🏠L.EP.10)",
+        "link": "https://www.youtube.com/watch?v=F7k2UaeZc4Y",
+        "author": "HS Build",
+        "published": "2026-12-31 11:36 UTC",
+        "published_at": 1798717004,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7774,6 +7792,24 @@
         "author": "Shikku",
         "published": "2026-07-31 11:01 UTC",
         "published_at": 1785495674,
+        "summary": ""
+      },
+      {
+        "id": "a5SpDMkKA68",
+        "title": "IS SHE GOD?!?!!!!! Amethyst Drip + Gameplay REACTION | Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=a5SpDMkKA68",
+        "author": "agekk",
+        "published": "2026-12-31 11:10 UTC",
+        "published_at": 1798715446,
+        "summary": ""
+      },
+      {
+        "id": "51foYXZ5OzE",
+        "title": "Wuwa leak le gameplay officiel d'AMETHYST ! Elle est INCROYABLE ! Wuthering Waves FR",
+        "link": "https://www.youtube.com/watch?v=51foYXZ5OzE",
+        "author": "AsPig",
+        "published": "2026-12-31 08:50 UTC",
+        "published_at": 1798707046,
         "summary": ""
       }
     ],
@@ -25010,10 +25046,10 @@
     "Marvel": 1798719672.324495,
     "Academy Genius Blinker": 1798719679.4314337,
     "Reverend Insanity": 1798719683.8176754,
-    "Lord of the Mysteries": 1798717249.6005461,
-    "Roblox": 1798717252.3774526,
-    "Minecraft": 1798717845.494498,
-    "Wuthering Waves": 1798717847.6929402,
+    "Lord of the Mysteries": 1798720294.0328465,
+    "Roblox": 1798720309.0380125,
+    "Minecraft": 1798720324.0416937,
+    "Wuthering Waves": 1798720339.045996,
     "Doraemon": 1798717849.6352065,
     "Ben 10": 1798717851.6737952,
     "Pokémon": 1798718472.3694482,
@@ -25023,5 +25059,5 @@
     "Power Rangers": 1798719060.7817535,
     "Short Drama": 1798719097.0490968
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
