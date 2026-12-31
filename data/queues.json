@@ -1197,6 +1197,15 @@
         "published": "2026-07-30 22:50 UTC",
         "published_at": 1785451851,
         "summary": ""
+      },
+      {
+        "id": "l66e_NGBmB8",
+        "title": "Reverend Insanity Chapter 1968",
+        "link": "https://www.youtube.com/watch?v=l66e_NGBmB8",
+        "author": "Novel Wave",
+        "published": "2026-11-30 00:20 UTC",
+        "published_at": 1795998055,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -4062,6 +4071,15 @@
         "author": "MoreBlox",
         "published": "2026-12-30 13:01 UTC",
         "published_at": 1798635670,
+        "summary": ""
+      },
+      {
+        "id": "AF1GiGeWLb8",
+        "title": "GOODBYE 2026 ROBLOX",
+        "link": "https://www.youtube.com/watch?v=AF1GiGeWLb8",
+        "author": "KreekCraft",
+        "published": "2026-12-31 00:31 UTC",
+        "published_at": 1798677065,
         "summary": ""
       }
     ],
@@ -23307,10 +23325,10 @@
     "Omniscient Reader": 1798678872.7165651,
     "Harry Potter": 1798678877.699809,
     "Marvel": 1798678880.803782,
-    "Academy Genius Blinker": 1798676453.8018663,
-    "Reverend Insanity": 1798676455.49796,
-    "Lord of the Mysteries": 1798677061.091088,
-    "Roblox": 1798677067.4478858,
+    "Academy Genius Blinker": 1798679453.9872394,
+    "Reverend Insanity": 1798679456.9747531,
+    "Lord of the Mysteries": 1798679460.0247195,
+    "Roblox": 1798679465.7201173,
     "Minecraft": 1798677076.1652718,
     "Wuthering Waves": 1798677089.1711044,
     "Doraemon": 1798677652.773134,
@@ -23322,5 +23340,5 @@
     "Power Rangers": 1798678251.78369,
     "Short Drama": 1798678254.8811111
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
