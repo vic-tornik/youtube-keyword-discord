@@ -4207,6 +4207,15 @@
         "published": "2026-12-30 06:01 UTC",
         "published_at": 1798610497,
         "summary": ""
+      },
+      {
+        "id": "yrsvs-BeEz0",
+        "title": "Can We Paint The Entire Town In Roblox?",
+        "link": "https://www.youtube.com/watch?v=yrsvs-BeEz0",
+        "author": "alFA Plays",
+        "published": "2026-12-30 12:40 UTC",
+        "published_at": 1798634451,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -6000,6 +6009,15 @@
         "published": "2026-12-30 15:01 UTC",
         "published_at": 1798642906,
         "summary": ""
+      },
+      {
+        "id": "n1Ek2vLY9VY",
+        "title": "Surviving 100 Days On a MOUNTAIN in Hardcore Minecraft",
+        "link": "https://www.youtube.com/watch?v=n1Ek2vLY9VY",
+        "author": "KnightMC",
+        "published": "2026-12-30 20:50 UTC",
+        "published_at": 1798663845,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7522,6 +7540,15 @@
         "author": "MaiMaestro",
         "published": "2026-10-31 05:02 UTC",
         "published_at": 1793422923,
+        "summary": ""
+      },
+      {
+        "id": "nGNxCB8r3Bs",
+        "title": "NEW LEAKS!!! CAIRN LOOKS INSANE! DUAL STANCE AERO DPS!? GAMEPLAY, KIT & TEAMS! [Wuthering Waves]",
+        "link": "https://www.youtube.com/watch?v=nGNxCB8r3Bs",
+        "author": "Legion - WUWA",
+        "published": "2026-12-30 18:50 UTC",
+        "published_at": 1798656648,
         "summary": ""
       }
     ],
@@ -24416,10 +24443,10 @@
     "Marvel": 1798698054.184935,
     "Academy Genius Blinker": 1798698056.3856409,
     "Reverend Insanity": 1798698058.3349981,
-    "Lord of the Mysteries": 1798695649.6029792,
-    "Roblox": 1798695652.4790843,
-    "Minecraft": 1798696247.0100505,
-    "Wuthering Waves": 1798696249.865558,
+    "Lord of the Mysteries": 1798698667.5653841,
+    "Roblox": 1798698670.4668434,
+    "Minecraft": 1798698673.6216419,
+    "Wuthering Waves": 1798698677.236176,
     "Doraemon": 1798696252.8338146,
     "Ben 10": 1798696255.7872772,
     "Pokémon": 1798696864.2830853,
@@ -24429,5 +24456,5 @@
     "Power Rangers": 1798697453.802918,
     "Short Drama": 1798697458.8277576
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
