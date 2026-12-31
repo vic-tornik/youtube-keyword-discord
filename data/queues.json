@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "w47LLDsKywc",
-        "title": "The darkest piece of fiction. reverend insanity  ",
-        "link": "https://www.youtube.com/watch?v=w47LLDsKywc",
-        "author": "Fooling heaven venerable ",
-        "published": "2026-10-29 13:21 UTC",
-        "published_at": 1793280080,
-        "summary": ""
-      },
-      {
         "id": "MHOVutBou3s",
         "title": "Reverend Insanity Volume 6 FULLY Explained",
         "link": "https://www.youtube.com/watch?v=MHOVutBou3s",
@@ -1381,15 +1372,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "u24nuIpKPoY",
-        "title": "Lord of Mysteries SEASON 2 | Official Trailer Reaction | 诡秘之主",
-        "link": "https://www.youtube.com/watch?v=u24nuIpKPoY",
-        "author": "FLEXIEJAYREACTS",
-        "published": "2026-12-08 13:21 UTC",
-        "published_at": 1796736083,
-        "summary": ""
-      },
-      {
         "id": "5vV_x-l-xKY",
         "title": "Lord of Mysteries Season 2 Trailer Reaction | 诡秘之主",
         "link": "https://www.youtube.com/watch?v=5vV_x-l-xKY",
@@ -2507,15 +2489,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "LSKmPudQUCs",
-        "title": "ROBLOX WOULD YOU RATHER: TEAMWORK OUTFIT TOWER (OBBY)",
-        "link": "https://www.youtube.com/watch?v=LSKmPudQUCs",
-        "author": "Kat and Foltyn",
-        "published": "2026-09-29 12:41 UTC",
-        "published_at": 1790685660,
-        "summary": ""
-      },
       {
         "id": "wCNmOvAii9c",
         "title": "BARRY’S ALIEN PRISON RUN EASY MODE! 🧟 JUSTICE BATON UNLOCK Challenge (Roblox Scary Obby)",
@@ -17077,6 +17050,24 @@
         "published": "2026-12-31 15:01 UTC",
         "published_at": 1798729260,
         "summary": ""
+      },
+      {
+        "id": "FsMZSVIZRFM",
+        "title": "Final Battle of Elbaph: Luffy, Loki & Gaban vs. Imu | One Piece Fan Animation",
+        "link": "https://www.youtube.com/watch?v=FsMZSVIZRFM",
+        "author": "反叛的抽卡师",
+        "published": "2026-12-30 18:41 UTC",
+        "published_at": 1798656101,
+        "summary": ""
+      },
+      {
+        "id": "MEVCkpveDGE",
+        "title": "Wanted Dead Or Alive | One Piece | Official Soundtrack | Netflix",
+        "link": "https://www.youtube.com/watch?v=MEVCkpveDGE",
+        "author": "Netflix Music",
+        "published": "2023-12-31 16:41 UTC",
+        "published_at": 1704040916,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18221,6 +18212,15 @@
         "author": "EonTalk",
         "published": "2025-12-31 16:01 UTC",
         "published_at": 1767196866,
+        "summary": ""
+      },
+      {
+        "id": "RlmVcQnvVPA",
+        "title": "Omniscient Reader’s Viewpoint Manhwa Mc is 😨🥶🥶",
+        "link": "https://www.youtube.com/watch?v=RlmVcQnvVPA",
+        "author": " All Manhwa 🥶",
+        "published": "2026-12-31 16:40 UTC",
+        "published_at": 1798735211,
         "summary": ""
       }
     ],
@@ -21285,6 +21285,15 @@
         "author": "Marvel HQ",
         "published": "2026-12-31 14:01 UTC",
         "published_at": 1798725672,
+        "summary": ""
+      },
+      {
+        "id": "MaBcpWPzmM8",
+        "title": "THANK YOU FOR EVERYTHING! MARVEL Strike Force",
+        "link": "https://www.youtube.com/watch?v=MaBcpWPzmM8",
+        "author": "Boilon",
+        "published": "2026-12-31 14:45 UTC",
+        "published_at": 1798728349,
         "summary": ""
       }
     ],
@@ -25553,10 +25562,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798735315.9586427,
-    "Omniscient Reader": 1798735331.2689693,
-    "Harry Potter": 1798735546.2386844,
-    "Marvel": 1798735549.2466433,
+    "One Piece": 1798738250.9125514,
+    "Omniscient Reader": 1798738255.2013988,
+    "Harry Potter": 1798738257.7224505,
+    "Marvel": 1798738259.9351854,
     "Academy Genius Blinker": 1798735551.1950064,
     "Reverend Insanity": 1798735552.8781266,
     "Lord of the Mysteries": 1798736460.32661,
@@ -25572,5 +25581,5 @@
     "Power Rangers": 1798737644.314936,
     "Short Drama": 1798737647.3200848
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
