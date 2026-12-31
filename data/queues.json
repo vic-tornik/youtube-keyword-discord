@@ -4274,15 +4274,6 @@
     ],
     "Minecraft": [
       {
-        "id": "0Cflwu65_5c",
-        "title": "MAIZEN: JJ and MIKE Prison guards vs DESTINY RUN vs BRAINROT",
-        "link": "https://www.youtube.com/watch?v=0Cflwu65_5c",
-        "author": "QubeCraft",
-        "published": "2026-12-28 14:31 UTC",
-        "published_at": 1798468264,
-        "summary": ""
-      },
-      {
         "id": "piJ6gK5wrT8",
         "title": "Which SMP has the BEST Minecraft Player?",
         "link": "https://www.youtube.com/watch?v=piJ6gK5wrT8",
@@ -6076,15 +6067,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "C9itwbrLmJQ",
-        "title": "Wuthering Waves 4.0 - All Bosses & Cutscene Full Story",
-        "link": "https://www.youtube.com/watch?v=C9itwbrLmJQ",
-        "author": "CyberYee",
-        "published": "2026-12-22 13:31 UTC",
-        "published_at": 1797946268,
-        "summary": ""
-      },
-      {
         "id": "xKVePD4-xwI",
         "title": "Wuthering Waves Embers of the Everbright Full Theme Song Lyrics | Time to Dream | Ali",
         "link": "https://www.youtube.com/watch?v=xKVePD4-xwI",
@@ -7868,15 +7850,6 @@
       }
     ],
     "Doraemon": [
-      {
-        "id": "i51qUPfNdU8",
-        "title": "ESPECIAL 1 HORA DE CAPÍTULOS NUEVOS DE DORAEMON",
-        "link": "https://www.youtube.com/watch?v=i51qUPfNdU8",
-        "author": "Doraemon Patakon",
-        "published": "2026-10-29 13:31 UTC",
-        "published_at": 1793280670,
-        "summary": ""
-      },
       {
         "id": "-Iev0IVcGhc",
         "title": "Doraemon New Episode In Hindi 🔥 | Doraemon Full Episode | Nobita & Doraemon | Hindi Cartoon",
@@ -19700,6 +19673,33 @@
         "published": "2026-09-30 18:20 UTC",
         "published_at": 1790792442,
         "summary": ""
+      },
+      {
+        "id": "St81cD_Eul4",
+        "title": "HARRY POTTER (2026) 1x1 & 1x2 Reaction! | Harry Potter and the Philosopher’s Stone Series",
+        "link": "https://www.youtube.com/watch?v=St81cD_Eul4",
+        "author": "CinePals",
+        "published": "2026-12-29 19:01 UTC",
+        "published_at": 1798570886,
+        "summary": ""
+      },
+      {
+        "id": "Qo4mo_i6yGI",
+        "title": "25 Things HBO Changed From the First Harry Potter",
+        "link": "https://www.youtube.com/watch?v=Qo4mo_i6yGI",
+        "author": "Did You Catch This?",
+        "published": "2026-12-27 19:01 UTC",
+        "published_at": 1798398086,
+        "summary": ""
+      },
+      {
+        "id": "EDmw6qg9Xoo",
+        "title": "On set with the cast of the new Harry Potter TV series | BBC News",
+        "link": "https://www.youtube.com/watch?v=EDmw6qg9Xoo",
+        "author": "BBC News",
+        "published": "2026-12-26 19:01 UTC",
+        "published_at": 1798311686,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -25645,10 +25645,10 @@
   "last_discovered_at": {
     "One Piece": 1798746060.2746336,
     "Omniscient Reader": 1798746062.4239204,
-    "Harry Potter": 1798743685.6142247,
-    "Marvel": 1798743688.4182615,
-    "Academy Genius Blinker": 1798744238.200822,
-    "Reverend Insanity": 1798744243.2684639,
+    "Harry Potter": 1798746658.4194522,
+    "Marvel": 1798746674.547978,
+    "Academy Genius Blinker": 1798746690.354759,
+    "Reverend Insanity": 1798746706.6157827,
     "Lord of the Mysteries": 1798744245.491596,
     "Roblox": 1798744248.5577064,
     "Minecraft": 1798744847.532292,
@@ -25662,5 +25662,5 @@
     "Power Rangers": 1798746048.4429238,
     "Short Drama": 1798746056.8317978
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
