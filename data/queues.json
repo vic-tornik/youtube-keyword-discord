@@ -19745,6 +19745,15 @@
         "published": "2026-12-26 22:01 UTC",
         "published_at": 1798322464,
         "summary": ""
+      },
+      {
+        "id": "ZE7h56xO0lk",
+        "title": "Harry Potter HBO Episode 1 Breakdown in Hindi | Hidden Details & Easter Eggs",
+        "link": "https://www.youtube.com/watch?v=ZE7h56xO0lk",
+        "author": "Anjali Govil",
+        "published": "2026-12-28 22:50 UTC",
+        "published_at": 1798498246,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21348,6 +21357,33 @@
         "author": "GodzillaMendoza and 2 more",
         "published": "2026-08-31 22:01 UTC",
         "published_at": 1788213669,
+        "summary": ""
+      },
+      {
+        "id": "uaIYyrLl1N8",
+        "title": "I OPENED A £1500+ MARVEL BOX!",
+        "link": "https://www.youtube.com/watch?v=uaIYyrLl1N8",
+        "author": "ZerkaaCards",
+        "published": "2026-12-31 18:50 UTC",
+        "published_at": 1798743051,
+        "summary": ""
+      },
+      {
+        "id": "5H5m6a4DtbY",
+        "title": "Marvel Games Will DOMINATE 2027",
+        "link": "https://www.youtube.com/watch?v=5H5m6a4DtbY",
+        "author": "Evan Filarca",
+        "published": "2026-12-31 18:50 UTC",
+        "published_at": 1798743051,
+        "summary": ""
+      },
+      {
+        "id": "V04XFKsl7tk",
+        "title": "The True Gods of Marvel",
+        "link": "https://www.youtube.com/watch?v=V04XFKsl7tk",
+        "author": "Yasin Çelik",
+        "published": "2026-12-31 15:50 UTC",
+        "published_at": 1798732248,
         "summary": ""
       }
     ],
@@ -25688,10 +25724,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798756845.8000364,
-    "Omniscient Reader": 1798756848.7548609,
-    "Harry Potter": 1798757445.38827,
-    "Marvel": 1798757450.051264,
+    "One Piece": 1798759867.1491644,
+    "Omniscient Reader": 1798759869.4280448,
+    "Harry Potter": 1798759871.8595636,
+    "Marvel": 1798759874.9275227,
     "Academy Genius Blinker": 1798757452.895543,
     "Reverend Insanity": 1798757455.2316344,
     "Lord of the Mysteries": 1798758080.6399412,
@@ -25707,5 +25743,5 @@
     "Power Rangers": 1798759254.6257322,
     "Short Drama": 1798759257.4847884
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
