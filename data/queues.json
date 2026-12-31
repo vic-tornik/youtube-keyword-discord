@@ -4108,6 +4108,15 @@
         "published": "2026-12-31 00:31 UTC",
         "published_at": 1798677065,
         "summary": ""
+      },
+      {
+        "id": "_jN0o9yMeMs",
+        "title": "If I Die, I Delete My Roblox Account...",
+        "link": "https://www.youtube.com/watch?v=_jN0o9yMeMs",
+        "author": "Bundun",
+        "published": "2026-12-30 16:40 UTC",
+        "published_at": 1798648851,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -7342,6 +7351,15 @@
         "author": "Zankon",
         "published": "2026-12-30 12:31 UTC",
         "published_at": 1798633883,
+        "summary": ""
+      },
+      {
+        "id": "leVuTWSnGaw",
+        "title": "Amethyst vs Cairn— Don’t Pull the Wrong One! | Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=leVuTWSnGaw",
+        "author": "RellaWaves",
+        "published": "2026-12-30 18:51 UTC",
+        "published_at": 1798656666,
         "summary": ""
       }
     ],
@@ -23795,10 +23813,10 @@
     "Marvel": 1798687257.6828244,
     "Academy Genius Blinker": 1798687264.8017812,
     "Reverend Insanity": 1798687271.4875426,
-    "Lord of the Mysteries": 1798684849.5276022,
-    "Roblox": 1798684852.562699,
-    "Minecraft": 1798685463.7845094,
-    "Wuthering Waves": 1798685466.706527,
+    "Lord of the Mysteries": 1798687850.9171255,
+    "Roblox": 1798687857.0925376,
+    "Minecraft": 1798687862.8998532,
+    "Wuthering Waves": 1798687867.2238483,
     "Doraemon": 1798685469.7009723,
     "Ben 10": 1798685473.1187727,
     "Pokémon": 1798686070.1168497,
@@ -23808,5 +23826,5 @@
     "Power Rangers": 1798686643.2016895,
     "Short Drama": 1798686646.4734023
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
