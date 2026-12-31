@@ -4274,15 +4274,6 @@
     ],
     "Minecraft": [
       {
-        "id": "piJ6gK5wrT8",
-        "title": "Which SMP has the BEST Minecraft Player?",
-        "link": "https://www.youtube.com/watch?v=piJ6gK5wrT8",
-        "author": "sweatgod",
-        "published": "2026-12-28 13:31 UTC",
-        "published_at": 1798464666,
-        "summary": ""
-      },
-      {
         "id": "f64IYwFnXB4",
         "title": "CAN THE WARDEN ARMY KILL THE WITHER STORM?",
         "link": "https://www.youtube.com/watch?v=f64IYwFnXB4",
@@ -6072,18 +6063,18 @@
         "published": "2026-12-31 10:20 UTC",
         "published_at": 1798712445,
         "summary": ""
+      },
+      {
+        "id": "eXko_qizZ6o",
+        "title": "new years eve minecraft",
+        "link": "https://www.youtube.com/watch?v=eXko_qizZ6o",
+        "author": "Freshlol",
+        "published": "2026-12-31 20:01 UTC",
+        "published_at": 1798747275,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
-      {
-        "id": "xKVePD4-xwI",
-        "title": "Wuthering Waves Embers of the Everbright Full Theme Song Lyrics | Time to Dream | Ali",
-        "link": "https://www.youtube.com/watch?v=xKVePD4-xwI",
-        "author": "LyricSlayer",
-        "published": "2026-12-15 13:31 UTC",
-        "published_at": 1797341469,
-        "summary": ""
-      },
       {
         "id": "bV3NtGU4zwo",
         "title": "My Honest Thoughts On The 4.0 Update | Wuthering Waves",
@@ -7877,15 +7868,6 @@
       }
     ],
     "Doraemon": [
-      {
-        "id": "-Iev0IVcGhc",
-        "title": "Doraemon New Episode In Hindi 🔥 | Doraemon Full Episode | Nobita & Doraemon | Hindi Cartoon",
-        "link": "https://www.youtube.com/watch?v=-Iev0IVcGhc",
-        "author": "Dream Script Ganu",
-        "published": "2026-09-29 13:31 UTC",
-        "published_at": 1790688671,
-        "summary": ""
-      },
       {
         "id": "VHQQ2wsuMlw",
         "title": "Doraemon new episode in hindi - without zoom effect - doraemon cartoon - doraemon new episode hindi ",
@@ -10559,6 +10541,15 @@
         "author": "TechyCrew",
         "published": "2026-12-31 14:20 UTC",
         "published_at": 1798726851,
+        "summary": ""
+      },
+      {
+        "id": "byZiN6L5lJM",
+        "title": "ChatGPT 6.3 Astra Made a Ben 10 Ultimate Alien Mod in Minecraft",
+        "link": "https://www.youtube.com/watch?v=byZiN6L5lJM",
+        "author": "Roch Dev",
+        "published": "2026-12-31 13:10 UTC",
+        "published_at": 1798722646,
         "summary": ""
       }
     ],
@@ -25678,10 +25669,10 @@
     "Reverend Insanity": 1798749680.6674848,
     "Lord of the Mysteries": 1798749695.6769664,
     "Roblox": 1798749710.685161,
-    "Minecraft": 1798747276.8452334,
-    "Wuthering Waves": 1798747282.7761955,
-    "Doraemon": 1798747842.6591187,
-    "Ben 10": 1798747845.5757604,
+    "Minecraft": 1798750270.7615788,
+    "Wuthering Waves": 1798750285.7689223,
+    "Doraemon": 1798750300.7726943,
+    "Ben 10": 1798750315.7782528,
     "Pokémon": 1798747849.2015376,
     "Tensura": 1798747851.5056343,
     "Oshi no Ko": 1798748460.9734836,
@@ -25689,5 +25680,5 @@
     "Power Rangers": 1798748492.5387735,
     "Short Drama": 1798748529.2258494
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
