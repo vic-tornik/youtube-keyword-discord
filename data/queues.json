@@ -19592,6 +19592,33 @@
         "published": "2026-05-31 15:20 UTC",
         "published_at": 1780240853,
         "summary": ""
+      },
+      {
+        "id": "Hqmn6zgdNCU",
+        "title": "Harry Potter x Draconia Malfoy : The Final Decision (Part 2) The Choice Change Everything",
+        "link": "https://www.youtube.com/watch?v=Hqmn6zgdNCU",
+        "author": "Black Manggo Mad House",
+        "published": "2026-12-30 16:01 UTC",
+        "published_at": 1798646471,
+        "summary": ""
+      },
+      {
+        "id": "RCDyLisLwjg",
+        "title": "Original Harry Potter Cast REACTS to the New HBO Series: Blessing or Hard Pass?",
+        "link": "https://www.youtube.com/watch?v=RCDyLisLwjg",
+        "author": "Cast Of Famous",
+        "published": "2026-12-27 16:01 UTC",
+        "published_at": 1798387271,
+        "summary": ""
+      },
+      {
+        "id": "Q3u8sp8I5x0",
+        "title": "Harry Meets Dobby | Full Scene | Harry Potter and the Chamber of Secrets",
+        "link": "https://www.youtube.com/watch?v=Q3u8sp8I5x0",
+        "author": "Harry Potter",
+        "published": "2026-03-31 16:01 UTC",
+        "published_at": 1774972871,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21159,6 +21186,15 @@
         "author": "Film Royalty",
         "published": "2026-12-10 15:20 UTC",
         "published_at": 1796916058,
+        "summary": ""
+      },
+      {
+        "id": "Mpm9r4b1dEA",
+        "title": "The Dark Avengers | Marvel's Avengers Assemble S2 E9 | Full Episode",
+        "link": "https://www.youtube.com/watch?v=Mpm9r4b1dEA",
+        "author": "Marvel HQ",
+        "published": "2026-12-31 14:01 UTC",
+        "published_at": 1798725672,
         "summary": ""
       }
     ],
@@ -25393,10 +25429,10 @@
   "last_discovered_at": {
     "One Piece": 1798735315.9586427,
     "Omniscient Reader": 1798735331.2689693,
-    "Harry Potter": 1798732869.9032152,
-    "Marvel": 1798732873.3802648,
-    "Academy Genius Blinker": 1798733437.2125456,
-    "Reverend Insanity": 1798733439.3306859,
+    "Harry Potter": 1798735546.2386844,
+    "Marvel": 1798735549.2466433,
+    "Academy Genius Blinker": 1798735551.1950064,
+    "Reverend Insanity": 1798735552.8781266,
     "Lord of the Mysteries": 1798733441.431291,
     "Roblox": 1798733444.441879,
     "Minecraft": 1798734048.4396365,
@@ -25410,5 +25446,5 @@
     "Power Rangers": 1798735263.7204494,
     "Short Drama": 1798735300.0904067
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
