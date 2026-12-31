@@ -1287,6 +1287,24 @@
         "published": "2026-12-31 05:20 UTC",
         "published_at": 1798694458,
         "summary": ""
+      },
+      {
+        "id": "Ez_JWRpz1c4",
+        "title": "A Demon Once More | Reverend Insanity Trailer | Dark Fantasy AI Film",
+        "link": "https://www.youtube.com/watch?v=Ez_JWRpz1c4",
+        "author": "Dreamovert Films",
+        "published": "2026-12-17 09:20 UTC",
+        "published_at": 1797499256,
+        "summary": ""
+      },
+      {
+        "id": "5oUuEt3FtqA",
+        "title": "Reverend Insanity Read Through Volume 2",
+        "link": "https://www.youtube.com/watch?v=5oUuEt3FtqA",
+        "author": "Anime Wiz",
+        "published": "2026-11-30 09:20 UTC",
+        "published_at": 1796030456,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -4170,6 +4188,15 @@
         "author": "AshFilms",
         "published": "2026-12-30 08:01 UTC",
         "published_at": 1798617670,
+        "summary": ""
+      },
+      {
+        "id": "DHdD42aKSPU",
+        "title": "I Found the DARK Truth Behind Ragdoll Game…",
+        "link": "https://www.youtube.com/watch?v=DHdD42aKSPU",
+        "author": "SenpaiUnlimited",
+        "published": "2026-12-31 04:30 UTC",
+        "published_at": 1798691457,
         "summary": ""
       }
     ],
@@ -24612,10 +24639,10 @@
     "Omniscient Reader": 1798711297.812043,
     "Harry Potter": 1798711313.2334454,
     "Marvel": 1798711328.740199,
-    "Academy Genius Blinker": 1798708854.2405858,
-    "Reverend Insanity": 1798708856.8939683,
-    "Lord of the Mysteries": 1798709455.1411803,
-    "Roblox": 1798709457.9744797,
+    "Academy Genius Blinker": 1798711847.5700183,
+    "Reverend Insanity": 1798711849.594141,
+    "Lord of the Mysteries": 1798711851.9102385,
+    "Roblox": 1798711854.9888086,
     "Minecraft": 1798709463.0787122,
     "Wuthering Waves": 1798709465.8228667,
     "Doraemon": 1798710067.813455,
@@ -24627,5 +24654,5 @@
     "Power Rangers": 1798710652.7600546,
     "Short Drama": 1798710657.1719801
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
