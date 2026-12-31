@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "-P5djiodEgw",
-        "title": "Reverend Insanity Volume 5 FULLY Explained",
-        "link": "https://www.youtube.com/watch?v=-P5djiodEgw",
-        "author": "Mr.Mysteries",
-        "published": "2026-09-29 13:21 UTC",
-        "published_at": 1790688080,
-        "summary": ""
-      },
-      {
         "id": "pwvidC6mtOs",
         "title": "Reverend Insanity Volume 4 FULLY Explained",
         "link": "https://www.youtube.com/watch?v=pwvidC6mtOs",
@@ -1381,15 +1372,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "8RoTDxwcztc",
-        "title": "The villain who traumatized an entire community with a single gesture",
-        "link": "https://www.youtube.com/watch?v=8RoTDxwcztc",
-        "author": "HeyRodi",
-        "published": "2026-08-29 13:21 UTC",
-        "published_at": 1788009684,
-        "summary": ""
-      },
-      {
         "id": "kQRGh0sp4ag",
         "title": "Lord of Mysteries Game Intro English Subtitles",
         "link": "https://www.youtube.com/watch?v=kQRGh0sp4ag",
@@ -2489,15 +2471,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "nU1eU6baVvM",
-        "title": "ALL 1000 POLICE vs ALL PRISONERS BOSSES IN REAL LIFE BARRY PRISON RUN Obby Update - Roblox Gameplay",
-        "link": "https://www.youtube.com/watch?v=nU1eU6baVvM",
-        "author": "Billion Plus",
-        "published": "2026-12-28 13:21 UTC",
-        "published_at": 1798464087,
-        "summary": ""
-      },
       {
         "id": "7cMgGgJCxsQ",
         "title": "Can I Survive the BLEAK..! Roblox 😱",
@@ -4287,6 +4260,15 @@
         "author": "Suslik Roblox",
         "published": "2026-12-31 15:10 UTC",
         "published_at": 1798729847,
+        "summary": ""
+      },
+      {
+        "id": "2VONAE2g_1w",
+        "title": "ROBLOX 100 MILES DOWN THE RIVER..",
+        "link": "https://www.youtube.com/watch?v=2VONAE2g_1w",
+        "author": "Foltyn",
+        "published": "2026-12-31 14:01 UTC",
+        "published_at": 1798725669,
         "summary": ""
       }
     ],
@@ -25692,10 +25674,10 @@
     "Omniscient Reader": 1798749090.8397317,
     "Harry Potter": 1798749105.8438833,
     "Marvel": 1798749120.847599,
-    "Academy Genius Blinker": 1798746690.354759,
-    "Reverend Insanity": 1798746706.6157827,
-    "Lord of the Mysteries": 1798747266.0531652,
-    "Roblox": 1798747273.3584454,
+    "Academy Genius Blinker": 1798749665.6568356,
+    "Reverend Insanity": 1798749680.6674848,
+    "Lord of the Mysteries": 1798749695.6769664,
+    "Roblox": 1798749710.685161,
     "Minecraft": 1798747276.8452334,
     "Wuthering Waves": 1798747282.7761955,
     "Doraemon": 1798747842.6591187,
@@ -25707,5 +25689,5 @@
     "Power Rangers": 1798748492.5387735,
     "Short Drama": 1798748529.2258494
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
