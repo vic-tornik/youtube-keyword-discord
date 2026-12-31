@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "VsUgteh5tsg",
-        "title": "\"Reverend Insanity's author was diagnosed with depression\" || Reverend Insanity || Webnovel Manhua",
-        "link": "https://www.youtube.com/watch?v=VsUgteh5tsg",
-        "author": "404Peak",
-        "published": "2026-11-29 13:21 UTC",
-        "published_at": 1795958479,
-        "summary": ""
-      },
-      {
         "id": "w47LLDsKywc",
         "title": "The darkest piece of fiction. reverend insanity  ",
         "link": "https://www.youtube.com/watch?v=w47LLDsKywc",
@@ -1390,15 +1381,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "75ofUH3Q1gM",
-        "title": "Lord of the Mysteries Volume 1 FULLY Explained",
-        "link": "https://www.youtube.com/watch?v=75ofUH3Q1gM",
-        "author": "Mr.Mysteries",
-        "published": "2026-12-08 13:21 UTC",
-        "published_at": 1796736083,
-        "summary": ""
-      },
-      {
         "id": "u24nuIpKPoY",
         "title": "Lord of Mysteries SEASON 2 | Official Trailer Reaction | 诡秘之主",
         "link": "https://www.youtube.com/watch?v=u24nuIpKPoY",
@@ -2525,15 +2507,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "xR4Cj7RPLik",
-        "title": "I Had The Craziest Time in Roblox BrookHaven",
-        "link": "https://www.youtube.com/watch?v=xR4Cj7RPLik",
-        "author": "Yolanda Games",
-        "published": "2026-09-29 12:41 UTC",
-        "published_at": 1790685663,
-        "summary": ""
-      },
       {
         "id": "LSKmPudQUCs",
         "title": "ROBLOX WOULD YOU RATHER: TEAMWORK OUTFIT TOWER (OBBY)",
@@ -7892,6 +7865,33 @@
         "published": "2026-12-31 13:03 UTC",
         "published_at": 1798722223,
         "summary": ""
+      },
+      {
+        "id": "Lid7WJnsvNM",
+        "title": "Amethyst OFFICIAL GAMEPLAY ANIMATIONS- Wuthering waves 4.1",
+        "link": "https://www.youtube.com/watch?v=Lid7WJnsvNM",
+        "author": "ChaosXP",
+        "published": "2026-12-31 04:31 UTC",
+        "published_at": 1798691467,
+        "summary": ""
+      },
+      {
+        "id": "xWB-GFW3VvE",
+        "title": "Amethyst vs Cairn: WuWa 4.1 Is an Astrite NIGHTMARE! wuthringwaves",
+        "link": "https://www.youtube.com/watch?v=xWB-GFW3VvE",
+        "author": "VeeDizzy | Wuthering Waves and AniFlip",
+        "published": "2026-12-30 15:31 UTC",
+        "published_at": 1798644667,
+        "summary": ""
+      },
+      {
+        "id": "0WMTfFY2Sko",
+        "title": "BIG UPDATE!!! 4.0-4.4 RERUN BANNERS ROADMAP! TRIPLE RERUNS, REVERB BANNERS & MORE! [Wuthering Waves]",
+        "link": "https://www.youtube.com/watch?v=0WMTfFY2Sko",
+        "author": "Legion - Waves",
+        "published": "2026-12-24 15:31 UTC",
+        "published_at": 1798126267,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -10514,6 +10514,24 @@
         "author": "Maizen Shorts",
         "published": "2026-12-27 14:50 UTC",
         "published_at": 1798383053,
+        "summary": ""
+      },
+      {
+        "id": "DgBYtCHy_fI",
+        "title": "BEN 23 ALL ALIENS! 🔥 EVERY ALIEN TRANSFORMATION v0.17 | Ben 10 GALVAN 4K",
+        "link": "https://www.youtube.com/watch?v=DgBYtCHy_fI",
+        "author": "Saturo Gojo Gaming",
+        "published": "2026-12-31 14:40 UTC",
+        "published_at": 1798728052,
+        "summary": ""
+      },
+      {
+        "id": "IB8tRb68_7s",
+        "title": "Ultimate Ben 10K vs Naruto",
+        "link": "https://www.youtube.com/watch?v=IB8tRb68_7s",
+        "author": "H- Mation",
+        "published": "2026-12-31 12:40 UTC",
+        "published_at": 1798720852,
         "summary": ""
       }
     ],
@@ -25354,10 +25372,10 @@
     "Reverend Insanity": 1798733439.3306859,
     "Lord of the Mysteries": 1798733441.431291,
     "Roblox": 1798733444.441879,
-    "Minecraft": 1798731065.0269806,
-    "Wuthering Waves": 1798731068.0037775,
-    "Doraemon": 1798731649.2682717,
-    "Ben 10": 1798731652.3967216,
+    "Minecraft": 1798734048.4396365,
+    "Wuthering Waves": 1798734050.9668736,
+    "Doraemon": 1798734053.1012774,
+    "Ben 10": 1798734055.6048336,
     "Pokémon": 1798731655.121505,
     "Tensura": 1798731659.1600127,
     "Oshi no Ko": 1798732256.177968,
@@ -25365,5 +25383,5 @@
     "Power Rangers": 1798732266.9949636,
     "Short Drama": 1798732277.0272284
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
