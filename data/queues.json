@@ -7622,6 +7622,24 @@
         "published": "2024-12-31 08:01 UTC",
         "published_at": 1735632078,
         "summary": ""
+      },
+      {
+        "id": "D9-EEQ6vXDo",
+        "title": "I Played Wuthering Waves For The First Time",
+        "link": "https://www.youtube.com/watch?v=D9-EEQ6vXDo",
+        "author": "Brandon Talks",
+        "published": "2026-12-31 04:50 UTC",
+        "published_at": 1798692645,
+        "summary": ""
+      },
+      {
+        "id": "mywCMMyfhzM",
+        "title": "AMETHYST GAMEPLAY FULLY REVEALED! ANOTHER DUAL DPS",
+        "link": "https://www.youtube.com/watch?v=mywCMMyfhzM",
+        "author": "Faello",
+        "published": "2026-12-31 04:50 UTC",
+        "published_at": 1798692644,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -24668,10 +24686,10 @@
     "Marvel": 1798708852.2982075,
     "Academy Genius Blinker": 1798708854.2405858,
     "Reverend Insanity": 1798708856.8939683,
-    "Lord of the Mysteries": 1798706168.14255,
-    "Roblox": 1798706171.229666,
-    "Minecraft": 1798707042.6732926,
-    "Wuthering Waves": 1798707045.2226427,
+    "Lord of the Mysteries": 1798709455.1411803,
+    "Roblox": 1798709457.9744797,
+    "Minecraft": 1798709463.0787122,
+    "Wuthering Waves": 1798709465.8228667,
     "Doraemon": 1798707047.1636918,
     "Ben 10": 1798707049.9958658,
     "Pokémon": 1798707666.5351703,
@@ -24681,5 +24699,5 @@
     "Power Rangers": 1798708246.4284437,
     "Short Drama": 1798708249.2047887
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
