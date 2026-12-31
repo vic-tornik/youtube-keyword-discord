@@ -17068,6 +17068,15 @@
         "published": "2023-12-31 16:41 UTC",
         "published_at": 1704040916,
         "summary": ""
+      },
+      {
+        "id": "Gxmf2EnXCM0",
+        "title": "JOKER KARTEL - ON3 LIFE • ONE PI3CE",
+        "link": "https://www.youtube.com/watch?v=Gxmf2EnXCM0",
+        "author": "JOKER KARTEL and 3 more",
+        "published": "2026-11-30 17:30 UTC",
+        "published_at": 1796059849,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -23720,6 +23729,51 @@
         "published": "2022-12-31 16:41 UTC",
         "published_at": 1672504863,
         "summary": ""
+      },
+      {
+        "id": "gLs9FLdVlWw",
+        "title": "PsyopAnime - MMPR Tech Demo",
+        "link": "https://www.youtube.com/watch?v=gLs9FLdVlWw",
+        "author": "PsyopAnime",
+        "published": "2026-12-17 17:20 UTC",
+        "published_at": 1797528044,
+        "summary": ""
+      },
+      {
+        "id": "xSo_L6AD0oY",
+        "title": "Power Rangers Dino Charge | Full Episodes 12 to 22 | Mini Movie | Action for Kids",
+        "link": "https://www.youtube.com/watch?v=xSo_L6AD0oY",
+        "author": "Power Rangers Kids - Official Channel",
+        "published": "2025-12-31 17:20 UTC",
+        "published_at": 1767201644,
+        "summary": ""
+      },
+      {
+        "id": "0_4AjhxOG9g",
+        "title": "🔴 LIVE 24/7 | Power Rangers Megaforce & SuperMega Force | Full Episodes | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=0_4AjhxOG9g",
+        "author": "Power Rangers Official",
+        "published": "2025-12-31 17:20 UTC",
+        "published_at": 1767201644,
+        "summary": ""
+      },
+      {
+        "id": "Xhga48uyB3U",
+        "title": "Grid Connection, Dimensions In Danger & Legendary Battle | Mini Movie | Power Rangers Videos",
+        "link": "https://www.youtube.com/watch?v=Xhga48uyB3U",
+        "author": "Power Rangers Official",
+        "published": "2024-12-31 17:20 UTC",
+        "published_at": 1735665644,
+        "summary": ""
+      },
+      {
+        "id": "zZz91aicTuU",
+        "title": "Power Rangers Ninja Kidz Battle with Healthbars!",
+        "link": "https://www.youtube.com/watch?v=zZz91aicTuU",
+        "author": "Ninja Kidz TV",
+        "published": "2018-12-31 17:20 UTC",
+        "published_at": 1546276844,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -25513,12 +25567,21 @@
         "published": "2026-12-31 13:51 UTC",
         "published_at": 1798725074,
         "summary": ""
+      },
+      {
+        "id": "iOBFj53Vf1k",
+        "title": "[Manga Dub] My Stepdaughter Called Me a 'Fake Dad' Before Her Wedding, So I Canceled It",
+        "link": "https://www.youtube.com/watch?v=iOBFj53Vf1k",
+        "author": "Yomeko's Manga",
+        "published": "2026-12-31 14:20 UTC",
+        "published_at": 1798726847,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798738250.9125514,
-    "Omniscient Reader": 1798738255.2013988,
+    "One Piece": 1798740665.1358407,
+    "Omniscient Reader": 1798740668.083419,
     "Harry Potter": 1798738257.7224505,
     "Marvel": 1798738259.9351854,
     "Academy Genius Blinker": 1798738864.5373042,
@@ -25533,8 +25596,8 @@
     "Tensura": 1798740075.3681953,
     "Oshi no Ko": 1798740078.2338088,
     "Sword of Coming": 1798740082.5105803,
-    "Power Rangers": 1798737644.314936,
-    "Short Drama": 1798737647.3200848
+    "Power Rangers": 1798740655.0938096,
+    "Short Drama": 1798740661.6776671
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
