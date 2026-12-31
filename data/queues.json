@@ -17095,6 +17095,15 @@
         "published": "2026-12-31 12:01 UTC",
         "published_at": 1798718478,
         "summary": ""
+      },
+      {
+        "id": "42KawyBdd2Y",
+        "title": "LEVEL 100 ELBAPH LUFFY GAMEPLAY | ONE PIECE BOUNTY RUSH | OPBR",
+        "link": "https://www.youtube.com/watch?v=42KawyBdd2Y",
+        "author": "Syu OPBR",
+        "published": "2026-12-31 08:41 UTC",
+        "published_at": 1798706460,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -19727,6 +19736,15 @@
         "published": "2026-12-26 19:01 UTC",
         "published_at": 1798311686,
         "summary": ""
+      },
+      {
+        "id": "dAFi4dHDFXw",
+        "title": "Harry Potter Life In The Wizarding World Compilation",
+        "link": "https://www.youtube.com/watch?v=dAFi4dHDFXw",
+        "author": "Harry Potter",
+        "published": "2026-03-31 19:50 UTC",
+        "published_at": 1774986659,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21303,6 +21321,33 @@
         "author": "Midnight Marvel",
         "published": "2026-04-30 18:20 UTC",
         "published_at": 1777573247,
+        "summary": ""
+      },
+      {
+        "id": "DMMN2JYeRVg",
+        "title": "The Movie That Forced Marvel to Pivot to Avengers: Doomsday",
+        "link": "https://www.youtube.com/watch?v=DMMN2JYeRVg",
+        "author": "Black Lion",
+        "published": "2026-11-30 19:51 UTC",
+        "published_at": 1796068275,
+        "summary": ""
+      },
+      {
+        "id": "4s80qRL_KSo",
+        "title": "Marvel's Most Irredeemable Villain",
+        "link": "https://www.youtube.com/watch?v=4s80qRL_KSo",
+        "author": "Mullet-Man Comics",
+        "published": "2026-03-31 19:51 UTC",
+        "published_at": 1774986675,
+        "summary": ""
+      },
+      {
+        "id": "18TVh6Y2e_4",
+        "title": "The Dark and Depressing World of Marvel Ruins",
+        "link": "https://www.youtube.com/watch?v=18TVh6Y2e_4",
+        "author": "Into the Depths",
+        "published": "2023-12-31 19:51 UTC",
+        "published_at": 1704052275,
         "summary": ""
       }
     ],
@@ -25643,10 +25688,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798746060.2746336,
-    "Omniscient Reader": 1798746062.4239204,
-    "Harry Potter": 1798746658.4194522,
-    "Marvel": 1798746674.547978,
+    "One Piece": 1798749075.8389394,
+    "Omniscient Reader": 1798749090.8397317,
+    "Harry Potter": 1798749105.8438833,
+    "Marvel": 1798749120.847599,
     "Academy Genius Blinker": 1798746690.354759,
     "Reverend Insanity": 1798746706.6157827,
     "Lord of the Mysteries": 1798747266.0531652,
@@ -25662,5 +25707,5 @@
     "Power Rangers": 1798748492.5387735,
     "Short Drama": 1798748529.2258494
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
