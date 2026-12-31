@@ -4090,6 +4090,15 @@
         "published": "2026-12-30 16:40 UTC",
         "published_at": 1798648851,
         "summary": ""
+      },
+      {
+        "id": "pk0uc-onXrc",
+        "title": "Roblox, But One Of Us is a MONSTER... (The Bleak)",
+        "link": "https://www.youtube.com/watch?v=pk0uc-onXrc",
+        "author": "squareheads",
+        "published": "2026-12-30 12:30 UTC",
+        "published_at": 1798633855,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -24090,10 +24099,10 @@
     "Omniscient Reader": 1798689676.0085375,
     "Harry Potter": 1798689678.5550249,
     "Marvel": 1798689682.6759496,
-    "Academy Genius Blinker": 1798687264.8017812,
-    "Reverend Insanity": 1798687271.4875426,
-    "Lord of the Mysteries": 1798687850.9171255,
-    "Roblox": 1798687857.0925376,
+    "Academy Genius Blinker": 1798690245.095024,
+    "Reverend Insanity": 1798690247.483906,
+    "Lord of the Mysteries": 1798690251.5105531,
+    "Roblox": 1798690254.8924546,
     "Minecraft": 1798687862.8998532,
     "Wuthering Waves": 1798687867.2238483,
     "Doraemon": 1798688444.025271,
@@ -24105,5 +24114,5 @@
     "Power Rangers": 1798689054.315283,
     "Short Drama": 1798689058.514693
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
