@@ -12344,6 +12344,15 @@
         "published": "2026-12-31 16:00 UTC",
         "published_at": 1798732859,
         "summary": ""
+      },
+      {
+        "id": "khPd1Cwi-Rc",
+        "title": "Pokemon Platinum Kaizo: Gym 5",
+        "link": "https://www.youtube.com/watch?v=khPd1Cwi-Rc",
+        "author": "WolfeyVGC",
+        "published": "2026-12-31 21:40 UTC",
+        "published_at": 1798753253,
+        "summary": ""
       }
     ],
     "Tensura": [
@@ -25673,12 +25682,12 @@
     "Wuthering Waves": 1798755638.134642,
     "Doraemon": 1798755640.604604,
     "Ben 10": 1798755643.0365605,
-    "Pokémon": 1798753253.7450366,
-    "Tensura": 1798753257.563901,
-    "Oshi no Ko": 1798753874.7619073,
-    "Sword of Coming": 1798753889.6074247,
+    "Pokémon": 1798756284.7650888,
+    "Tensura": 1798756299.7811155,
+    "Oshi no Ko": 1798756314.7916305,
+    "Sword of Coming": 1798756329.8067799,
     "Power Rangers": 1798753904.4847174,
     "Short Drama": 1798753940.837675
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 16
 }
