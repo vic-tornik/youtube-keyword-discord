@@ -6090,6 +6090,15 @@
         "published": "2026-12-31 11:01 UTC",
         "published_at": 1798714870,
         "summary": ""
+      },
+      {
+        "id": "mgWnHRxOr4k",
+        "title": "POOR vs RICH TREEHOUSE in Minecraft!",
+        "link": "https://www.youtube.com/watch?v=mgWnHRxOr4k",
+        "author": "Cadres",
+        "published": "2026-12-31 12:31 UTC",
+        "published_at": 1798720270,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7874,6 +7883,15 @@
         "published": "2026-12-29 17:50 UTC",
         "published_at": 1798566644,
         "summary": ""
+      },
+      {
+        "id": "t7ZBN9N5s5U",
+        "title": "🔴 Wuthering Waves 4.0 - New Main Story Quest Full Playthrough Livestream (WuWa 4.0)",
+        "link": "https://www.youtube.com/watch?v=t7ZBN9N5s5U",
+        "author": "Rubhen925",
+        "published": "2026-12-22 18:31 UTC",
+        "published_at": 1797964284,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -9207,6 +9225,15 @@
         "author": "doremon_ksnckasi",
         "published": "2026-12-17 17:50 UTC",
         "published_at": 1797529851,
+        "summary": ""
+      },
+      {
+        "id": "TUoFXvShKgE",
+        "title": "Doraemon: Nobita’s Great Adventure in the Antarctic Kachi Kochi! 🧊❄️ | Full new Movie Hindi",
+        "link": "https://www.youtube.com/watch?v=TUoFXvShKgE",
+        "author": "RAGNERHITS and Saad Siddque",
+        "published": "2026-12-17 18:40 UTC",
+        "published_at": 1797532840,
         "summary": ""
       }
     ],
@@ -25606,10 +25633,10 @@
     "Reverend Insanity": 1798744243.2684639,
     "Lord of the Mysteries": 1798744245.491596,
     "Roblox": 1798744248.5577064,
-    "Minecraft": 1798741874.7192807,
-    "Wuthering Waves": 1798741884.7770996,
-    "Doraemon": 1798742440.9258223,
-    "Ben 10": 1798742445.2731223,
+    "Minecraft": 1798744847.532292,
+    "Wuthering Waves": 1798744850.8270075,
+    "Doraemon": 1798744856.9189253,
+    "Ben 10": 1798744862.2218626,
     "Pokémon": 1798742448.0303845,
     "Tensura": 1798742450.3199558,
     "Oshi no Ko": 1798743053.1252377,
@@ -25617,5 +25644,5 @@
     "Power Rangers": 1798743061.49457,
     "Short Drama": 1798743064.9178965
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
