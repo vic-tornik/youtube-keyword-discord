@@ -1350,6 +1350,15 @@
         "published": "2026-12-17 18:20 UTC",
         "published_at": 1797531652,
         "summary": ""
+      },
+      {
+        "id": "9-1sH_bm4Xk",
+        "title": "Reverend Insanity Is Unbanned? The $10 Book, The Contest, and The Catch",
+        "link": "https://www.youtube.com/watch?v=9-1sH_bm4Xk",
+        "author": "Jon - System Fanatic ",
+        "published": "2026-12-31 15:50 UTC",
+        "published_at": 1798732254,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -2431,6 +2440,15 @@
         "author": "SentientBamboo",
         "published": "2025-12-31 19:10 UTC",
         "published_at": 1767208245,
+        "summary": ""
+      },
+      {
+        "id": "vEzAPZxJIa8",
+        "title": "Dark Dream (《诡秘之主小丑篇》动画片尾曲)",
+        "link": "https://www.youtube.com/watch?v=vEzAPZxJIa8",
+        "author": "Curley G",
+        "published": "2026-12-31 23:01 UTC",
+        "published_at": 1798758080,
         "summary": ""
       }
     ],
@@ -25728,10 +25746,10 @@
     "Omniscient Reader": 1798759869.4280448,
     "Harry Potter": 1798759871.8595636,
     "Marvel": 1798759874.9275227,
-    "Academy Genius Blinker": 1798757452.895543,
-    "Reverend Insanity": 1798757455.2316344,
-    "Lord of the Mysteries": 1798758080.6399412,
-    "Roblox": 1798758086.5998259,
+    "Academy Genius Blinker": 1798760438.146348,
+    "Reverend Insanity": 1798760441.74721,
+    "Lord of the Mysteries": 1798760447.5470104,
+    "Roblox": 1798760450.8858802,
     "Minecraft": 1798758090.8468578,
     "Wuthering Waves": 1798758093.6531644,
     "Doraemon": 1798758672.5962162,
@@ -25743,5 +25761,5 @@
     "Power Rangers": 1798759254.6257322,
     "Short Drama": 1798759257.4847884
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
