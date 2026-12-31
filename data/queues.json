@@ -17014,6 +17014,33 @@
         "published": "2026-11-30 17:30 UTC",
         "published_at": 1796059849,
         "summary": ""
+      },
+      {
+        "id": "0U7xptEr4Ok",
+        "title": "I Still Can't Believe THIS Happened",
+        "link": "https://www.youtube.com/watch?v=0U7xptEr4Ok",
+        "author": "GrandLineReview",
+        "published": "2026-12-31 12:11 UTC",
+        "published_at": 1798719063,
+        "summary": ""
+      },
+      {
+        "id": "fmWwTrHW-kg",
+        "title": "ONE PIECE drawing by Eiichiro Oda",
+        "link": "https://www.youtube.com/watch?v=fmWwTrHW-kg",
+        "author": "MANGA Plus by SHUEISHA",
+        "published": "2026-12-30 18:11 UTC",
+        "published_at": 1798654263,
+        "summary": ""
+      },
+      {
+        "id": "qlfvCTrCOTA",
+        "title": "Moments When One Piece Characters Shocked Everyone With Their Devil Fruit Power",
+        "link": "https://www.youtube.com/watch?v=qlfvCTrCOTA",
+        "author": "Anime Flex TV",
+        "published": "2026-08-31 18:11 UTC",
+        "published_at": 1788199863,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18149,6 +18176,15 @@
         "author": " All Manhwa 🥶",
         "published": "2026-12-31 16:40 UTC",
         "published_at": 1798735211,
+        "summary": ""
+      },
+      {
+        "id": "ZonLENPJFLs",
+        "title": "[LINE WEBTOON] \"Omniscient Reader\" Trailer",
+        "link": "https://www.youtube.com/watch?v=ZonLENPJFLs",
+        "author": "WEBTOON Indonesia",
+        "published": "2020-12-31 18:11 UTC",
+        "published_at": 1609438267,
         "summary": ""
       }
     ],
@@ -19618,6 +19654,15 @@
         "author": "Harry Potter",
         "published": "2026-03-31 16:01 UTC",
         "published_at": 1774972871,
+        "summary": ""
+      },
+      {
+        "id": "qfrD7LGy3iM",
+        "title": "If Harry Potter was in 2026",
+        "link": "https://www.youtube.com/watch?v=qfrD7LGy3iM",
+        "author": "Josiah Schneider",
+        "published": "2026-09-30 18:20 UTC",
+        "published_at": 1790792442,
         "summary": ""
       }
     ],
@@ -21186,6 +21231,24 @@
         "author": "Boilon",
         "published": "2026-12-31 14:45 UTC",
         "published_at": 1798728349,
+        "summary": ""
+      },
+      {
+        "id": "HvhOdM3OYQQ",
+        "title": "John Walker Just Keeps Winning - How Marvel Accidently Created The GOAT Of The Multiverse Saga",
+        "link": "https://www.youtube.com/watch?v=HvhOdM3OYQQ",
+        "author": "Loomar",
+        "published": "2026-12-30 18:20 UTC",
+        "published_at": 1798654846,
+        "summary": ""
+      },
+      {
+        "id": "nl6Y84OvK5k",
+        "title": "The Entire MCU Timeline To Fall Asleep To",
+        "link": "https://www.youtube.com/watch?v=nl6Y84OvK5k",
+        "author": "Midnight Marvel",
+        "published": "2026-04-30 18:20 UTC",
+        "published_at": 1777573247,
         "summary": ""
       }
     ],
@@ -25526,10 +25589,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798740665.1358407,
-    "Omniscient Reader": 1798740668.083419,
-    "Harry Potter": 1798741244.221088,
-    "Marvel": 1798741247.0689082,
+    "One Piece": 1798743679.1181812,
+    "Omniscient Reader": 1798743682.567287,
+    "Harry Potter": 1798743685.6142247,
+    "Marvel": 1798743688.4182615,
     "Academy Genius Blinker": 1798741249.2731922,
     "Reverend Insanity": 1798741253.143691,
     "Lord of the Mysteries": 1798741856.423038,
@@ -25545,5 +25608,5 @@
     "Power Rangers": 1798743061.49457,
     "Short Drama": 1798743064.9178965
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
