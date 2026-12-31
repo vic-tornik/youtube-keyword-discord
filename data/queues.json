@@ -22847,6 +22847,15 @@
         "published": "2023-12-31 06:10 UTC",
         "published_at": 1704003054,
         "summary": ""
+      },
+      {
+        "id": "Nd_qI9rIXOk",
+        "title": "POWER RANGERS (DINO THUNDER)",
+        "link": "https://www.youtube.com/watch?v=Nd_qI9rIXOk",
+        "author": "DARIUS REIG - Topic",
+        "published": "2026-12-31 08:20 UTC",
+        "published_at": 1798705252,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -24640,12 +24649,21 @@
         "published": "2026-10-31 06:10 UTC",
         "published_at": 1793427057,
         "summary": ""
+      },
+      {
+        "id": "HhiLWaqBGh8",
+        "title": "[Manga Dub] A Poor Mom Was Stuck With 300 Canceled Lunches. My Whole Club Stepped In... [RomCom]",
+        "link": "https://www.youtube.com/watch?v=HhiLWaqBGh8",
+        "author": "Runa's RomCom Mangas",
+        "published": "2026-12-30 08:20 UTC",
+        "published_at": 1798618856,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798705899.003683,
-    "Omniscient Reader": 1798705914.0111601,
+    "One Piece": 1798708251.4017725,
+    "Omniscient Reader": 1798708253.2951982,
     "Harry Potter": 1798705929.0172176,
     "Marvel": 1798705944.0233996,
     "Academy Genius Blinker": 1798706164.568123,
@@ -24660,8 +24678,8 @@
     "Tensura": 1798707668.5569758,
     "Oshi no Ko": 1798707670.3888261,
     "Sword of Coming": 1798707672.7294462,
-    "Power Rangers": 1798705252.7338483,
-    "Short Drama": 1798705255.783701
+    "Power Rangers": 1798708246.4284437,
+    "Short Drama": 1798708249.2047887
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
