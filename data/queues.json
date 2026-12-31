@@ -22388,6 +22388,24 @@
         "published": "2017-12-31 03:10 UTC",
         "published_at": 1514689843,
         "summary": ""
+      },
+      {
+        "id": "PCihplpZNCQ",
+        "title": "Every Zord Ever Used by a Red Ranger to Save the World | NERD EMPIRE",
+        "link": "https://www.youtube.com/watch?v=PCihplpZNCQ",
+        "author": "𝙉𝙚𝙧𝙙 𝙀𝙢𝙥𝙞𝙧𝙚",
+        "published": "2026-12-19 03:50 UTC",
+        "published_at": 1797652252,
+        "summary": ""
+      },
+      {
+        "id": "_lWe-oO5a8E",
+        "title": "Power Rangers But With Toys",
+        "link": "https://www.youtube.com/watch?v=_lWe-oO5a8E",
+        "author": "Toy Life Animations",
+        "published": "2024-12-31 03:50 UTC",
+        "published_at": 1735617054,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -24136,12 +24154,57 @@
         "published": "2026-02-28 03:10 UTC",
         "published_at": 1772248245,
         "summary": ""
+      },
+      {
+        "id": "Mdw8E9jM0yw",
+        "title": "He Died in a Fire, Then Got Magic to Protect His New Family | Manga Recap",
+        "link": "https://www.youtube.com/watch?v=Mdw8E9jM0yw",
+        "author": "ZOYO Manga",
+        "published": "2026-12-26 03:50 UTC",
+        "published_at": 1798257056,
+        "summary": ""
+      },
+      {
+        "id": "n3jphLfM9qY",
+        "title": "He Woke Up in an Adult RPG Game and Went Straight for the Bosses | Manga Recap",
+        "link": "https://www.youtube.com/watch?v=n3jphLfM9qY",
+        "author": "OtherWorld Toons and Manga Hikikomori",
+        "published": "2026-11-30 03:50 UTC",
+        "published_at": 1796010656,
+        "summary": ""
+      },
+      {
+        "id": "EKFIfZiVz50",
+        "title": "10-Year-Old Boy Surpasses All His Siblings in the World's #1 Swordmaster Family! - Manhwa Recap",
+        "link": "https://www.youtube.com/watch?v=EKFIfZiVz50",
+        "author": "Manhwa Fresh",
+        "published": "2026-09-30 03:50 UTC",
+        "published_at": 1790740256,
+        "summary": ""
+      },
+      {
+        "id": "2i53lBXn9eU",
+        "title": "This Is The BEST Manhwa You'll SEE This Year! - Manhwa Recap",
+        "link": "https://www.youtube.com/watch?v=2i53lBXn9eU",
+        "author": "Frieren Manhwa",
+        "published": "2026-08-31 03:50 UTC",
+        "published_at": 1788148256,
+        "summary": ""
+      },
+      {
+        "id": "1tyY4d7S5pA",
+        "title": "He Was Summoned to Another World, but Thrown Away to Die for Being Useless - Manga Recap",
+        "link": "https://www.youtube.com/watch?v=1tyY4d7S5pA",
+        "author": "Sante Diame",
+        "published": "2026-07-31 03:50 UTC",
+        "published_at": 1785469856,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798689673.5326676,
-    "Omniscient Reader": 1798689676.0085375,
+    "One Piece": 1798692050.6356936,
+    "Omniscient Reader": 1798692053.4019163,
     "Harry Potter": 1798689678.5550249,
     "Marvel": 1798689682.6759496,
     "Academy Genius Blinker": 1798690245.095024,
@@ -24156,8 +24219,8 @@
     "Tensura": 1798691456.7436032,
     "Oshi no Ko": 1798691458.989671,
     "Sword of Coming": 1798691461.5451345,
-    "Power Rangers": 1798689054.315283,
-    "Short Drama": 1798689058.514693
+    "Power Rangers": 1798692044.0055625,
+    "Short Drama": 1798692047.3840792
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
