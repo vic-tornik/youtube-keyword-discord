@@ -6099,6 +6099,15 @@
         "published": "2026-12-31 04:20 UTC",
         "published_at": 1798690845,
         "summary": ""
+      },
+      {
+        "id": "IgQcSJPkz44",
+        "title": "I've NEVER seen something like this...",
+        "link": "https://www.youtube.com/watch?v=IgQcSJPkz44",
+        "author": "Jack Aven",
+        "published": "2026-12-31 11:01 UTC",
+        "published_at": 1798714870,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -25471,10 +25480,10 @@
     "Reverend Insanity": 1798738866.5890434,
     "Lord of the Mysteries": 1798738868.701362,
     "Roblox": 1798738872.46443,
-    "Minecraft": 1798736469.0805936,
-    "Wuthering Waves": 1798736473.562013,
-    "Doraemon": 1798737045.7475548,
-    "Ben 10": 1798737048.0995488,
+    "Minecraft": 1798739441.6918516,
+    "Wuthering Waves": 1798739445.7153797,
+    "Doraemon": 1798739449.1801841,
+    "Ben 10": 1798739454.2302608,
     "Pokémon": 1798737051.6919854,
     "Tensura": 1798737054.5803401,
     "Oshi no Ko": 1798737639.257837,
@@ -25482,5 +25491,5 @@
     "Power Rangers": 1798737644.314936,
     "Short Drama": 1798737647.3200848
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
