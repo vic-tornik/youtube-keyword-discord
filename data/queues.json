@@ -19799,6 +19799,42 @@
         "published": "2026-12-27 21:20 UTC",
         "published_at": 1798406443,
         "summary": ""
+      },
+      {
+        "id": "nI0XzYC09io",
+        "title": "Has Harry Potter Lost the Magic?",
+        "link": "https://www.youtube.com/watch?v=nI0XzYC09io",
+        "author": "Emily Butler",
+        "published": "2026-12-27 22:01 UTC",
+        "published_at": 1798408866,
+        "summary": ""
+      },
+      {
+        "id": "dhQyMIeymPE",
+        "title": "We Were Wrong About HBO's Harry Potter",
+        "link": "https://www.youtube.com/watch?v=dhQyMIeymPE",
+        "author": "Screen News",
+        "published": "2026-12-26 22:01 UTC",
+        "published_at": 1798322466,
+        "summary": ""
+      },
+      {
+        "id": "KmdA2ea7rlY",
+        "title": "Why Harry Potter Needs a Reboot And Why HBO Might Ruin It",
+        "link": "https://www.youtube.com/watch?v=KmdA2ea7rlY",
+        "author": "Movie Overload",
+        "published": "2026-12-26 22:01 UTC",
+        "published_at": 1798322466,
+        "summary": ""
+      },
+      {
+        "id": "wbgXPJvKpf8",
+        "title": "HARRY POTTER: Toda la Saga (Resumen) EN MINUTOS",
+        "link": "https://www.youtube.com/watch?v=wbgXPJvKpf8",
+        "author": "ENMINUTOS",
+        "published": "2026-12-26 22:01 UTC",
+        "published_at": 1798322464,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21384,6 +21420,33 @@
         "author": "Into the Depths",
         "published": "2023-12-31 19:51 UTC",
         "published_at": 1704052275,
+        "summary": ""
+      },
+      {
+        "id": "zH7xbelUbSM",
+        "title": "TOP 10 MARVEL LEGENDS OF 2026",
+        "link": "https://www.youtube.com/watch?v=zH7xbelUbSM",
+        "author": "Dan Who? Reviews",
+        "published": "2026-12-31 18:01 UTC",
+        "published_at": 1798740068,
+        "summary": ""
+      },
+      {
+        "id": "4FrQAB7_tAk",
+        "title": "Every Region of Battleworld Explained (Avengers Secret Wars)",
+        "link": "https://www.youtube.com/watch?v=4FrQAB7_tAk",
+        "author": "Iora Lab",
+        "published": "2026-12-29 22:01 UTC",
+        "published_at": 1798581669,
+        "summary": ""
+      },
+      {
+        "id": "ZTy-XwgA8cg",
+        "title": "The Ridiculously Thorough Continuity of 90s MARVEL CARTOONS",
+        "link": "https://www.youtube.com/watch?v=ZTy-XwgA8cg",
+        "author": "GodzillaMendoza and 2 more",
+        "published": "2026-08-31 22:01 UTC",
+        "published_at": 1788213669,
         "summary": ""
       }
     ],
@@ -25717,10 +25780,10 @@
   "last_discovered_at": {
     "One Piece": 1798756845.8000364,
     "Omniscient Reader": 1798756848.7548609,
-    "Harry Potter": 1798754466.0993237,
-    "Marvel": 1798754468.4936152,
-    "Academy Genius Blinker": 1798755056.7397625,
-    "Reverend Insanity": 1798755072.115451,
+    "Harry Potter": 1798757445.38827,
+    "Marvel": 1798757450.051264,
+    "Academy Genius Blinker": 1798757452.895543,
+    "Reverend Insanity": 1798757455.2316344,
     "Lord of the Mysteries": 1798755087.9682245,
     "Roblox": 1798755104.9444973,
     "Minecraft": 1798755635.3065608,
@@ -25734,5 +25797,5 @@
     "Power Rangers": 1798756836.9447105,
     "Short Drama": 1798756842.8233933
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
