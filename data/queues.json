@@ -9253,6 +9253,24 @@
         "published": "2025-01-01 06:40 UTC",
         "published_at": 1735713642,
         "summary": ""
+      },
+      {
+        "id": "c2DTnZVrWfc",
+        "title": "LA CUCHARA PROBADORA \"Doraemon capitulo completo en español\"",
+        "link": "https://www.youtube.com/watch?v=c2DTnZVrWfc",
+        "author": "DORAEMON_ec",
+        "published": "2026-12-01 07:20 UTC",
+        "published_at": 1796109641,
+        "summary": ""
+      },
+      {
+        "id": "qIHCqYDF_hE",
+        "title": "Doraemon Nobita’s Great Adventure | Hindi Dubbed | Full Movie",
+        "link": "https://www.youtube.com/watch?v=qIHCqYDF_hE",
+        "author": "Vansh AURA",
+        "published": "2026-09-01 07:20 UTC",
+        "published_at": 1788247240,
+        "summary": ""
       }
     ],
     "Ben 10": [
@@ -10577,6 +10595,15 @@
         "author": "Ben 10",
         "published": "2020-01-01 05:50 UTC",
         "published_at": 1577857848,
+        "summary": ""
+      },
+      {
+        "id": "7dtZExGui5A",
+        "title": "Ben 10 Movie Night Begins 🍿| LIVE 🚨| Ben 10 | Cartoon Network UK",
+        "link": "https://www.youtube.com/watch?v=7dtZExGui5A",
+        "author": "Ben 10",
+        "published": "2027-01-01 07:20 UTC",
+        "published_at": 1798788042,
         "summary": ""
       }
     ],
@@ -12370,6 +12397,15 @@
         "author": "ThunderZolt",
         "published": "2027-01-01 02:40 UTC",
         "published_at": 1798771248,
+        "summary": ""
+      },
+      {
+        "id": "FZ_bIdI38Yk",
+        "title": "10 Most Hated Pokémon Cards Ever...",
+        "link": "https://www.youtube.com/watch?v=FZ_bIdI38Yk",
+        "author": "Grailed Factory",
+        "published": "2026-12-31 18:30 UTC",
+        "published_at": 1798741847,
         "summary": ""
       }
     ],
@@ -15494,15 +15530,6 @@
       }
     ],
     "One Piece": [
-      {
-        "id": "LjJwDJbaQ4E",
-        "title": "luffy and zoro sharing the same braincell | one piece",
-        "link": "https://www.youtube.com/watch?v=LjJwDJbaQ4E",
-        "author": "nozuuki",
-        "published": "2025-12-29 14:31 UTC",
-        "published_at": 1767018668,
-        "summary": ""
-      },
       {
         "id": "YFbno_aPm0w",
         "title": "＜オープニング映像フル＞TVアニメ「ONE PIECE」／オープニングテーマ「あーーっす！」歌：きただにひろし",
@@ -22651,15 +22678,6 @@
     ],
     "Power Rangers": [
       {
-        "id": "PzGGn_48zC8",
-        "title": "Power Rangers Beast Morphers | Seasons 1 and 2 Recap | Mini Movie | Power Rangers Videos",
-        "link": "https://www.youtube.com/watch?v=PzGGn_48zC8",
-        "author": "Power Rangers Official",
-        "published": "2025-12-30 16:40 UTC",
-        "published_at": 1767112846,
-        "summary": ""
-      },
-      {
         "id": "GCwxtl6SB0g",
         "title": "Power Rangers Dino Super Charge | Full Episodes 18 to 22 | Mini Movie | Power Rangers Videos",
         "link": "https://www.youtube.com/watch?v=GCwxtl6SB0g",
@@ -24173,15 +24191,6 @@
       }
     ],
     "Short Drama": [
-      {
-        "id": "vYNuKn6GiaE",
-        "title": "Her Fiancé Left Her to Die… Now She's Back With Dragon Babies and the DRAGON KING!#AIStory",
-        "link": "https://www.youtube.com/watch?v=vYNuKn6GiaE",
-        "author": "Nov Drama",
-        "published": "2026-10-30 16:40 UTC",
-        "published_at": 1793378453,
-        "summary": ""
-      },
       {
         "id": "F8voycWJQBA",
         "title": "【FULL EP】He Fell for a Single Mom—Unaware Her Son Was His Own! #minidrama",
@@ -25986,14 +25995,14 @@
     "Roblox": 1798790523.8649664,
     "Minecraft": 1798790538.878717,
     "Wuthering Waves": 1798790553.8884404,
-    "Doraemon": 1798788041.393217,
-    "Ben 10": 1798788043.8587155,
-    "Pokémon": 1798788649.747208,
-    "Tensura": 1798788652.2210848,
+    "Doraemon": 1798791070.7291477,
+    "Ben 10": 1798791085.736885,
+    "Pokémon": 1798791100.7393415,
+    "Tensura": 1798791115.747847,
     "Oshi no Ko": 1798788654.0651815,
     "Sword of Coming": 1798788655.8145857,
     "Power Rangers": 1798789239.2861226,
     "Short Drama": 1798789242.126386
   },
-  "next_discovery_keyword_index": 10
+  "next_discovery_keyword_index": 14
 }
