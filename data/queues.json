@@ -4216,6 +4216,15 @@
         "published": "2026-12-31 09:31 UTC",
         "published_at": 1798709468,
         "summary": ""
+      },
+      {
+        "id": "E6SI3kCTgJM",
+        "title": "PREP WENT MISSING..",
+        "link": "https://www.youtube.com/watch?v=E6SI3kCTgJM",
+        "author": "BroBlox",
+        "published": "2027-01-01 03:01 UTC",
+        "published_at": 1798772477,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -22593,6 +22602,15 @@
         "published": "2027-01-01 10:01 UTC",
         "published_at": 1798797699,
         "summary": ""
+      },
+      {
+        "id": "dI20HxYf204",
+        "title": "Magic Academy's Genius Blinker Chapter - 91 ✨",
+        "link": "https://www.youtube.com/watch?v=dI20HxYf204",
+        "author": "MT Manhwas",
+        "published": "2026-04-01 10:50 UTC",
+        "published_at": 1775040620,
+        "summary": ""
       }
     ],
     "Power Rangers": [
@@ -25926,10 +25944,10 @@
     "Omniscient Reader": 1798803058.4178739,
     "Harry Potter": 1798803061.5074694,
     "Marvel": 1798803063.9840832,
-    "Academy Genius Blinker": 1798800620.4176507,
-    "Reverend Insanity": 1798800622.2792878,
-    "Lord of the Mysteries": 1798801275.839322,
-    "Roblox": 1798801278.563852,
+    "Academy Genius Blinker": 1798803637.713572,
+    "Reverend Insanity": 1798803639.7265513,
+    "Lord of the Mysteries": 1798803642.034216,
+    "Roblox": 1798803645.2360742,
     "Minecraft": 1798801282.1195066,
     "Wuthering Waves": 1798801284.5079927,
     "Doraemon": 1798801836.924319,
@@ -25941,5 +25959,5 @@
     "Power Rangers": 1798802445.1029186,
     "Short Drama": 1798802447.6833584
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
