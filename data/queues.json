@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "DDVuPTrbYFg",
-        "title": "Reverend Insanity Audiobook | Chapters 1-500 RECAP | The Full Story So Far",
-        "link": "https://www.youtube.com/watch?v=DDVuPTrbYFg",
-        "author": "EtherealArcs",
-        "published": "2026-08-29 14:01 UTC",
-        "published_at": 1788012074,
-        "summary": ""
-      },
-      {
         "id": "D7CoEh-TzyI",
         "title": "Reverend Insanity | Chapter 1673 The familiar melody rang once again in Fang Yuan's ears",
         "link": "https://www.youtube.com/watch?v=D7CoEh-TzyI",
@@ -1309,15 +1300,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "L_BFuj8B0jY",
-        "title": "Lord of the Mysteries | 『DARK DREAM』 Ending Full Song — Sub Esp —『AMV』",
-        "link": "https://www.youtube.com/watch?v=L_BFuj8B0jY",
-        "author": "Glenn",
-        "published": "2025-12-29 16:50 UTC",
-        "published_at": 1767027056,
-        "summary": ""
-      },
-      {
         "id": "S3Vo4bGmCrw",
         "title": "\" Kẻ Nắm Giữ Vận Mệnh - Lord of Mysteries \" | Tập 1-13 | Tóm Tắt Anime",
         "link": "https://www.youtube.com/watch?v=S3Vo4bGmCrw",
@@ -2399,15 +2381,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "hzkjhVb6SgM",
-        "title": "ROBLOX THROW FRIENDS FOR MONSTERS!",
-        "link": "https://www.youtube.com/watch?v=hzkjhVb6SgM",
-        "author": "Foltyn",
-        "published": "2026-12-01 14:01 UTC",
-        "published_at": 1796133681,
-        "summary": ""
-      },
       {
         "id": "QCRrj05-450",
         "title": "1 Pro vs 67 Noobs In Roblox Rivals",
@@ -15612,15 +15585,6 @@
     ],
     "One Piece": [
       {
-        "id": "YIFy9CwWnT4",
-        "title": "Monkey D. Luffy - Missing Piece | Anime MV",
-        "link": "https://www.youtube.com/watch?v=YIFy9CwWnT4",
-        "author": "Soul 剣士",
-        "published": "2026-11-29 15:10 UTC",
-        "published_at": 1795965049,
-        "summary": ""
-      },
-      {
         "id": "kLzSRSFNtT4",
         "title": "No Batidao ft. One Piece",
         "link": "https://www.youtube.com/watch?v=kLzSRSFNtT4",
@@ -17410,18 +17374,18 @@
         "published": "2026-12-30 19:40 UTC",
         "published_at": 1798659643,
         "summary": ""
+      },
+      {
+        "id": "HxVqwHduook",
+        "title": "For Me Skypeia Arc Is The Most Funny & Crazy Moments 🤪 🤣 | One Piece ",
+        "link": "https://www.youtube.com/watch?v=HxVqwHduook",
+        "author": "Repost",
+        "published": "2026-12-18 19:40 UTC",
+        "published_at": 1797622845,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "xn9gbfcw4Dk",
-        "title": "[Omniscient Reader/전독시] Everybody Loves Me Meme // SPOILERS",
-        "link": "https://www.youtube.com/watch?v=xn9gbfcw4Dk",
-        "author": "Nezo the Mandrake",
-        "published": "2024-12-29 13:11 UTC",
-        "published_at": 1735477875,
-        "summary": ""
-      },
       {
         "id": "s3_p7rbEGFY",
         "title": "when ur boyfriend is too handsome | 전둑시 | omniscient reader's viewpoint | ORV animatic",
@@ -18468,15 +18432,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "NqXRZK8R5o8",
-        "title": "So, I watched the HBO HARRY POTTER Series Premiere...",
-        "link": "https://www.youtube.com/watch?v=NqXRZK8R5o8",
-        "author": "Jeremy Jahns",
-        "published": "2026-12-27 14:31 UTC",
-        "published_at": 1798381877,
-        "summary": ""
-      },
       {
         "id": "9SsjtEr3Qes",
         "title": "All HIDDEN Details in Harry Potter New Series - Episodes 1 and 2!",
@@ -26206,12 +26161,21 @@
         "published": "2027-01-01 12:50 UTC",
         "published_at": 1798807856,
         "summary": ""
+      },
+      {
+        "id": "5p7wZSsD6PM",
+        "title": "I Taught the CEO’s Daughter to Be Aggressive—Now She’s After Me[Manga Dub][RomCom]",
+        "link": "https://www.youtube.com/watch?v=5p7wZSsD6PM",
+        "author": "Kawaii RomCom Mangas",
+        "published": "2027-01-01 13:20 UTC",
+        "published_at": 1798809649,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798835482.9031413,
-    "Omniscient Reader": 1798835497.9188862,
+    "One Piece": 1798837917.4962847,
+    "Omniscient Reader": 1798837932.5391085,
     "Harry Potter": 1798835512.9309828,
     "Marvel": 1798835527.9397757,
     "Academy Genius Blinker": 1798836070.6823776,
@@ -26226,8 +26190,8 @@
     "Tensura": 1798837261.5950863,
     "Oshi no Ko": 1798837264.4134722,
     "Sword of Coming": 1798837266.393581,
-    "Power Rangers": 1798834845.5122118,
-    "Short Drama": 1798834850.0778024
+    "Power Rangers": 1798837866.1741815,
+    "Short Drama": 1798837902.4570637
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
