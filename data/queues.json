@@ -5955,18 +5955,18 @@
         "published": "2027-01-01 10:20 UTC",
         "published_at": 1798798847,
         "summary": ""
+      },
+      {
+        "id": "fDktXKW6MVs",
+        "title": "Our REVENGE PLAN!",
+        "link": "https://www.youtube.com/watch?v=fDktXKW6MVs",
+        "author": "Dash",
+        "published": "2027-01-01 14:01 UTC",
+        "published_at": 1798812071,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
-      {
-        "id": "m1Ib2W7Nlqg",
-        "title": "Wuthering Waves - Gameplay Walkthrough Part 1 (No Commentary)",
-        "link": "https://www.youtube.com/watch?v=m1Ib2W7Nlqg",
-        "author": "Rubhen925",
-        "published": "2024-12-29 15:31 UTC",
-        "published_at": 1735486300,
-        "summary": ""
-      },
       {
         "id": "k1ePlI531oM",
         "title": "Can a Threnodian Actually Die? | Wuthering Waves Analysis",
@@ -7739,18 +7739,18 @@
         "published": "2026-12-31 20:50 UTC",
         "published_at": 1798750255,
         "summary": ""
+      },
+      {
+        "id": "AvS_afduMds",
+        "title": "Wuthering Waves | Resonator Showcase | Suoming — PROMISE",
+        "link": "https://www.youtube.com/watch?v=AvS_afduMds",
+        "author": "Wuthering Waves",
+        "published": "2026-11-01 23:01 UTC",
+        "published_at": 1793574076,
+        "summary": ""
       }
     ],
     "Doraemon": [
-      {
-        "id": "7hdMwCr9k-U",
-        "title": "Doraemon new episode in hindi - without zoom effect - doraemon cartoon - doraemon new episode hind",
-        "link": "https://www.youtube.com/watch?v=7hdMwCr9k-U",
-        "author": " Cartoon HBK ",
-        "published": "2026-12-19 15:32 UTC",
-        "published_at": 1797694322,
-        "summary": ""
-      },
       {
         "id": "NvpDazEWQaw",
         "title": "Doraemon new episode in hindi | Doraemon Cartoon",
@@ -9328,15 +9328,6 @@
       }
     ],
     "Ben 10": [
-      {
-        "id": "eox-IVHmQj0",
-        "title": "DINERO PR - BEN 10 (Official Video)",
-        "link": "https://www.youtube.com/watch?v=eox-IVHmQj0",
-        "author": "Dineropr ",
-        "published": "2026-07-29 18:20 UTC",
-        "published_at": 1785349258,
-        "summary": ""
-      },
       {
         "id": "d1Jea_pc59k",
         "title": "Ben 10 × Invincible | Ben 10 vs. the Viltrumite Invasion",
@@ -26272,10 +26263,10 @@
     "Reverend Insanity": 1798846869.733101,
     "Lord of the Mysteries": 1798846885.284782,
     "Roblox": 1798846901.0991452,
-    "Minecraft": 1798844473.1143043,
-    "Wuthering Waves": 1798844475.971251,
-    "Doraemon": 1798845059.3116817,
-    "Ben 10": 1798845061.294982,
+    "Minecraft": 1798847442.798433,
+    "Wuthering Waves": 1798847445.15832,
+    "Doraemon": 1798847447.1330163,
+    "Ben 10": 1798847451.4112515,
     "Pokémon": 1798845064.2836456,
     "Tensura": 1798845067.2421486,
     "Oshi no Ko": 1798845656.0432577,
@@ -26283,5 +26274,5 @@
     "Power Rangers": 1798845667.9687407,
     "Short Drama": 1798845671.6267204
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
