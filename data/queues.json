@@ -19817,6 +19817,24 @@
         "published": "2026-12-31 18:31 UTC",
         "published_at": 1798741892,
         "summary": ""
+      },
+      {
+        "id": "AmpLgN_dLIs",
+        "title": "Harry's First Christmas at Hogwarts | Harry Potter | Movie Clip",
+        "link": "https://www.youtube.com/watch?v=AmpLgN_dLIs",
+        "author": "Warner Bros. Entertainment",
+        "published": "2026-12-19 04:01 UTC",
+        "published_at": 1797652872,
+        "summary": ""
+      },
+      {
+        "id": "53Pl_UMED5s",
+        "title": "What Happened Before Harry Potter Was Born (The Untold Era)",
+        "link": "https://www.youtube.com/watch?v=53Pl_UMED5s",
+        "author": "Stellar Sleep HP",
+        "published": "2026-08-01 04:01 UTC",
+        "published_at": 1785556870,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21447,6 +21465,24 @@
         "author": "Tsaava",
         "published": "2026-12-18 02:31 UTC",
         "published_at": 1797561108,
+        "summary": ""
+      },
+      {
+        "id": "m-Kcu3KAfow",
+        "title": "GENIUS Marvel Creations on Another Level!",
+        "link": "https://www.youtube.com/watch?v=m-Kcu3KAfow",
+        "author": "MoreAliA",
+        "published": "2026-12-20 04:01 UTC",
+        "published_at": 1797739275,
+        "summary": ""
+      },
+      {
+        "id": "Rj76lv6pfVo",
+        "title": "Marvel's Spidey and his Amazing Friends Full Episode | Featuring Moon Girl and Hulk | Disney Jr.",
+        "link": "https://www.youtube.com/watch?v=Rj76lv6pfVo",
+        "author": "Disney Jr. ",
+        "published": "2026-01-01 04:01 UTC",
+        "published_at": 1767240075,
         "summary": ""
       }
     ],
@@ -25780,10 +25816,10 @@
   "last_discovered_at": {
     "One Piece": 1798778486.3547912,
     "Omniscient Reader": 1798778488.7904968,
-    "Harry Potter": 1798776071.753339,
-    "Marvel": 1798776074.6431875,
-    "Academy Genius Blinker": 1798776635.5546732,
-    "Reverend Insanity": 1798776638.0607307,
+    "Harry Potter": 1798779049.6502566,
+    "Marvel": 1798779066.2940583,
+    "Academy Genius Blinker": 1798779081.518188,
+    "Reverend Insanity": 1798779096.9824128,
     "Lord of the Mysteries": 1798776640.2345703,
     "Roblox": 1798776643.4798918,
     "Minecraft": 1798777263.556015,
@@ -25797,5 +25833,5 @@
     "Power Rangers": 1798778466.091585,
     "Short Drama": 1798778480.1096263
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
