@@ -6027,6 +6027,15 @@
         "published": "2027-01-01 09:01 UTC",
         "published_at": 1798794068,
         "summary": ""
+      },
+      {
+        "id": "cWQbHzZD20c",
+        "title": "MAIZEN : JJ Sister's GLITCH LOVE - Minecraft JJ & Mikey",
+        "link": "https://www.youtube.com/watch?v=cWQbHzZD20c",
+        "author": "laipuni",
+        "published": "2027-01-01 09:30 UTC",
+        "published_at": 1798795859,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -9288,6 +9297,15 @@
         "author": "Cartoon Fiesta",
         "published": "2026-12-18 14:10 UTC",
         "published_at": 1797603039,
+        "summary": ""
+      },
+      {
+        "id": "Ss0UViS9TH0",
+        "title": "TERLUCU!!! Doraemon Bahasa Indonesia Bagian 1 | Nobita Land - Kota Impian Nobita",
+        "link": "https://www.youtube.com/watch?v=Ss0UViS9TH0",
+        "author": "Kreasi dan Mainan Anak",
+        "published": "2026-12-29 15:40 UTC",
+        "published_at": 1798558839,
         "summary": ""
       }
     ],
@@ -26101,10 +26119,10 @@
     "Reverend Insanity": 1798819862.7452261,
     "Lord of the Mysteries": 1798819867.6417804,
     "Roblox": 1798819872.4454236,
-    "Minecraft": 1798817461.18668,
-    "Wuthering Waves": 1798817465.7011943,
-    "Doraemon": 1798818040.0322237,
-    "Ben 10": 1798818042.291609,
+    "Minecraft": 1798820435.6960037,
+    "Wuthering Waves": 1798820441.2111928,
+    "Doraemon": 1798820444.6228905,
+    "Ben 10": 1798820448.7265575,
     "Pokémon": 1798818044.5020583,
     "Tensura": 1798818046.9524117,
     "Oshi no Ko": 1798818641.4876664,
@@ -26112,5 +26130,5 @@
     "Power Rangers": 1798818645.2806199,
     "Short Drama": 1798818648.4811606
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
