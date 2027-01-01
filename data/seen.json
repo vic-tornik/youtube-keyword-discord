@@ -1366,7 +1366,10 @@
     "8XFqoGMRpz4",
     "kGbB99by2o4",
     "BUoxZncbDTc",
-    "QfZsicnqhWA"
+    "QfZsicnqhWA",
+    "v8W_H0kO_II",
+    "7bSzXovlPKI",
+    "m9aEAxPcnPQ"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
@@ -1385,13 +1388,13 @@
       1798814457.1354046
     ],
     "Reverend Insanity": [
-      1798813847.7236817
+      1798817450.0395982
     ],
     "Lord of the Mysteries": [
-      1798813848.1349547
+      1798817448.8399494
     ],
     "Roblox": [
-      1798813848.5439603
+      1798817449.2402098
     ],
     "Minecraft": [
       1798814457.6486504
@@ -1424,5 +1427,5 @@
       1798815057.2869935
     ]
   },
-  "next_keyword_index": 6
+  "next_keyword_index": 7
 }

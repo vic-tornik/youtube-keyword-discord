@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "m9aEAxPcnPQ",
-        "title": "The POWER System in Reverend Insanity Explained",
-        "link": "https://www.youtube.com/watch?v=m9aEAxPcnPQ",
-        "author": "Maxwell Rak",
-        "published": "2024-12-29 13:21 UTC",
-        "published_at": 1735478479,
-        "summary": ""
-      },
-      {
         "id": "y1Pz-H_pXUE",
         "title": "Reverend Insanity is a masterpiece… or something like that",
         "link": "https://www.youtube.com/watch?v=y1Pz-H_pXUE",
@@ -1327,15 +1318,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "v8W_H0kO_II",
-        "title": "លោកម្ចាស់នៃអាថ៌កំបាំង | LORD OF THE MYSTERIES | SEASON 1",
-        "link": "https://www.youtube.com/watch?v=v8W_H0kO_II",
-        "author": "SakdaMCU",
-        "published": "2025-12-29 16:11 UTC",
-        "published_at": 1767024660,
-        "summary": ""
-      },
-      {
         "id": "R0ApvMhuSEE",
         "title": "Lord of the Mysteries Vol.7 Full Story Recap",
         "link": "https://www.youtube.com/watch?v=R0ApvMhuSEE",
@@ -2414,18 +2396,18 @@
         "published": "2026-09-01 10:10 UTC",
         "published_at": 1788257445,
         "summary": ""
+      },
+      {
+        "id": "Gipw6dU9yDY",
+        "title": "Don't Start Lord of Mysteries Season 2 Until You Know This",
+        "link": "https://www.youtube.com/watch?v=Gipw6dU9yDY",
+        "author": "The Donghua Guy",
+        "published": "2026-12-18 14:41 UTC",
+        "published_at": 1797604898,
+        "summary": ""
       }
     ],
     "Roblox": [
-      {
-        "id": "7bSzXovlPKI",
-        "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
-        "link": "https://www.youtube.com/watch?v=7bSzXovlPKI",
-        "author": "Techy Plays",
-        "published": "2026-12-24 14:01 UTC",
-        "published_at": 1798120879,
-        "summary": ""
-      },
       {
         "id": "f6dTdcxYZmo",
         "title": "Funniest Roblox Plane Crashes 🤣✈️",
@@ -4215,6 +4197,15 @@
         "author": "ROCK INDIAN GAMER",
         "published": "2027-01-01 06:01 UTC",
         "published_at": 1798783264,
+        "summary": ""
+      },
+      {
+        "id": "WmyGm-3GCW8",
+        "title": "Ranking The FUNNIEST Roblox Moments #3",
+        "link": "https://www.youtube.com/watch?v=WmyGm-3GCW8",
+        "author": "Roblox Moments",
+        "published": "2026-12-31 23:42 UTC",
+        "published_at": 1798760520,
         "summary": ""
       }
     ],
@@ -26180,10 +26171,10 @@
     "Marvel": 1798816841.7317538,
     "Academy Genius Blinker": 1798816845.3691595,
     "Reverend Insanity": 1798816848.9086063,
-    "Lord of the Mysteries": 1798814505.0086844,
-    "Roblox": 1798814520.9720898,
-    "Minecraft": 1798815073.4074388,
-    "Wuthering Waves": 1798815088.4114807,
+    "Lord of the Mysteries": 1798817452.7934778,
+    "Roblox": 1798817456.3319657,
+    "Minecraft": 1798817461.18668,
+    "Wuthering Waves": 1798817465.7011943,
     "Doraemon": 1798815103.4163585,
     "Ben 10": 1798815118.4226534,
     "Pokémon": 1798815659.046509,
@@ -26193,5 +26184,5 @@
     "Power Rangers": 1798816274.1433032,
     "Short Drama": 1798816310.3411117
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
