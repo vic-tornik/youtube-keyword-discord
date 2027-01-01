@@ -17068,6 +17068,24 @@
         "published": "2026-12-29 22:01 UTC",
         "published_at": 1798581661,
         "summary": ""
+      },
+      {
+        "id": "tEgtpXiPrqs",
+        "title": "We Were Wrong About Joy Boy... (1200)",
+        "link": "https://www.youtube.com/watch?v=tEgtpXiPrqs",
+        "author": "GrandLineReview",
+        "published": "2026-12-01 00:10 UTC",
+        "published_at": 1796083846,
+        "summary": ""
+      },
+      {
+        "id": "UncxQ3uQoOA",
+        "title": "The Dark Reality of One Piece.",
+        "link": "https://www.youtube.com/watch?v=UncxQ3uQoOA",
+        "author": "Turn The Page",
+        "published": "2026-07-01 00:10 UTC",
+        "published_at": 1782864646,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -21403,6 +21421,15 @@
         "published": "2026-12-30 23:31 UTC",
         "published_at": 1798673476,
         "summary": ""
+      },
+      {
+        "id": "86_zhlunwgU",
+        "title": "Marvel Has Betrayed Their Fans ",
+        "link": "https://www.youtube.com/watch?v=86_zhlunwgU",
+        "author": "Constantine_ James ",
+        "published": "2026-12-19 00:20 UTC",
+        "published_at": 1797639650,
+        "summary": "Constantine_ James provides a critical assessment of the latest Avengers installment. This detailed review examines the film's narrative structure, character development, and marketing strategy, questioning how the creative choices align with the legacy of the Marvel Cinematic Universe."
       }
     ],
     "Academy Genius Blinker": [
@@ -25733,10 +25760,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798762246.0869176,
-    "Omniscient Reader": 1798762248.8252559,
-    "Harry Potter": 1798762843.512568,
-    "Marvel": 1798762848.8096025,
+    "One Piece": 1798765259.2310052,
+    "Omniscient Reader": 1798765261.572172,
+    "Harry Potter": 1798765263.952117,
+    "Marvel": 1798765266.4880364,
     "Academy Genius Blinker": 1798762852.1534808,
     "Reverend Insanity": 1798762856.568549,
     "Lord of the Mysteries": 1798763459.859275,
@@ -25752,5 +25779,5 @@
     "Power Rangers": 1798764702.5710049,
     "Short Drama": 1798764739.1534731
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
