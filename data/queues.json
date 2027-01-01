@@ -4180,6 +4180,15 @@
         "published": "2027-01-01 04:40 UTC",
         "published_at": 1798778443,
         "summary": ""
+      },
+      {
+        "id": "MiO20hxAB7A",
+        "title": "ROBLOX THE BLEAK is TERRIFYING...😱",
+        "link": "https://www.youtube.com/watch?v=MiO20hxAB7A",
+        "author": "RABBIT & TURTLE ROBLOX",
+        "published": "2027-01-01 12:53 UTC",
+        "published_at": 1798808023,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -5972,6 +5981,15 @@
         "author": "Alex Dale",
         "published": "2026-12-31 20:01 UTC",
         "published_at": 1798747280,
+        "summary": ""
+      },
+      {
+        "id": "GNasswHGgy8",
+        "title": "100 Days of Minecraft Hardcore as a Palm Oil Farmer",
+        "link": "https://www.youtube.com/watch?v=GNasswHGgy8",
+        "author": "DUNBO CRAFT",
+        "published": "2027-01-01 08:20 UTC",
+        "published_at": 1798791657,
         "summary": ""
       }
     ],
@@ -25991,10 +26009,10 @@
     "Marvel": 1798811445.8692017,
     "Academy Genius Blinker": 1798811447.722226,
     "Reverend Insanity": 1798811449.8288105,
-    "Lord of the Mysteries": 1798809041.3591595,
-    "Roblox": 1798809043.918475,
-    "Minecraft": 1798809656.5017247,
-    "Wuthering Waves": 1798809659.0335786,
+    "Lord of the Mysteries": 1798812062.7230906,
+    "Roblox": 1798812066.2642598,
+    "Minecraft": 1798812069.2722683,
+    "Wuthering Waves": 1798812071.9354115,
     "Doraemon": 1798809660.87674,
     "Ben 10": 1798809662.973402,
     "Pokémon": 1798810244.920912,
@@ -26004,5 +26022,5 @@
     "Power Rangers": 1798810841.8564782,
     "Short Drama": 1798810844.8220515
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
