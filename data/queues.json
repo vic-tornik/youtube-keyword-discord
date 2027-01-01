@@ -4198,18 +4198,18 @@
         "published": "2027-01-01 03:01 UTC",
         "published_at": 1798772477,
         "summary": ""
+      },
+      {
+        "id": "vD-DpvCoGOM",
+        "title": "I Opened a Horror French Fries Restaurant In Roblox!😱👻",
+        "link": "https://www.youtube.com/watch?v=vD-DpvCoGOM",
+        "author": "Riru Blox",
+        "published": "2027-01-01 04:40 UTC",
+        "published_at": 1798778443,
+        "summary": ""
       }
     ],
     "Minecraft": [
-      {
-        "id": "cusc1k6GV7E",
-        "title": "I Played Minecraft Without Rushing",
-        "link": "https://www.youtube.com/watch?v=cusc1k6GV7E",
-        "author": "Shinjiru",
-        "published": "2026-11-29 13:31 UTC",
-        "published_at": 1795959065,
-        "summary": ""
-      },
       {
         "id": "BCIEA_QMWmc",
         "title": "I BUILT A ZOO FOR EVERY HORROR MOB In Minecraft",
@@ -5999,6 +5999,15 @@
         "author": "Bionic",
         "published": "2027-01-01 00:01 UTC",
         "published_at": 1798761680,
+        "summary": ""
+      },
+      {
+        "id": "I2NIE5h0FC8",
+        "title": "I Searched 400 Quadrillion Minecraft Worlds to Find Earth",
+        "link": "https://www.youtube.com/watch?v=I2NIE5h0FC8",
+        "author": "Alex Dale",
+        "published": "2026-12-31 20:01 UTC",
+        "published_at": 1798747280,
         "summary": ""
       }
     ],
@@ -15477,15 +15486,6 @@
     ],
     "One Piece": [
       {
-        "id": "8uF7PcQMvq8",
-        "title": "Top 20 Strongest Devil Fruits In One Piece (Gorosei, Imu...)",
-        "link": "https://www.youtube.com/watch?v=8uF7PcQMvq8",
-        "author": "Yeagerists",
-        "published": "2023-12-29 14:31 UTC",
-        "published_at": 1703860268,
-        "summary": ""
-      },
-      {
         "id": "92n9mXFwbF8",
         "title": "【One Piece】Episode 1000 Opening : We Are! – English Version (Vic Mignogna)",
         "link": "https://www.youtube.com/watch?v=92n9mXFwbF8",
@@ -17279,15 +17279,6 @@
     ],
     "Omniscient Reader": [
       {
-        "id": "cOSYLi1US1c",
-        "title": "Omniscient Reader: The Prophecy (2025) | Fantasy | New Hollywood Movie Breakdown | Facts and Review",
-        "link": "https://www.youtube.com/watch?v=cOSYLi1US1c",
-        "author": "The Film Room",
-        "published": "2025-12-29 13:11 UTC",
-        "published_at": 1767013875,
-        "summary": ""
-      },
-      {
         "id": "8601GNgtOXU",
         "title": "Omniscient Reader's Viewpoint | Memes 2",
         "link": "https://www.youtube.com/watch?v=8601GNgtOXU",
@@ -18378,15 +18369,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "W4x9_5ffuec",
-        "title": "Harry Potter Bloopers So Funny They Had to STOP FILMING",
-        "link": "https://www.youtube.com/watch?v=W4x9_5ffuec",
-        "author": "Celebs Goat",
-        "published": "2026-11-29 13:11 UTC",
-        "published_at": 1795957883,
-        "summary": ""
-      },
       {
         "id": "pnfh52yeM9M",
         "title": "Harry Potter: From Film to Series ft. David Heyman",
@@ -20054,15 +20036,6 @@
       }
     ],
     "Marvel": [
-      {
-        "id": "Cm5bQvasfa8",
-        "title": "Joe Rogan Discusses AVENGERS: DOOMSDAY, HULK and DC vs Marvel",
-        "link": "https://www.youtube.com/watch?v=Cm5bQvasfa8",
-        "author": "Joe Blow",
-        "published": "2026-12-29 02:31 UTC",
-        "published_at": 1798511478,
-        "summary": ""
-      },
       {
         "id": "CYf8cEJpcig",
         "title": "Avengers Doomsday - Marvel's Admission of FAILURE",
@@ -21739,15 +21712,6 @@
       }
     ],
     "Academy Genius Blinker": [
-      {
-        "id": "vstEmDbSyoo",
-        "title": "Magic Academy's Genius Blinker - Chapter 94",
-        "link": "https://www.youtube.com/watch?v=vstEmDbSyoo",
-        "author": "OLD GEM",
-        "published": "2026-04-29 20:10 UTC",
-        "published_at": 1777493451,
-        "summary": ""
-      },
       {
         "id": "6CvPVWaIoCU",
         "title": "Magic Academy's Genius Blinker Manhwa Mc is 😲🤫",
@@ -26072,10 +26036,10 @@
     "Marvel": 1798806042.4272163,
     "Academy Genius Blinker": 1798806044.3028944,
     "Reverend Insanity": 1798806046.119241,
-    "Lord of the Mysteries": 1798803642.034216,
-    "Roblox": 1798803645.2360742,
-    "Minecraft": 1798804272.3546395,
-    "Wuthering Waves": 1798804287.1937199,
+    "Lord of the Mysteries": 1798806654.7037654,
+    "Roblox": 1798806658.1766722,
+    "Minecraft": 1798806660.7382574,
+    "Wuthering Waves": 1798806662.976127,
     "Doraemon": 1798804302.032925,
     "Ben 10": 1798804316.8711672,
     "Pokémon": 1798804875.505813,
@@ -26085,5 +26049,5 @@
     "Power Rangers": 1798805438.9780216,
     "Short Drama": 1798805443.4244382
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
