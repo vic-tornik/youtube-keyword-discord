@@ -17113,6 +17113,15 @@
         "published": "2025-01-01 01:00 UTC",
         "published_at": 1735693258,
         "summary": ""
+      },
+      {
+        "id": "ABu7So3D59c",
+        "title": "What If All the Straw Hats Had Devil Fruits?",
+        "link": "https://www.youtube.com/watch?v=ABu7So3D59c",
+        "author": "Facadify",
+        "published": "2026-12-01 01:40 UTC",
+        "published_at": 1796089245,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -19826,6 +19835,24 @@
         "published": "2026-12-26 01:01 UTC",
         "published_at": 1798246862,
         "summary": ""
+      },
+      {
+        "id": "FsNOrURQWRw",
+        "title": "Harry Potter HBO Episodes 1-2: A Very Honest Review (In-Depth Discussion)",
+        "link": "https://www.youtube.com/watch?v=FsNOrURQWRw",
+        "author": "MovieFlame",
+        "published": "2026-12-31 22:50 UTC",
+        "published_at": 1798757443,
+        "summary": ""
+      },
+      {
+        "id": "_8XM_EfKuVc",
+        "title": "Harry Potter 1 to 8 Explained in Hindi | Harry Potter All Parts (2001-2011) हिंदी में | Hitesh Nagar",
+        "link": "https://www.youtube.com/watch?v=_8XM_EfKuVc",
+        "author": "Franchise Explainer and 3 more",
+        "published": "2026-12-26 01:50 UTC",
+        "published_at": 1798249844,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21457,6 +21484,15 @@
         "published": "2026-12-19 00:20 UTC",
         "published_at": 1797639650,
         "summary": "Constantine_ James provides a critical assessment of the latest Avengers installment. This detailed review examines the film's narrative structure, character development, and marketing strategy, questioning how the creative choices align with the legacy of the Marvel Cinematic Universe."
+      },
+      {
+        "id": "BDsd_5maaA8",
+        "title": "Marvel is Releasing ANOTHER New Version of Avengers: Doomsday in 4DX on 1/1/27!",
+        "link": "https://www.youtube.com/watch?v=BDsd_5maaA8",
+        "author": "Tyrone Magnus",
+        "published": "2027-01-01 01:12 UTC",
+        "published_at": 1798765966,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -25778,10 +25814,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798767645.7930484,
-    "Omniscient Reader": 1798767648.3993576,
-    "Harry Potter": 1798768244.2917886,
-    "Marvel": 1798768246.729649,
+    "One Piece": 1798770661.2024024,
+    "Omniscient Reader": 1798770676.3571,
+    "Harry Potter": 1798770691.9589646,
+    "Marvel": 1798770707.3936746,
     "Academy Genius Blinker": 1798768248.75457,
     "Reverend Insanity": 1798768251.0615897,
     "Lord of the Mysteries": 1798768856.9812975,
@@ -25797,5 +25833,5 @@
     "Power Rangers": 1798770043.6694756,
     "Short Drama": 1798770049.2923765
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
