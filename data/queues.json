@@ -17050,6 +17050,24 @@
         "published": "2026-07-01 00:10 UTC",
         "published_at": 1782864646,
         "summary": ""
+      },
+      {
+        "id": "9AuZdMitD5o",
+        "title": "IMU blasts off Brogy's Right Arm | IMU vs BROGY | One Piece 1180",
+        "link": "https://www.youtube.com/watch?v=9AuZdMitD5o",
+        "author": "Mr Normie YT",
+        "published": "2026-10-01 01:00 UTC",
+        "published_at": 1790816459,
+        "summary": ""
+      },
+      {
+        "id": "fxncu3aYL6U",
+        "title": "GBMNUTRON X TANO - ONE PIECE | Official Music Video",
+        "link": "https://www.youtube.com/watch?v=fxncu3aYL6U",
+        "author": "Gbmnutron",
+        "published": "2025-01-01 01:00 UTC",
+        "published_at": 1735693258,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18185,6 +18203,15 @@
         "author": "Haku Of The Tubes",
         "published": "2026-11-30 23:31 UTC",
         "published_at": 1796081469,
+        "summary": ""
+      },
+      {
+        "id": "qwHl_b-HwC8",
+        "title": "OMNISCIENT READER'S VIEWPOINT CHAPTER 322 EXPLAINED IN HINDI | ORV SEASON 2 EXPLAINED IN HINDI",
+        "link": "https://www.youtube.com/watch?v=qwHl_b-HwC8",
+        "author": "Masum Senpai and Panels Explained",
+        "published": "2026-12-31 01:01 UTC",
+        "published_at": 1798678862,
         "summary": ""
       }
     ],
@@ -25666,12 +25693,21 @@
         "published": "2026-12-31 12:10 UTC",
         "published_at": 1798719044,
         "summary": ""
+      },
+      {
+        "id": "I0QsMo6FMug",
+        "title": "[Manga Dub] The gorgeous nurse at the hospital where I was admitted turned out to be my ex [RomCom]",
+        "link": "https://www.youtube.com/watch?v=I0QsMo6FMug",
+        "author": "Manga Bear Nana Kuma",
+        "published": "2026-12-30 00:10 UTC",
+        "published_at": 1798589444,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798765259.2310052,
-    "Omniscient Reader": 1798765261.572172,
+    "One Piece": 1798767645.7930484,
+    "Omniscient Reader": 1798767648.3993576,
     "Harry Potter": 1798765263.952117,
     "Marvel": 1798765266.4880364,
     "Academy Genius Blinker": 1798765867.1692214,
@@ -25686,8 +25722,8 @@
     "Tensura": 1798767099.3760962,
     "Oshi no Ko": 1798767114.970083,
     "Sword of Coming": 1798767130.3412135,
-    "Power Rangers": 1798764702.5710049,
-    "Short Drama": 1798764739.1534731
+    "Power Rangers": 1798767637.5074613,
+    "Short Drama": 1798767642.5040255
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
