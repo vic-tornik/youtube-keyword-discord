@@ -7793,6 +7793,15 @@
         "published": "2027-01-01 08:20 UTC",
         "published_at": 1798791639,
         "summary": ""
+      },
+      {
+        "id": "fPX_EYsFQSQ",
+        "title": "THIS IS HUGE! Why You Should Save For Amethyst in Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=fPX_EYsFQSQ",
+        "author": "Quirk",
+        "published": "2027-01-01 02:01 UTC",
+        "published_at": 1798768865,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -9297,6 +9306,24 @@
         "author": "Ashlyn",
         "published": "2026-12-26 16:20 UTC",
         "published_at": 1798302043,
+        "summary": ""
+      },
+      {
+        "id": "Njt1zlZOfFo",
+        "title": "Doraemon New Episode | 12/28/26 | Doraemon Cartoon | Doraemon New Episode in Hindi",
+        "link": "https://www.youtube.com/watch?v=Njt1zlZOfFo",
+        "author": "ns7i2",
+        "published": "2026-12-28 17:10 UTC",
+        "published_at": 1798477852,
+        "summary": ""
+      },
+      {
+        "id": "1oi-d1pr1Fo",
+        "title": "Nawala Si Nobita! | Doraemon Tagalog Dubbed",
+        "link": "https://www.youtube.com/watch?v=1oi-d1pr1Fo",
+        "author": "Monon",
+        "published": "2026-08-01 17:10 UTC",
+        "published_at": 1785604246,
         "summary": ""
       }
     ],
@@ -26191,10 +26218,10 @@
     "Reverend Insanity": 1798825243.5008886,
     "Lord of the Mysteries": 1798825246.1183045,
     "Roblox": 1798825249.1267877,
-    "Minecraft": 1798822864.222054,
-    "Wuthering Waves": 1798822866.652488,
-    "Doraemon": 1798823449.975479,
-    "Ben 10": 1798823460.5412369,
+    "Minecraft": 1798825851.0114498,
+    "Wuthering Waves": 1798825854.8521473,
+    "Doraemon": 1798825856.6543927,
+    "Ben 10": 1798825859.1733162,
     "Pokémon": 1798823469.521186,
     "Tensura": 1798823476.4871004,
     "Oshi no Ko": 1798824037.6219838,
@@ -26202,5 +26229,5 @@
     "Power Rangers": 1798824050.1111348,
     "Short Drama": 1798824055.9135523
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
