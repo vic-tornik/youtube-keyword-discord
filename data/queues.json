@@ -17410,6 +17410,15 @@
         "published": "2027-01-01 19:00 UTC",
         "published_at": 1798830051,
         "summary": ""
+      },
+      {
+        "id": "zufgEE8r_yM",
+        "title": "All Manga Volume Covers in One Piece - Special & Fan Covers",
+        "link": "https://www.youtube.com/watch?v=zufgEE8r_yM",
+        "author": "AnimeVerse",
+        "published": "2026-10-01 22:40 UTC",
+        "published_at": 1790894442,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -21834,6 +21843,24 @@
         "author": "AcarAtfun",
         "published": "2026-10-01 21:20 UTC",
         "published_at": 1790889648,
+        "summary": ""
+      },
+      {
+        "id": "MJcIw7Xvg1s",
+        "title": "Chris Evans CONFIRMS he is done with Marvel Studios",
+        "link": "https://www.youtube.com/watch?v=MJcIw7Xvg1s",
+        "author": "ComicBookCast2",
+        "published": "2027-01-01 21:50 UTC",
+        "published_at": 1798840243,
+        "summary": ""
+      },
+      {
+        "id": "rf0ACNsxVP4",
+        "title": "REVIEW: $30 LEGO Marvel \"Epic Battle: Spider-Man vs Green Goblin\" (2027 Set 67004)",
+        "link": "https://www.youtube.com/watch?v=rf0ACNsxVP4",
+        "author": "MiniSuperHeroesToday",
+        "published": "2027-01-01 17:50 UTC",
+        "published_at": 1798825845,
         "summary": ""
       }
     ],
@@ -26264,10 +26291,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798843241.887171,
-    "Omniscient Reader": 1798843244.8760066,
-    "Harry Potter": 1798843842.8189232,
-    "Marvel": 1798843844.5572684,
+    "One Piece": 1798846246.023777,
+    "Omniscient Reader": 1798846248.3667557,
+    "Harry Potter": 1798846251.218734,
+    "Marvel": 1798846254.9624465,
     "Academy Genius Blinker": 1798843846.745419,
     "Reverend Insanity": 1798843850.0948157,
     "Lord of the Mysteries": 1798844465.2998424,
@@ -26283,5 +26310,5 @@
     "Power Rangers": 1798845667.9687407,
     "Short Drama": 1798845671.6267204
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
