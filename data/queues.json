@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "WnkiRomfrxM",
-        "title": "Why Reverend Insanity Was Banned?",
-        "link": "https://www.youtube.com/watch?v=WnkiRomfrxM",
-        "author": "True Evil",
-        "published": "2024-12-29 13:21 UTC",
-        "published_at": 1735478480,
-        "summary": ""
-      },
-      {
         "id": "m9aEAxPcnPQ",
         "title": "The POWER System in Reverend Insanity Explained",
         "link": "https://www.youtube.com/watch?v=m9aEAxPcnPQ",
@@ -1291,15 +1282,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "Jo43vrblylA",
-        "title": "(FULL) Lord of the Mysteries Season 5 Explained in Hindi | Red Priest Arc",
-        "link": "https://www.youtube.com/watch?v=Jo43vrblylA",
-        "author": "Mr. Fool Explains",
-        "published": "2026-01-29 16:11 UTC",
-        "published_at": 1769703061,
-        "summary": ""
-      },
-      {
         "id": "v8W_H0kO_II",
         "title": "លោកម្ចាស់នៃអាថ៌កំបាំង | LORD OF THE MYSTERIES | SEASON 1",
         "link": "https://www.youtube.com/watch?v=v8W_H0kO_II",
@@ -2390,15 +2372,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "5pzcP9Vfspg",
-        "title": "Mikey and JJ Survive the ANOMALY ELEVATOR in Roblox! (Maizen)",
-        "link": "https://www.youtube.com/watch?v=5pzcP9Vfspg",
-        "author": "Rich JJ ",
-        "published": "2026-12-28 14:01 UTC",
-        "published_at": 1798466479,
-        "summary": ""
-      },
       {
         "id": "7bSzXovlPKI",
         "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
@@ -18402,6 +18375,15 @@
         "published": "2022-01-01 13:01 UTC",
         "published_at": 1641042084,
         "summary": ""
+      },
+      {
+        "id": "dih6ukb2Rx0",
+        "title": "(109) He Already Knows How The World Ends Explained in Hindi | Omniscient Reader's Viewpoint | NTC",
+        "link": "https://www.youtube.com/watch?v=dih6ukb2Rx0",
+        "author": "NTC Anime Explain and NTC Anime Shorts",
+        "published": "2027-01-01 13:30 UTC",
+        "published_at": 1798810249,
+        "summary": ""
       }
     ],
     "Harry Potter": [
@@ -21744,6 +21726,51 @@
         "author": "Caboose",
         "published": "2027-01-01 00:20 UTC",
         "published_at": 1798762842,
+        "summary": ""
+      },
+      {
+        "id": "C5cSRL5b5D4",
+        "title": "How Fast Could Marvel Characters Destroy the Universe?",
+        "link": "https://www.youtube.com/watch?v=C5cSRL5b5D4",
+        "author": "WhyFact",
+        "published": "2027-01-01 11:50 UTC",
+        "published_at": 1798804244,
+        "summary": ""
+      },
+      {
+        "id": "eRAGsxM7OC0",
+        "title": "FIRST LOOK AVENGERS SECRET WARS FILMING",
+        "link": "https://www.youtube.com/watch?v=eRAGsxM7OC0",
+        "author": "Ferhat Kucur",
+        "published": "2026-12-29 13:50 UTC",
+        "published_at": 1798552245,
+        "summary": ""
+      },
+      {
+        "id": "H4RugLXTtvo",
+        "title": "Avengers Painfully Cringing at Their First Auditions for 15 Minutes!",
+        "link": "https://www.youtube.com/watch?v=H4RugLXTtvo",
+        "author": "Mango Eleven",
+        "published": "2026-12-29 13:50 UTC",
+        "published_at": 1798552244,
+        "summary": ""
+      },
+      {
+        "id": "jUmYDzDfATk",
+        "title": "Avengers: Secret Wars – Teaser Trailer #4 (2027) | Tobey Maguire Spider-Man Returns | Fan Concept",
+        "link": "https://www.youtube.com/watch?v=jUmYDzDfATk",
+        "author": "HD TRAILER",
+        "published": "2026-12-28 13:50 UTC",
+        "published_at": 1798465844,
+        "summary": ""
+      },
+      {
+        "id": "YrC9KtgOv8A",
+        "title": "How Each Marvel Characters Got Their Strongest Forms | Marvel Comics",
+        "link": "https://www.youtube.com/watch?v=YrC9KtgOv8A",
+        "author": "Comic Glider",
+        "published": "2026-12-27 13:50 UTC",
+        "published_at": 1798379444,
         "summary": ""
       }
     ],
@@ -26084,10 +26111,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798810846.9579594,
-    "Omniscient Reader": 1798810848.7158477,
-    "Harry Potter": 1798811443.525449,
-    "Marvel": 1798811445.8692017,
+    "One Piece": 1798813851.6791801,
+    "Omniscient Reader": 1798813853.6474195,
+    "Harry Potter": 1798813856.2998412,
+    "Marvel": 1798813858.70308,
     "Academy Genius Blinker": 1798811447.722226,
     "Reverend Insanity": 1798811449.8288105,
     "Lord of the Mysteries": 1798812062.7230906,
@@ -26103,5 +26130,5 @@
     "Power Rangers": 1798813254.0986524,
     "Short Drama": 1798813257.009579
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
