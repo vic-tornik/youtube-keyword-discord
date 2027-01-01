@@ -17329,6 +17329,15 @@
         "published": "2026-12-31 19:30 UTC",
         "published_at": 1798745449,
         "summary": ""
+      },
+      {
+        "id": "A-x434ptXI8",
+        "title": "DRESSROSA UNITED! - ONE PIECE Episodes 730 & 731 REACTION!",
+        "link": "https://www.youtube.com/watch?v=A-x434ptXI8",
+        "author": "AliAnimus",
+        "published": "2027-01-01 14:00 UTC",
+        "published_at": 1798812059,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -24341,6 +24350,15 @@
         "published": "2026-08-01 15:11 UTC",
         "published_at": 1785597074,
         "summary": ""
+      },
+      {
+        "id": "kqTdrdufuEU",
+        "title": "Gosei Great Megazord Debut Zord Fight | Power Rangers Megaforce | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=kqTdrdufuEU",
+        "author": "Power Rangers Official",
+        "published": "2018-01-01 15:50 UTC",
+        "published_at": 1514821845,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26134,12 +26152,21 @@
         "published": "2027-01-01 14:00 UTC",
         "published_at": 1798812057,
         "summary": ""
+      },
+      {
+        "id": "-uDoEEAnVKs",
+        "title": "Mom dotes on my twin brother and never makes dessert for me [Manga Dub]",
+        "link": "https://www.youtube.com/watch?v=-uDoEEAnVKs",
+        "author": "Anton",
+        "published": "2027-01-01 12:50 UTC",
+        "published_at": 1798807848,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798819262.6026618,
-    "Omniscient Reader": 1798819265.174027,
+    "One Piece": 1798821728.320495,
+    "Omniscient Reader": 1798821743.504098,
     "Harry Potter": 1798819267.544473,
     "Marvel": 1798819270.9902377,
     "Academy Genius Blinker": 1798819859.019991,
@@ -26154,8 +26181,8 @@
     "Tensura": 1798821072.5361447,
     "Oshi no Ko": 1798821076.3712606,
     "Sword of Coming": 1798821079.2604313,
-    "Power Rangers": 1798818645.2806199,
-    "Short Drama": 1798818648.4811606
+    "Power Rangers": 1798821676.5651393,
+    "Short Drama": 1798821712.9576073
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
