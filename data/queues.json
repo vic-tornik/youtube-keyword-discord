@@ -14436,6 +14436,15 @@
         "published": "2025-01-01 16:31 UTC",
         "published_at": 1735749074,
         "summary": ""
+      },
+      {
+        "id": "dGHHflHQQa4",
+        "title": "L'histoire COMPLETE de OSHI NO KO en 25 Minutes !",
+        "link": "https://www.youtube.com/watch?v=dGHHflHQQa4",
+        "author": "LucasDW",
+        "published": "2027-01-01 15:20 UTC",
+        "published_at": 1798816835,
+        "summary": ""
       }
     ],
     "Sword of Coming": [
@@ -15593,15 +15602,6 @@
       }
     ],
     "One Piece": [
-      {
-        "id": "CnIvgCzU4Hs",
-        "title": "Buggy Returns to Impel Down! Even Mihawk & Crocodile Run from His Awakening! | One Piece AI",
-        "link": "https://www.youtube.com/watch?v=CnIvgCzU4Hs",
-        "author": "KKKKPower",
-        "published": "2026-12-25 15:10 UTC",
-        "published_at": 1798211449,
-        "summary": ""
-      },
       {
         "id": "1dAEhKbTPlI",
         "title": "THE FIRST WORLD",
@@ -17396,15 +17396,6 @@
     ],
     "Omniscient Reader": [
       {
-        "id": "PPBANVUjg8s",
-        "title": "Omniscient Reader: The Prophecy (2025) Film Explained in Hindi/Urdu Summarized हिन्दी",
-        "link": "https://www.youtube.com/watch?v=PPBANVUjg8s",
-        "author": "Movies Insight Hindi",
-        "published": "2025-12-29 13:11 UTC",
-        "published_at": 1767013869,
-        "summary": ""
-      },
-      {
         "id": "TqxfeQHlufM",
         "title": "The SECRET You Need to Know About Omniscient Reader's Prophecy Part 1 [English Dubbed]",
         "link": "https://www.youtube.com/watch?v=TqxfeQHlufM",
@@ -18468,15 +18459,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "jCmClicVDGY",
-        "title": "Harry Potter in Winter | Compilation",
-        "link": "https://www.youtube.com/watch?v=jCmClicVDGY",
-        "author": "Harry Potter",
-        "published": "2026-02-28 13:11 UTC",
-        "published_at": 1772284291,
-        "summary": ""
-      },
       {
         "id": "JRKyEfBcXFQ",
         "title": "Harry Visits The Weasleys | Full Scene | Harry Potter and the Chamber of Secrets",
@@ -26222,12 +26204,12 @@
     "Wuthering Waves": 1798825854.8521473,
     "Doraemon": 1798825856.6543927,
     "Ben 10": 1798825859.1733162,
-    "Pokémon": 1798823469.521186,
-    "Tensura": 1798823476.4871004,
-    "Oshi no Ko": 1798824037.6219838,
-    "Sword of Coming": 1798824046.5468557,
+    "Pokémon": 1798826472.0414655,
+    "Tensura": 1798826487.4069932,
+    "Oshi no Ko": 1798826503.1363215,
+    "Sword of Coming": 1798826518.374806,
     "Power Rangers": 1798824050.1111348,
     "Short Drama": 1798824055.9135523
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 16
 }
