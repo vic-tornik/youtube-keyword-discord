@@ -17275,6 +17275,24 @@
         "published": "2026-12-11 05:30 UTC",
         "published_at": 1796967045,
         "summary": ""
+      },
+      {
+        "id": "acplid1xti8",
+        "title": "THE pirate song",
+        "link": "https://www.youtube.com/watch?v=acplid1xti8",
+        "author": "juna",
+        "published": "2026-12-24 07:00 UTC",
+        "published_at": 1798095659,
+        "summary": ""
+      },
+      {
+        "id": "vHeRYbchjYM",
+        "title": "The Unsettling Nature of Shanks",
+        "link": "https://www.youtube.com/watch?v=vHeRYbchjYM",
+        "author": "Turn The Page",
+        "published": "2026-11-01 07:01 UTC",
+        "published_at": 1793516460,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18374,6 +18392,24 @@
         "author": "Masum Senpai and Panels Explained",
         "published": "2026-12-31 01:01 UTC",
         "published_at": 1798678862,
+        "summary": ""
+      },
+      {
+        "id": "SrSvqHMgv20",
+        "title": "Omniscient Reader: The Prophecy (2025) Film Explained in English | V4 Movie Summary",
+        "link": "https://www.youtube.com/watch?v=SrSvqHMgv20",
+        "author": "V4 Movie Explainer",
+        "published": "2026-12-01 07:01 UTC",
+        "published_at": 1796108461,
+        "summary": ""
+      },
+      {
+        "id": "lsaA_dMKq1A",
+        "title": "[Omniscient Reader/전독시] Lost One's Weeping ロストワンの号哭 PV",
+        "link": "https://www.youtube.com/watch?v=lsaA_dMKq1A",
+        "author": "Nezo the Mandrake",
+        "published": "2022-01-01 07:01 UTC",
+        "published_at": 1641020462,
         "summary": ""
       }
     ],
@@ -25981,12 +26017,21 @@
         "published": "2026-12-30 05:22 UTC",
         "published_at": 1798608122,
         "summary": ""
+      },
+      {
+        "id": "1dwDPgvl9UQ",
+        "title": "[Manga Dub] I told my cold CEO I quit on January 1st... So she canceled January",
+        "link": "https://www.youtube.com/watch?v=1dwDPgvl9UQ",
+        "author": "KIRYOVASTORY",
+        "published": "2026-12-26 05:22 UTC",
+        "published_at": 1798262522,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798786860.1737113,
-    "Omniscient Reader": 1798786862.1421742,
+    "One Piece": 1798789244.5169566,
+    "Omniscient Reader": 1798789246.8780298,
     "Harry Potter": 1798786864.5266795,
     "Marvel": 1798786868.1710172,
     "Academy Genius Blinker": 1798787449.0630777,
@@ -26001,8 +26046,8 @@
     "Tensura": 1798788652.2210848,
     "Oshi no Ko": 1798788654.0651815,
     "Sword of Coming": 1798788655.8145857,
-    "Power Rangers": 1798786306.373731,
-    "Short Drama": 1798786342.9654365
+    "Power Rangers": 1798789239.2861226,
+    "Short Drama": 1798789242.126386
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
