@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "Ozqi8dc3Ma4",
-        "title": "𝐑𝐄𝐕𝐄𝐑𝐄𝐍𝐃 𝐈𝐍𝐒𝐀𝐍𝐈𝐓𝐘 | 𝐈𝐧𝐬𝐭𝐫𝐮𝐦𝐞𝐧𝐭𝐚𝐥 𝑶𝑺𝑻 Long ver",
-        "link": "https://www.youtube.com/watch?v=Ozqi8dc3Ma4",
-        "author": "Snowscape",
-        "published": "2025-12-29 13:21 UTC",
-        "published_at": 1767014481,
-        "summary": ""
-      },
-      {
         "id": "6c-iPxwtBSg",
         "title": "Reverend Insanity Chapter 1211",
         "link": "https://www.youtube.com/watch?v=6c-iPxwtBSg",
@@ -1336,15 +1327,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "8z5GCgW4yrM",
-        "title": "Lord of Mysteries Theme | \"DARK DREAM\" by Curley Gao",
-        "link": "https://www.youtube.com/watch?v=8z5GCgW4yrM",
-        "author": "Crunchyroll",
-        "published": "2025-12-29 13:21 UTC",
-        "published_at": 1767014483,
-        "summary": ""
-      },
-      {
         "id": "mCxX0Jv7Q0c",
         "title": "Klein Tries Touching the Sun | Lord of Mysteries",
         "link": "https://www.youtube.com/watch?v=mCxX0Jv7Q0c",
@@ -2435,15 +2417,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "OWGEnY1a7oY",
-        "title": "Paying to Win the MOST Pay-To-Win Roblox Games",
-        "link": "https://www.youtube.com/watch?v=OWGEnY1a7oY",
-        "author": "Laughability",
-        "published": "2026-12-20 13:21 UTC",
-        "published_at": 1797772887,
-        "summary": ""
-      },
       {
         "id": "9wOPdhsRvsA",
         "title": "ROBLOX THE HOB!",
@@ -4234,18 +4207,18 @@
         "published": "2027-01-01 04:10 UTC",
         "published_at": 1798776643,
         "summary": ""
+      },
+      {
+        "id": "PN6Rm_Ne3M8",
+        "title": "The Most Unexpected New Year Surprise 😱🎆 | Roblox MovieEverything Changed in Just One Night… 😳🎬",
+        "link": "https://www.youtube.com/watch?v=PN6Rm_Ne3M8",
+        "author": "ShadowVerse",
+        "published": "2027-01-01 03:59 UTC",
+        "published_at": 1798775983,
+        "summary": ""
       }
     ],
     "Minecraft": [
-      {
-        "id": "PKeIQbFH0Ko",
-        "title": "Minecraft Mob Cards: THE MOVIE",
-        "link": "https://www.youtube.com/watch?v=PKeIQbFH0Ko",
-        "author": "Salt",
-        "published": "2026-12-22 13:31 UTC",
-        "published_at": 1797946266,
-        "summary": ""
-      },
       {
         "id": "REXZCMr-Vj8",
         "title": "Surviving 100 Days In The FOREST In Minecraft Hardcore",
@@ -6040,15 +6013,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "cH4A4onWAcw",
-        "title": "Wuthering Waves Changed… But It’s Still Peak",
-        "link": "https://www.youtube.com/watch?v=cH4A4onWAcw",
-        "author": "ImInFlame",
-        "published": "2026-12-26 15:31 UTC",
-        "published_at": 1798299107,
-        "summary": ""
-      },
-      {
         "id": "cy8NgxxXAcE",
         "title": "CAIRN Early Kit Sounds INSANE! New 4.1 Character Leaks | Wuthering Waves",
         "link": "https://www.youtube.com/watch?v=cy8NgxxXAcE",
@@ -7841,15 +7805,6 @@
       }
     ],
     "Doraemon": [
-      {
-        "id": "-XTldy-bsGg",
-        "title": "Doraemon New episode in Hindi ",
-        "link": "https://www.youtube.com/watch?v=-XTldy-bsGg",
-        "author": "Your Doraemon ",
-        "published": "2026-07-29 13:31 UTC",
-        "published_at": 1785331871,
-        "summary": ""
-      },
       {
         "id": "iq-YOQXs9O8",
         "title": "Doraemon - Sensitivity Machine Episode in hindi #doraemon ",
@@ -25944,10 +25899,10 @@
     "Omniscient Reader": 1798781448.3202605,
     "Harry Potter": 1798781450.5476186,
     "Marvel": 1798781453.6539576,
-    "Academy Genius Blinker": 1798779081.518188,
-    "Reverend Insanity": 1798779096.9824128,
-    "Lord of the Mysteries": 1798779695.1451063,
-    "Roblox": 1798779709.9766552,
+    "Academy Genius Blinker": 1798782042.6651928,
+    "Reverend Insanity": 1798782045.348695,
+    "Lord of the Mysteries": 1798782048.5776408,
+    "Roblox": 1798782052.665545,
     "Minecraft": 1798779724.807115,
     "Wuthering Waves": 1798779739.6376324,
     "Doraemon": 1798780254.6675057,
@@ -25959,5 +25914,5 @@
     "Power Rangers": 1798780885.473349,
     "Short Drama": 1798780921.844632
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
