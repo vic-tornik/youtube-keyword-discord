@@ -4220,15 +4220,6 @@
     ],
     "Minecraft": [
       {
-        "id": "PFnHqLlw_sI",
-        "title": "A World Ruled by TITANS | Minecraft |",
-        "link": "https://www.youtube.com/watch?v=PFnHqLlw_sI",
-        "author": "HK Frost",
-        "published": "2026-12-28 14:11 UTC",
-        "published_at": 1798467062,
-        "summary": ""
-      },
-      {
         "id": "vIhPMPdsNpk",
         "title": "Minecraft Has Been Spelling Its Own Name Wrong",
         "link": "https://www.youtube.com/watch?v=vIhPMPdsNpk",
@@ -17392,6 +17383,15 @@
         "published": "2026-09-01 16:01 UTC",
         "published_at": 1788278463,
         "summary": ""
+      },
+      {
+        "id": "AwPj-g4-lBU",
+        "title": "Nami vs Boa Hancock 3 | One-Piece Anime Girl fight | Kling 4.5",
+        "link": "https://www.youtube.com/watch?v=AwPj-g4-lBU",
+        "author": "SmoothSorrow",
+        "published": "2026-12-30 17:30 UTC",
+        "published_at": 1798651853,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -20100,15 +20100,6 @@
     ],
     "Marvel": [
       {
-        "id": "a445Aqjvi78",
-        "title": "How MCU Phase 1 Should Look After Secret Wars",
-        "link": "https://www.youtube.com/watch?v=a445Aqjvi78",
-        "author": "Nick Murdock",
-        "published": "2026-12-26 15:10 UTC",
-        "published_at": 1798297855,
-        "summary": ""
-      },
-      {
         "id": "5cNhW29yp0w",
         "title": "Avengers: Secret Wars – First Teaser Trailer (2027) | Doctor Doom & Multiverse | Fan Made Concept",
         "link": "https://www.youtube.com/watch?v=5cNhW29yp0w",
@@ -21830,15 +21821,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "udnjFFmDC7Q",
-        "title": "They Called His Magic Useless… Until He Became the Fastest Genius in the Academy - Manhwa Recap",
-        "link": "https://www.youtube.com/watch?v=udnjFFmDC7Q",
-        "author": "Prime Comics Recap",
-        "published": "2026-11-29 20:50 UTC",
-        "published_at": 1795985446,
-        "summary": ""
-      },
-      {
         "id": "1tDZdK960ow",
         "title": "[1-100] | Magic Academy's Genius Blinker | He Can Only Use Blink Spell But Dominates Academy",
         "link": "https://www.youtube.com/watch?v=1tDZdK960ow",
@@ -22776,15 +22758,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "5F7gpNYOaQk",
-        "title": "Rangers Back in Time | TWO PARTER | Mighty Morphin Power Rangers | Full Episodes | Action Show",
-        "link": "https://www.youtube.com/watch?v=5F7gpNYOaQk",
-        "author": "Power Rangers Official",
-        "published": "2024-12-30 16:40 UTC",
-        "published_at": 1735576845,
-        "summary": ""
-      },
       {
         "id": "QPFiA93_s60",
         "title": "Stuck on Christmas | E17 | Power Rangers Super Samurai | Full Episode | Power Rangers Official",
@@ -24385,6 +24358,24 @@
         "author": "Power Rangers Official",
         "published": "2018-01-01 15:50 UTC",
         "published_at": 1514821845,
+        "summary": ""
+      },
+      {
+        "id": "CyTAKkqZQhA",
+        "title": "🔴 LIVE 24/7 | Power Rangers Jungle Fury ⚡️Full Season Episodes 1–38 | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=CyTAKkqZQhA",
+        "author": "Power Rangers Official",
+        "published": "2027-01-01 17:20 UTC",
+        "published_at": 1798824047,
+        "summary": ""
+      },
+      {
+        "id": "FeQ7IVXB52s",
+        "title": "🔴 LIVE 24/7 | Power Rangers Jungle Fury ⚡️Full Season Episodes 1–38 | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=FeQ7IVXB52s",
+        "author": "Power Rangers Official",
+        "published": "2027-01-01 15:20 UTC",
+        "published_at": 1798816847,
         "summary": ""
       }
     ],
@@ -26192,8 +26183,8 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798824655.6516578,
-    "Omniscient Reader": 1798824658.373675,
+    "One Piece": 1798827049.5214856,
+    "Omniscient Reader": 1798827053.0411928,
     "Harry Potter": 1798824662.149916,
     "Marvel": 1798824664.9238706,
     "Academy Genius Blinker": 1798825240.3165867,
@@ -26208,8 +26199,8 @@
     "Tensura": 1798826487.4069932,
     "Oshi no Ko": 1798826503.1363215,
     "Sword of Coming": 1798826518.374806,
-    "Power Rangers": 1798824050.1111348,
-    "Short Drama": 1798824055.9135523
+    "Power Rangers": 1798827042.4422743,
+    "Short Drama": 1798827045.783792
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
