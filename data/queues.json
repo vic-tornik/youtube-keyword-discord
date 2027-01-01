@@ -4153,18 +4153,18 @@
         "published": "2026-12-31 22:10 UTC",
         "published_at": 1798755054,
         "summary": ""
+      },
+      {
+        "id": "R8JZgBVHwJs",
+        "title": "THE ROBLOX GIFTSPLOSION 2026 UNWRAPPING FINALE IS HERE! [ALL ACCESSORIES]",
+        "link": "https://www.youtube.com/watch?v=R8JZgBVHwJs",
+        "author": "Votex",
+        "published": "2026-12-31 23:01 UTC",
+        "published_at": 1798758068,
+        "summary": ""
       }
     ],
     "Minecraft": [
-      {
-        "id": "KW2BHsvuGrk",
-        "title": "GRINCH vs Security House in Minecraft Challenge Maizen JJ and Mikey",
-        "link": "https://www.youtube.com/watch?v=KW2BHsvuGrk",
-        "author": "Mikey and JJ +",
-        "published": "2026-12-08 14:11 UTC",
-        "published_at": 1796739062,
-        "summary": ""
-      },
       {
         "id": "n5a3CBMZdxw",
         "title": "I Built a ZOO for Every REJECTED MOB in Minecraft Hardcore",
@@ -20073,15 +20073,6 @@
     ],
     "Marvel": [
       {
-        "id": "ZlO_TW2_Ca8",
-        "title": "Marvel Television's VisionQuest S1E1 | Full Episode | Disney+ Original Series",
-        "link": "https://www.youtube.com/watch?v=ZlO_TW2_Ca8",
-        "author": "Marvel Entertainment",
-        "published": "2026-11-29 15:10 UTC",
-        "published_at": 1795965056,
-        "summary": ""
-      },
-      {
         "id": "I6c4CrQBWdk",
         "title": "One Iconic Line from Every MCU Movie | Compilation",
         "link": "https://www.youtube.com/watch?v=I6c4CrQBWdk",
@@ -21866,15 +21857,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "y-tPyti_Pcw",
-        "title": "(1-60)The Genius Blinker at a Magic Academy Who Never Gets Hit - Manhwa Recap",
-        "link": "https://www.youtube.com/watch?v=y-tPyti_Pcw",
-        "author": "JRX Manhwa Recap",
-        "published": "2026-01-29 20:50 UTC",
-        "published_at": 1769719846,
-        "summary": ""
-      },
-      {
         "id": "68Lmpglnjmo",
         "title": "Magic Academy Genius Blinker react to Rimuru [AU] [Part 3] |Gacha Reaction| ship: Rimuru x Chloe",
         "link": "https://www.youtube.com/watch?v=68Lmpglnjmo",
@@ -22785,15 +22767,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "-cHadutGIRA",
-        "title": "Forever Red | Power Rangers Wild Force | Full Episode | E34 | Power Rangers Official",
-        "link": "https://www.youtube.com/watch?v=-cHadutGIRA",
-        "author": "Power Rangers Official",
-        "published": "2021-12-30 16:40 UTC",
-        "published_at": 1640882446,
-        "summary": ""
-      },
       {
         "id": "Mox6yaKqqX8",
         "title": "Power Rangers Ninja Z Movie 2 Remastered!",
@@ -26295,10 +26268,10 @@
     "Omniscient Reader": 1798846248.3667557,
     "Harry Potter": 1798846251.218734,
     "Marvel": 1798846254.9624465,
-    "Academy Genius Blinker": 1798843846.745419,
-    "Reverend Insanity": 1798843850.0948157,
-    "Lord of the Mysteries": 1798844465.2998424,
-    "Roblox": 1798844469.6065776,
+    "Academy Genius Blinker": 1798846853.993986,
+    "Reverend Insanity": 1798846869.733101,
+    "Lord of the Mysteries": 1798846885.284782,
+    "Roblox": 1798846901.0991452,
     "Minecraft": 1798844473.1143043,
     "Wuthering Waves": 1798844475.971251,
     "Doraemon": 1798845059.3116817,
@@ -26310,5 +26283,5 @@
     "Power Rangers": 1798845667.9687407,
     "Short Drama": 1798845671.6267204
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
