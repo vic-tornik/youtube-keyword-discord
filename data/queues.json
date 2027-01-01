@@ -6045,6 +6045,15 @@
         "published": "2026-12-31 15:31 UTC",
         "published_at": 1798731064,
         "summary": ""
+      },
+      {
+        "id": "0q_lhO4Bh-I",
+        "title": "I Speedran 2027 as a Minecraft Seed.",
+        "link": "https://www.youtube.com/watch?v=0q_lhO4Bh-I",
+        "author": "Couriway",
+        "published": "2026-12-31 14:01 UTC",
+        "published_at": 1798725664,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -25741,10 +25750,10 @@
     "Reverend Insanity": 1798771245.7557673,
     "Lord of the Mysteries": 1798771247.9692369,
     "Roblox": 1798771251.3143601,
-    "Minecraft": 1798768864.336635,
-    "Wuthering Waves": 1798768867.1637287,
-    "Doraemon": 1798769474.1576495,
-    "Ben 10": 1798769489.1612692,
+    "Minecraft": 1798771844.086395,
+    "Wuthering Waves": 1798771848.1723018,
+    "Doraemon": 1798771853.5210161,
+    "Ben 10": 1798771857.3698118,
     "Pokémon": 1798769504.3426397,
     "Tensura": 1798769519.3412526,
     "Oshi no Ko": 1798770039.7666936,
@@ -25752,5 +25761,5 @@
     "Power Rangers": 1798770043.6694756,
     "Short Drama": 1798770049.2923765
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
