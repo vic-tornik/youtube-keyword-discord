@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "qN9L5mo95lU",
-        "title": "方源的坚持 Fang Yuan's Perseverance (Reverend Insanity Fan Animation HD & Translations)",
-        "link": "https://www.youtube.com/watch?v=qN9L5mo95lU",
-        "author": "starxeras",
-        "published": "2023-12-29 13:21 UTC",
-        "published_at": 1703856079,
-        "summary": ""
-      },
-      {
         "id": "GQuU0anB1y0",
         "title": "Reverend Insanity: The Battle Where Fang Yuan Stole an Immortal Body",
         "link": "https://www.youtube.com/watch?v=GQuU0anB1y0",
@@ -1305,18 +1296,18 @@
         "published": "2026-01-01 14:41 UTC",
         "published_at": 1767278482,
         "summary": ""
+      },
+      {
+        "id": "8rIDGgwp5ec",
+        "title": "Why Living in the World of Reverend Insanity Is Absolute Hell.",
+        "link": "https://www.youtube.com/watch?v=8rIDGgwp5ec",
+        "author": "Anime1on1",
+        "published": "2026-11-01 16:50 UTC",
+        "published_at": 1793551849,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
-      {
-        "id": "kRjYVOayCjk",
-        "title": "How Tris FOOLED the Nighthawks | Lord of the Mysteries Episode 5 EXPLAINED",
-        "link": "https://www.youtube.com/watch?v=kRjYVOayCjk",
-        "author": "Ray of Mysteries",
-        "published": "2026-12-28 16:50 UTC",
-        "published_at": 1798476655,
-        "summary": ""
-      },
       {
         "id": "hanGEfLbeSs",
         "title": "Lord of Mysteries Season 2 Trailer 3 Explained",
@@ -2426,15 +2417,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "1wzKLm2vXbA",
-        "title": "IN THIS WORLD... GreenBroRants Roblox 🍰🍤 The Craziest Stories Ever #13",
-        "link": "https://www.youtube.com/watch?v=1wzKLm2vXbA",
-        "author": "Bro Energy",
-        "published": "2026-12-15 14:01 UTC",
-        "published_at": 1797343281,
-        "summary": ""
-      },
       {
         "id": "rCXwcQDtZM4",
         "title": "ROBLOX SNIPE FOR ANIMALS!",
@@ -4224,6 +4206,15 @@
         "author": "SenpaiUnlimited",
         "published": "2027-01-01 08:11 UTC",
         "published_at": 1798791070,
+        "summary": ""
+      },
+      {
+        "id": "mma__5LlmYE",
+        "title": "ROBLOX ELEVATOR ANOMALY !!",
+        "link": "https://www.youtube.com/watch?v=mma__5LlmYE",
+        "author": "Mini Blox",
+        "published": "2027-01-01 09:00 UTC",
+        "published_at": 1798794059,
         "summary": ""
       }
     ],
@@ -26196,10 +26187,10 @@
     "Omniscient Reader": 1798824658.373675,
     "Harry Potter": 1798824662.149916,
     "Marvel": 1798824664.9238706,
-    "Academy Genius Blinker": 1798822244.8202436,
-    "Reverend Insanity": 1798822249.7232053,
-    "Lord of the Mysteries": 1798822857.643679,
-    "Roblox": 1798822860.933703,
+    "Academy Genius Blinker": 1798825240.3165867,
+    "Reverend Insanity": 1798825243.5008886,
+    "Lord of the Mysteries": 1798825246.1183045,
+    "Roblox": 1798825249.1267877,
     "Minecraft": 1798822864.222054,
     "Wuthering Waves": 1798822866.652488,
     "Doraemon": 1798823449.975479,
@@ -26211,5 +26202,5 @@
     "Power Rangers": 1798824050.1111348,
     "Short Drama": 1798824055.9135523
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
