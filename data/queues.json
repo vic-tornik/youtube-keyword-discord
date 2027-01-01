@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "9SSANMCf0Uw",
-        "title": "Fang Yuan's RUTHLESS Philosophy & Quotes (Part 2) | Reverend Insanity | The Demonic Mindset",
-        "link": "https://www.youtube.com/watch?v=9SSANMCf0Uw",
-        "author": "Ken Kaneki",
-        "published": "2025-12-29 13:21 UTC",
-        "published_at": 1767014481,
-        "summary": ""
-      },
-      {
         "id": "aV8feCP578A",
         "title": "Reverend Insanity Animation (Great Love Immortal Venerable)",
         "link": "https://www.youtube.com/watch?v=aV8feCP578A",
@@ -1327,15 +1318,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "oP3TTk1-ui4",
-        "title": "Lord of the Mysteries | Season 1 Full Recap | A World of Magic, Secrets, and Madness |",
-        "link": "https://www.youtube.com/watch?v=oP3TTk1-ui4",
-        "author": "MOGAMI RECAPS",
-        "published": "2025-12-29 13:21 UTC",
-        "published_at": 1767014483,
-        "summary": ""
-      },
-      {
         "id": "g2b06GpGmGc",
         "title": "Lord of Mysteries Power System EXPLAINED for BEGINNERS: Everything You’ve Missed...",
         "link": "https://www.youtube.com/watch?v=g2b06GpGmGc",
@@ -2417,15 +2399,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "LRFpxttvCMQ",
-        "title": "My Sister’s IMAGINARY FRIEND Is REAL in Roblox…",
-        "link": "https://www.youtube.com/watch?v=LRFpxttvCMQ",
-        "author": "Lana's Life",
-        "published": "2026-12-08 13:21 UTC",
-        "published_at": 1796736087,
-        "summary": ""
-      },
       {
         "id": "MpIVEqMo7uw",
         "title": "In This World / In This Town Roblox Stories Compilation (NEW STORIES)",
@@ -21718,6 +21691,24 @@
         "published": "2026-11-01 05:30 UTC",
         "published_at": 1793511053,
         "summary": ""
+      },
+      {
+        "id": "g3AfTczZr7M",
+        "title": "Avengers: Secret Wars Comic Explained: The Complete Story (2015)",
+        "link": "https://www.youtube.com/watch?v=g3AfTczZr7M",
+        "author": "Yndrix",
+        "published": "2026-12-29 07:01 UTC",
+        "published_at": 1798527666,
+        "summary": ""
+      },
+      {
+        "id": "Q2EVFo4uzW4",
+        "title": "Give Me 15 Minutes, I'll Get You Ready for Doomsday",
+        "link": "https://www.youtube.com/watch?v=Q2EVFo4uzW4",
+        "author": "Talkin' Bout",
+        "published": "2026-11-01 07:01 UTC",
+        "published_at": 1793516466,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -26032,10 +26023,10 @@
   "last_discovered_at": {
     "One Piece": 1798789244.5169566,
     "Omniscient Reader": 1798789246.8780298,
-    "Harry Potter": 1798786864.5266795,
-    "Marvel": 1798786868.1710172,
-    "Academy Genius Blinker": 1798787449.0630777,
-    "Reverend Insanity": 1798787464.3274515,
+    "Harry Potter": 1798789848.292118,
+    "Marvel": 1798789850.8695512,
+    "Academy Genius Blinker": 1798789853.745818,
+    "Reverend Insanity": 1798789856.0692408,
     "Lord of the Mysteries": 1798787479.7326083,
     "Roblox": 1798787495.539872,
     "Minecraft": 1798788036.1447961,
@@ -26049,5 +26040,5 @@
     "Power Rangers": 1798789239.2861226,
     "Short Drama": 1798789242.126386
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
