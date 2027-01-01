@@ -1305,6 +1305,24 @@
         "published": "2027-01-01 05:09 UTC",
         "published_at": 1798780185,
         "summary": ""
+      },
+      {
+        "id": "xfHnBrbcvVU",
+        "title": "Reverend Insanity Part 28 | Spring After Winter Winds & Ill-Intent (Ch. 102–107)",
+        "link": "https://www.youtube.com/watch?v=xfHnBrbcvVU",
+        "author": "Phenom Novels ",
+        "published": "2027-01-01 08:28 UTC",
+        "published_at": 1798792122,
+        "summary": ""
+      },
+      {
+        "id": "XmmQaOhFxQs",
+        "title": "Reverend Insanity Part 27 | Devils Run Amuck & The White Jade Gu (Ch. 96–101)",
+        "link": "https://www.youtube.com/watch?v=XmmQaOhFxQs",
+        "author": "Phenom Novels ",
+        "published": "2027-01-01 08:27 UTC",
+        "published_at": 1798792062,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -15459,15 +15477,6 @@
     ],
     "One Piece": [
       {
-        "id": "YFbno_aPm0w",
-        "title": "＜オープニング映像フル＞TVアニメ「ONE PIECE」／オープニングテーマ「あーーっす！」歌：きただにひろし",
-        "link": "https://www.youtube.com/watch?v=YFbno_aPm0w",
-        "author": "ONE PIECE公式YouTubeチャンネル",
-        "published": "2024-12-29 14:31 UTC",
-        "published_at": 1735482671,
-        "summary": ""
-      },
-      {
         "id": "YoeP9w5UIlg",
         "title": "Opening Theme | We Are! | Hiroshi Kitadani",
         "link": "https://www.youtube.com/watch?v=YoeP9w5UIlg",
@@ -22651,15 +22660,6 @@
     ],
     "Power Rangers": [
       {
-        "id": "GCwxtl6SB0g",
-        "title": "Power Rangers Dino Super Charge | Full Episodes 18 to 22 | Mini Movie | Power Rangers Videos",
-        "link": "https://www.youtube.com/watch?v=GCwxtl6SB0g",
-        "author": "Power Rangers Official",
-        "published": "2025-12-30 16:40 UTC",
-        "published_at": 1767112845,
-        "summary": ""
-      },
-      {
         "id": "lNOUYtcU1aE",
         "title": "Power Rangers Dino Charge | Full Episodes 1 to 11 | Mini Movie | Action | Power Rangers",
         "link": "https://www.youtube.com/watch?v=lNOUYtcU1aE",
@@ -24200,15 +24200,6 @@
       }
     ],
     "Short Drama": [
-      {
-        "id": "F8voycWJQBA",
-        "title": "【FULL EP】He Fell for a Single Mom—Unaware Her Son Was His Own! #minidrama",
-        "link": "https://www.youtube.com/watch?v=F8voycWJQBA",
-        "author": "Scarlet Letters 💌",
-        "published": "2026-10-30 16:40 UTC",
-        "published_at": 1793378450,
-        "summary": ""
-      },
       {
         "id": "-WFrZNY9Q3M",
         "title": "DUB✨He returns after five years to wed his fiancée, no one knows he is the Marshal.",
@@ -26005,10 +25996,10 @@
   "last_discovered_at": {
     "One Piece": 1798794724.1267548,
     "Omniscient Reader": 1798794739.3734732,
-    "Harry Potter": 1798792326.4234073,
-    "Marvel": 1798792341.4391468,
-    "Academy Genius Blinker": 1798792841.4528244,
-    "Reverend Insanity": 1798792843.2636778,
+    "Harry Potter": 1798795244.337956,
+    "Marvel": 1798795247.4233298,
+    "Academy Genius Blinker": 1798795250.0295455,
+    "Reverend Insanity": 1798795252.1698349,
     "Lord of the Mysteries": 1798792845.3555567,
     "Roblox": 1798792848.157299,
     "Minecraft": 1798793438.2246625,
@@ -26022,5 +26013,5 @@
     "Power Rangers": 1798794672.364806,
     "Short Drama": 1798794708.7652035
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
