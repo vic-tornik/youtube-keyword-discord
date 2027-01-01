@@ -1225,23 +1225,35 @@
     "dgB9UHHapq4",
     "9wOPdhsRvsA",
     "6c-iPxwtBSg",
-    "mCxX0Jv7Q0c"
+    "mCxX0Jv7Q0c",
+    "REXZCMr-Vj8",
+    "cy8NgxxXAcE",
+    "iq-YOQXs9O8",
+    "1w3XhM5e5p4",
+    "3ROVvf3Ed68",
+    "Y2B6dARUEqo",
+    "Pd0q8aA8LZs",
+    "Y88E_uxqRk8",
+    "eKVnhZN_IaM",
+    "_XrPazlgfKo",
+    "gIiT8A2j4gA",
+    "PEqrvnVxes8"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
       1798783287.712548
     ],
     "Omniscient Reader": [
-      1798782636.6732585
+      1798786258.5365558
     ],
     "Harry Potter": [
-      1798782632.6058822
+      1798786258.9775352
     ],
     "Marvel": [
-      1798782633.0065923
+      1798786259.7682023
     ],
     "Academy Genius Blinker": [
-      1798782633.4689298
+      1798786260.2539277
     ],
     "Reverend Insanity": [
       1798785638.8826656
@@ -1253,28 +1265,28 @@
       1798785638.4801311
     ],
     "Minecraft": [
-      1798782038.5239346
+      1798786254.1184096
     ],
     "Wuthering Waves": [
-      1798782038.8683386
+      1798786254.6822953
     ],
     "Doraemon": [
-      1798782039.2046645
+      1798786255.093591
     ],
     "Ben 10": [
-      1798782633.9996815
+      1798786255.65593
     ],
     "Pokémon": [
-      1798782634.7389023
+      1798786256.564752
     ],
     "Tensura": [
-      1798782635.19707
+      1798786257.0253763
     ],
     "Oshi no Ko": [
-      1798782635.6335998
+      1798786257.476688
     ],
     "Sword of Coming": [
-      1798782636.1727607
+      1798786257.9774568
     ],
     "Power Rangers": [
       1798783286.86068
@@ -1283,5 +1295,5 @@
       1798783287.3468802
     ]
   },
-  "next_keyword_index": 8
+  "next_keyword_index": 9
 }
