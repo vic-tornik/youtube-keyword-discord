@@ -23963,6 +23963,24 @@
         "published": "2026-12-25 01:40 UTC",
         "published_at": 1798162836,
         "summary": ""
+      },
+      {
+        "id": "TfQb7uiVbVo",
+        "title": "🔴 LIVE 24/7 | Power Rangers Jungle Fury ⚡️Full Season Episodes 1–38 | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=TfQb7uiVbVo",
+        "author": "Power Rangers Official",
+        "published": "2027-01-01 02:20 UTC",
+        "published_at": 1798770042,
+        "summary": ""
+      },
+      {
+        "id": "yowuCB1MyZQ",
+        "title": "🔴 LIVE 24/7 | Power Rangers Jungle Fury ⚡️Full Season Episodes 1–38 | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=yowuCB1MyZQ",
+        "author": "Power Rangers Official",
+        "published": "2026-12-31 02:20 UTC",
+        "published_at": 1798683643,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -25756,12 +25774,21 @@
         "published": "2026-12-30 00:10 UTC",
         "published_at": 1798589444,
         "summary": ""
+      },
+      {
+        "id": "zLBgdY_VKAA",
+        "title": "[1-104] Cursed Genius must become the Strongest in order to Survive l Manhwa Recap",
+        "link": "https://www.youtube.com/watch?v=zLBgdY_VKAA",
+        "author": "MANGA COUNTDOWN",
+        "published": "2026-12-30 02:20 UTC",
+        "published_at": 1798597245,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798770661.2024024,
-    "Omniscient Reader": 1798770676.3571,
+    "One Piece": 1798773047.1420178,
+    "Omniscient Reader": 1798773049.5630696,
     "Harry Potter": 1798770691.9589646,
     "Marvel": 1798770707.3936746,
     "Academy Genius Blinker": 1798771243.9030278,
@@ -25776,8 +25803,8 @@
     "Tensura": 1798772203.8254883,
     "Oshi no Ko": 1798772219.246423,
     "Sword of Coming": 1798772234.5803437,
-    "Power Rangers": 1798770043.6694756,
-    "Short Drama": 1798770049.2923765
+    "Power Rangers": 1798773041.0477307,
+    "Short Drama": 1798773044.821968
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
