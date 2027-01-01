@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "GQuU0anB1y0",
-        "title": "Reverend Insanity: The Battle Where Fang Yuan Stole an Immortal Body",
-        "link": "https://www.youtube.com/watch?v=GQuU0anB1y0",
-        "author": "The Exiled Narrator",
-        "published": "2026-12-25 14:01 UTC",
-        "published_at": 1798207274,
-        "summary": ""
-      },
-      {
         "id": "GoqVceQys-o",
         "title": "Reverend Insanity Vol. 6 (Ch.1967-2021) | FULL Illustrated Multi-Voice Audiobook | Part 1/8",
         "link": "https://www.youtube.com/watch?v=GoqVceQys-o",
@@ -1318,15 +1309,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "hanGEfLbeSs",
-        "title": "Lord of Mysteries Season 2 Trailer 3 Explained",
-        "link": "https://www.youtube.com/watch?v=hanGEfLbeSs",
-        "author": "TubrosAnime",
-        "published": "2026-12-28 16:50 UTC",
-        "published_at": 1798476655,
-        "summary": ""
-      },
-      {
         "id": "Sccx04K1PeY",
         "title": "Lord of the Mysteries Chapter 935-977 - Immersive audiobook experience",
         "link": "https://www.youtube.com/watch?v=Sccx04K1PeY",
@@ -2426,15 +2408,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "rCXwcQDtZM4",
-        "title": "ROBLOX SNIPE FOR ANIMALS!",
-        "link": "https://www.youtube.com/watch?v=rCXwcQDtZM4",
-        "author": "Foltyn",
-        "published": "2026-12-08 14:01 UTC",
-        "published_at": 1796738481,
-        "summary": ""
-      },
       {
         "id": "hmH9gy34_2k",
         "title": "OUR FAMILY WINTER MORNING ROUTINE! *CHRISTMAS SHOPPING AT TARGET!* | ROBLOX BERRY AVE ROLEPLAY",
@@ -14445,6 +14418,15 @@
         "published": "2027-01-01 15:20 UTC",
         "published_at": 1798816835,
         "summary": ""
+      },
+      {
+        "id": "g7TJVlHrk7g",
+        "title": "Aqua and Ruby tricks Miyako | Oshi No Ko",
+        "link": "https://www.youtube.com/watch?v=g7TJVlHrk7g",
+        "author": "IForgorMyName",
+        "published": "2024-01-01 18:01 UTC",
+        "published_at": 1704132095,
+        "summary": ""
       }
     ],
     "Sword of Coming": [
@@ -24404,6 +24386,15 @@
         "published": "2027-01-01 15:20 UTC",
         "published_at": 1798816847,
         "summary": ""
+      },
+      {
+        "id": "XMXvqIRY18I",
+        "title": "POWER RANGERS BATTLE GOLDAR! | Ninja Z",
+        "link": "https://www.youtube.com/watch?v=XMXvqIRY18I",
+        "author": "Ninja Kidz TV",
+        "published": "2026-10-01 18:10 UTC",
+        "published_at": 1790878243,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26197,6 +26188,15 @@
         "published": "2027-01-01 12:50 UTC",
         "published_at": 1798807848,
         "summary": ""
+      },
+      {
+        "id": "NywzRD_gQYw",
+        "title": "[Manga Dub] My Boss Lied So I'd Miss a Client's Cruise Party, but Their Heiress Exposed Him [RomCom]",
+        "link": "https://www.youtube.com/watch?v=NywzRD_gQYw",
+        "author": "Runa's RomCom Mangas",
+        "published": "2027-01-01 14:10 UTC",
+        "published_at": 1798812646,
+        "summary": ""
       }
     ]
   },
@@ -26215,10 +26215,10 @@
     "Ben 10": 1798828547.9403334,
     "Pokémon": 1798828550.3741014,
     "Tensura": 1798828552.4504426,
-    "Oshi no Ko": 1798826503.1363215,
-    "Sword of Coming": 1798826518.374806,
-    "Power Rangers": 1798827042.4422743,
-    "Short Drama": 1798827045.783792
+    "Oshi no Ko": 1798829451.7879071,
+    "Sword of Coming": 1798829453.8280938,
+    "Power Rangers": 1798829455.5921803,
+    "Short Drama": 1798829459.8723714
   },
-  "next_discovery_keyword_index": 14
+  "next_discovery_keyword_index": 0
 }
