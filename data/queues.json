@@ -20051,6 +20051,15 @@
         "published": "2026-12-29 19:01 UTC",
         "published_at": 1798570897,
         "summary": ""
+      },
+      {
+        "id": "_ykcsGNCOgM",
+        "title": "Doomsday: DOOMSDAY! | Harry Potter And The Philosopher's Gender - Friday Night Tights 438",
+        "link": "https://www.youtube.com/watch?v=_ykcsGNCOgM",
+        "author": "Nerdrotic",
+        "published": "2027-01-01 21:20 UTC",
+        "published_at": 1798838443,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21789,6 +21798,51 @@
         "author": "Fun Quiz Questions",
         "published": "2026-12-19 19:50 UTC",
         "published_at": 1797709844,
+        "summary": ""
+      },
+      {
+        "id": "W3kPn64QKck",
+        "title": "The Real Reason Marvel Games Aren’t Connected",
+        "link": "https://www.youtube.com/watch?v=W3kPn64QKck",
+        "author": "Dorrchikk",
+        "published": "2027-01-01 15:20 UTC",
+        "published_at": 1798816846,
+        "summary": ""
+      },
+      {
+        "id": "ku3Emm7f1w4",
+        "title": "Your Favorite Marvel Heroes Aren't Coming back",
+        "link": "https://www.youtube.com/watch?v=ku3Emm7f1w4",
+        "author": "Tenserax",
+        "published": "2026-12-30 21:20 UTC",
+        "published_at": 1798665648,
+        "summary": ""
+      },
+      {
+        "id": "ztFSl79lgqU",
+        "title": "ALL of Marvel in Chronological Order Before Secret Wars",
+        "link": "https://www.youtube.com/watch?v=ztFSl79lgqU",
+        "author": "Adentro de Todo",
+        "published": "2026-12-25 21:20 UTC",
+        "published_at": 1798233646,
+        "summary": ""
+      },
+      {
+        "id": "IQrGOmCjGOk",
+        "title": "Spider Man Is the ONLY Hero Doom Can't Beat. Marvel JUST Showed Why",
+        "link": "https://www.youtube.com/watch?v=IQrGOmCjGOk",
+        "author": "The Doom Scroll",
+        "published": "2026-12-11 21:20 UTC",
+        "published_at": 1797024048,
+        "summary": ""
+      },
+      {
+        "id": "a0lRMFKNWOM",
+        "title": "Marvel Villain Defeat Evolution (2002–2026) | Every Epic Villain Defeat",
+        "link": "https://www.youtube.com/watch?v=a0lRMFKNWOM",
+        "author": "AcarAtfun",
+        "published": "2026-10-01 21:20 UTC",
+        "published_at": 1790889648,
         "summary": ""
       }
     ],
@@ -26138,10 +26192,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798837917.4962847,
-    "Omniscient Reader": 1798837932.5391085,
-    "Harry Potter": 1798838444.9028814,
-    "Marvel": 1798838448.7090766,
+    "One Piece": 1798840852.8366108,
+    "Omniscient Reader": 1798840855.421582,
+    "Harry Potter": 1798840860.0299764,
+    "Marvel": 1798840864.7503564,
     "Academy Genius Blinker": 1798838450.5359275,
     "Reverend Insanity": 1798838452.6044734,
     "Lord of the Mysteries": 1798839078.6657913,
@@ -26157,5 +26211,5 @@
     "Power Rangers": 1798840246.0181105,
     "Short Drama": 1798840249.3897467
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
