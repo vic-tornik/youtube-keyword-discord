@@ -4207,6 +4207,15 @@
         "published": "2027-01-01 03:59 UTC",
         "published_at": 1798775983,
         "summary": ""
+      },
+      {
+        "id": "jYbcd_a7KmQ",
+        "title": "Watch This Before 2027 (Roblox)",
+        "link": "https://www.youtube.com/watch?v=jYbcd_a7KmQ",
+        "author": "FluffyBacon",
+        "published": "2026-12-31 15:40 UTC",
+        "published_at": 1798731650,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -15423,15 +15432,6 @@
     ],
     "One Piece": [
       {
-        "id": "D_BkUGnWfPg",
-        "title": "What If Everyone Luffy Defeated Joined The Crew?",
-        "link": "https://www.youtube.com/watch?v=D_BkUGnWfPg",
-        "author": "Yeagerists",
-        "published": "2026-02-28 14:31 UTC",
-        "published_at": 1772289068,
-        "summary": ""
-      },
-      {
         "id": "LjJwDJbaQ4E",
         "title": "luffy and zoro sharing the same braincell | one piece",
         "link": "https://www.youtube.com/watch?v=LjJwDJbaQ4E",
@@ -22570,15 +22570,6 @@
     ],
     "Power Rangers": [
       {
-        "id": "fkydO9t1ceU",
-        "title": "Power Rangers Samurai | Full Episodes 1 to 11 | Mini Movie | Power Rangers Kids",
-        "link": "https://www.youtube.com/watch?v=fkydO9t1ceU",
-        "author": "Power Rangers Kids - Official Channel",
-        "published": "2025-12-30 16:40 UTC",
-        "published_at": 1767112847,
-        "summary": ""
-      },
-      {
         "id": "PzGGn_48zC8",
         "title": "Power Rangers Beast Morphers | Seasons 1 and 2 Recap | Mini Movie | Power Rangers Videos",
         "link": "https://www.youtube.com/watch?v=PzGGn_48zC8",
@@ -24101,15 +24092,6 @@
       }
     ],
     "Short Drama": [
-      {
-        "id": "zqWKw-EAuFY",
-        "title": "【ENG DUB | FULL】Everyone Spoils This Little Princess！ Her Talent Leaves Everyone STUNNED！#romance",
-        "link": "https://www.youtube.com/watch?v=zqWKw-EAuFY",
-        "author": "Eve DramaTV",
-        "published": "2026-10-30 16:40 UTC",
-        "published_at": 1793378453,
-        "summary": ""
-      },
       {
         "id": "vYNuKn6GiaE",
         "title": "Her Fiancé Left Her to Die… Now She's Back With Dragon Babies and the DRAGON KING!#AIStory",
@@ -25908,10 +25890,10 @@
     "Omniscient Reader": 1798786862.1421742,
     "Harry Potter": 1798786864.5266795,
     "Marvel": 1798786868.1710172,
-    "Academy Genius Blinker": 1798784507.2657607,
-    "Reverend Insanity": 1798784522.2763255,
-    "Lord of the Mysteries": 1798785103.45935,
-    "Roblox": 1798785118.483671,
+    "Academy Genius Blinker": 1798787449.0630777,
+    "Reverend Insanity": 1798787464.3274515,
+    "Lord of the Mysteries": 1798787479.7326083,
+    "Roblox": 1798787495.539872,
     "Minecraft": 1798785133.3125968,
     "Wuthering Waves": 1798785148.1391397,
     "Doraemon": 1798785642.3555424,
@@ -25923,5 +25905,5 @@
     "Power Rangers": 1798786306.373731,
     "Short Drama": 1798786342.9654365
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
