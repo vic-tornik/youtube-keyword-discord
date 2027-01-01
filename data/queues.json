@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "awdRGKpqOCM",
-        "title": "Fang Yuan's Quotes: 2hrs compilation x Ambient sound - Reverend Insanity",
-        "link": "https://www.youtube.com/watch?v=awdRGKpqOCM",
-        "author": "The Omniarch ",
-        "published": "2025-12-29 13:21 UTC",
-        "published_at": 1767014480,
-        "summary": ""
-      },
-      {
         "id": "0TW4Cl-6tfM",
         "title": "Explaining Every Path in Reverend Insanity",
         "link": "https://www.youtube.com/watch?v=0TW4Cl-6tfM",
@@ -2431,6 +2422,15 @@
         "author": "FLEXIEJAYANIME",
         "published": "2026-07-01 08:40 UTC",
         "published_at": 1782895245,
+        "summary": ""
+      },
+      {
+        "id": "KxAwZkdELtI",
+        "title": "White Tower Pathway Full Walkthrough: Seq 9 to Seq 0 | LOTM",
+        "link": "https://www.youtube.com/watch?v=KxAwZkdELtI",
+        "author": "AHB",
+        "published": "2026-09-01 10:10 UTC",
+        "published_at": 1788257445,
         "summary": ""
       }
     ],
@@ -26009,10 +26009,10 @@
     "Marvel": 1798800618.2006526,
     "Academy Genius Blinker": 1798800620.4176507,
     "Reverend Insanity": 1798800622.2792878,
-    "Lord of the Mysteries": 1798798244.835651,
-    "Roblox": 1798798247.832902,
-    "Minecraft": 1798798872.6244419,
-    "Wuthering Waves": 1798798887.5005686,
+    "Lord of the Mysteries": 1798801275.839322,
+    "Roblox": 1798801278.563852,
+    "Minecraft": 1798801282.1195066,
+    "Wuthering Waves": 1798801284.5079927,
     "Doraemon": 1798798902.3169384,
     "Ben 10": 1798798917.1318402,
     "Pokémon": 1798799459.2008636,
@@ -26022,5 +26022,5 @@
     "Power Rangers": 1798800043.5018654,
     "Short Drama": 1798800047.2503016
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
