@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "y1Pz-H_pXUE",
-        "title": "Reverend Insanity is a masterpiece… or something like that",
-        "link": "https://www.youtube.com/watch?v=y1Pz-H_pXUE",
-        "author": "Maxwell Rak",
-        "published": "2024-12-29 13:21 UTC",
-        "published_at": 1735478479,
-        "summary": ""
-      },
-      {
         "id": "qN9L5mo95lU",
         "title": "方源的坚持 Fang Yuan's Perseverance (Reverend Insanity Fan Animation HD & Translations)",
         "link": "https://www.youtube.com/watch?v=qN9L5mo95lU",
@@ -1318,15 +1309,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "R0ApvMhuSEE",
-        "title": "Lord of the Mysteries Vol.7 Full Story Recap",
-        "link": "https://www.youtube.com/watch?v=R0ApvMhuSEE",
-        "author": "Moretti1206",
-        "published": "2026-12-29 16:00 UTC",
-        "published_at": 1798560055,
-        "summary": ""
-      },
-      {
         "id": "kRjYVOayCjk",
         "title": "How Tris FOOLED the Nighthawks | Lord of the Mysteries Episode 5 EXPLAINED",
         "link": "https://www.youtube.com/watch?v=kRjYVOayCjk",
@@ -2435,15 +2417,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "f6dTdcxYZmo",
-        "title": "Funniest Roblox Plane Crashes 🤣✈️",
-        "link": "https://www.youtube.com/watch?v=f6dTdcxYZmo",
-        "author": "Rosdiamond Roblox",
-        "published": "2026-12-17 14:01 UTC",
-        "published_at": 1797516079,
-        "summary": ""
-      },
       {
         "id": "1wzKLm2vXbA",
         "title": "IN THIS WORLD... GreenBroRants Roblox 🍰🍤 The Craziest Stories Ever #13",
@@ -12416,6 +12389,15 @@
         "published": "2026-12-31 23:10 UTC",
         "published_at": 1798758646,
         "summary": ""
+      },
+      {
+        "id": "gumQENrOHWA",
+        "title": "Pokémon Origin Jade 1.0 | Kanto, Johto and Hoenn in One GBA ROM Hack | Official Trailer",
+        "link": "https://www.youtube.com/watch?v=gumQENrOHWA",
+        "author": "MyDayyy",
+        "published": "2026-12-30 15:40 UTC",
+        "published_at": 1798645244,
+        "summary": ""
       }
     ],
     "Tensura": [
@@ -13317,6 +13299,24 @@
         "author": "mcmt30",
         "published": "2026-06-01 14:10 UTC",
         "published_at": 1780323047,
+        "summary": ""
+      },
+      {
+        "id": "Q6bquY8P508",
+        "title": "Kỹ Năng Tối Thượng Mạnh Cỡ Nào? Bí Mật Sau 14 Cái Tên Thiên Sứ Và Ác Ma | Tensura",
+        "link": "https://www.youtube.com/watch?v=Q6bquY8P508",
+        "author": "DN Light Novel",
+        "published": "2027-01-01 02:40 UTC",
+        "published_at": 1798771247,
+        "summary": ""
+      },
+      {
+        "id": "Lls3k_9MrIE",
+        "title": "Every ANGELIC Ultimate Skill in Tensura Ranked and Explained!",
+        "link": "https://www.youtube.com/watch?v=Lls3k_9MrIE",
+        "author": "Anime Simply Explained",
+        "published": "2026-09-01 15:40 UTC",
+        "published_at": 1788277247,
         "summary": ""
       }
     ],
@@ -14354,6 +14354,24 @@
         "author": "yhao low",
         "published": "2027-01-01 13:01 UTC",
         "published_at": 1798808462,
+        "summary": ""
+      },
+      {
+        "id": "KJd9dZW6zlk",
+        "title": "Aqua Saves Akane's Life |【OSHI NO KO】",
+        "link": "https://www.youtube.com/watch?v=KJd9dZW6zlk",
+        "author": "Crunchyroll",
+        "published": "2026-05-01 15:50 UTC",
+        "published_at": 1777650641,
+        "summary": ""
+      },
+      {
+        "id": "J9ZJ7xAhi8k",
+        "title": "Oshi No Ko -「 Sign wa B」Full New B Komachi Ver. | 4k",
+        "link": "https://www.youtube.com/watch?v=J9ZJ7xAhi8k",
+        "author": "Lindea",
+        "published": "2024-01-01 15:50 UTC",
+        "published_at": 1704124241,
         "summary": ""
       }
     ],
@@ -15508,6 +15526,15 @@
         "author": "ENFANT TERRIBLE",
         "published": "2027-01-01 12:37 UTC",
         "published_at": 1798807073,
+        "summary": ""
+      },
+      {
+        "id": "9tW_hflKz1Q",
+        "title": "[New Donghua] Sword Of Coming | Jian Lai【Official Trailer 2 】15 August 2024 |Action/Romance Donghua",
+        "link": "https://www.youtube.com/watch?v=9tW_hflKz1Q",
+        "author": "WS Anime",
+        "published": "2025-01-01 15:50 UTC",
+        "published_at": 1735746643,
         "summary": ""
       }
     ],
@@ -26123,12 +26150,12 @@
     "Wuthering Waves": 1798820441.2111928,
     "Doraemon": 1798820444.6228905,
     "Ben 10": 1798820448.7265575,
-    "Pokémon": 1798818044.5020583,
-    "Tensura": 1798818046.9524117,
-    "Oshi no Ko": 1798818641.4876664,
-    "Sword of Coming": 1798818643.431149,
+    "Pokémon": 1798821068.7288988,
+    "Tensura": 1798821072.5361447,
+    "Oshi no Ko": 1798821076.3712606,
+    "Sword of Coming": 1798821079.2604313,
     "Power Rangers": 1798818645.2806199,
     "Short Drama": 1798818648.4811606
   },
-  "next_discovery_keyword_index": 12
+  "next_discovery_keyword_index": 16
 }
