@@ -2409,15 +2409,6 @@
     ],
     "Roblox": [
       {
-        "id": "txMuUFemoKc",
-        "title": "Roblox Steal An Egg Funny Moments #7",
-        "link": "https://www.youtube.com/watch?v=txMuUFemoKc",
-        "author": "Kraken Blox",
-        "published": "2026-10-29 13:21 UTC",
-        "published_at": 1793280086,
-        "summary": ""
-      },
-      {
         "id": "BC-RjTL2MXo",
         "title": "ESCAPE The ANIMAL HOSPITAL With Moody! (Roblox)",
         "link": "https://www.youtube.com/watch?v=BC-RjTL2MXo",
@@ -20051,6 +20042,15 @@
         "published": "2026-12-01 10:50 UTC",
         "published_at": 1796122215,
         "summary": ""
+      },
+      {
+        "id": "z1Kk9hj2-iE",
+        "title": "HasanAbi Reacts to the Harry Potter Boycott",
+        "link": "https://www.youtube.com/watch?v=z1Kk9hj2-iE",
+        "author": "Hot Take Desk | HasanAbi Fan Clips",
+        "published": "2026-12-31 13:31 UTC",
+        "published_at": 1798723861,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -26068,10 +26068,10 @@
   "last_discovered_at": {
     "One Piece": 1798805445.6554923,
     "Omniscient Reader": 1798805448.3188877,
-    "Harry Potter": 1798803061.5074694,
-    "Marvel": 1798803063.9840832,
-    "Academy Genius Blinker": 1798803637.713572,
-    "Reverend Insanity": 1798803639.7265513,
+    "Harry Potter": 1798806040.06181,
+    "Marvel": 1798806042.4272163,
+    "Academy Genius Blinker": 1798806044.3028944,
+    "Reverend Insanity": 1798806046.119241,
     "Lord of the Mysteries": 1798803642.034216,
     "Roblox": 1798803645.2360742,
     "Minecraft": 1798804272.3546395,
@@ -26085,5 +26085,5 @@
     "Power Rangers": 1798805438.9780216,
     "Short Drama": 1798805443.4244382
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
