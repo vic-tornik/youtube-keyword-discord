@@ -6018,6 +6018,15 @@
         "published": "2027-01-01 12:20 UTC",
         "published_at": 1798806034,
         "summary": ""
+      },
+      {
+        "id": "4BbmAKuxQOk",
+        "title": "Is old Minecraft dead?",
+        "link": "https://www.youtube.com/watch?v=4BbmAKuxQOk",
+        "author": "Phoenix SC",
+        "published": "2027-01-01 14:50 UTC",
+        "published_at": 1798815049,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -26153,10 +26162,10 @@
     "Marvel": 1798827690.8781097,
     "Academy Genius Blinker": 1798827705.6977003,
     "Reverend Insanity": 1798827720.5168924,
-    "Lord of the Mysteries": 1798825246.1183045,
-    "Roblox": 1798825249.1267877,
-    "Minecraft": 1798825851.0114498,
-    "Wuthering Waves": 1798825854.8521473,
+    "Lord of the Mysteries": 1798828250.0266283,
+    "Roblox": 1798828254.729204,
+    "Minecraft": 1798828258.227621,
+    "Wuthering Waves": 1798828261.9076755,
     "Doraemon": 1798825856.6543927,
     "Ben 10": 1798825859.1733162,
     "Pokémon": 1798826472.0414655,
@@ -26166,5 +26175,5 @@
     "Power Rangers": 1798827042.4422743,
     "Short Drama": 1798827045.783792
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
