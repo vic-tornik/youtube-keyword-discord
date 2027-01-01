@@ -4193,15 +4193,6 @@
     ],
     "Minecraft": [
       {
-        "id": "NjtOQp615uc",
-        "title": "They Destroyed My Base, So I Built a SECRET Base...",
-        "link": "https://www.youtube.com/watch?v=NjtOQp615uc",
-        "author": "BlueLeaf",
-        "published": "2026-12-27 14:10 UTC",
-        "published_at": 1798380659,
-        "summary": ""
-      },
-      {
         "id": "Z_MZMXRFFqM",
         "title": "Thalassophobia Minecraft, but Drops are Guns",
         "link": "https://www.youtube.com/watch?v=Z_MZMXRFFqM",
@@ -20109,15 +20100,6 @@
     ],
     "Marvel": [
       {
-        "id": "ydzJwKggjuU",
-        "title": "Avengers: Doomsday Full Movie | Their Greatest Hero Returns as Their Worst Nightmare",
-        "link": "https://www.youtube.com/watch?v=ydzJwKggjuU",
-        "author": " SP UyirRaagam",
-        "published": "2026-12-21 15:10 UTC",
-        "published_at": 1797865855,
-        "summary": ""
-      },
-      {
         "id": "DvlTQI-KEWE",
         "title": "Ranking 32 FUTURE Marvel Projects by Hype",
         "link": "https://www.youtube.com/watch?v=DvlTQI-KEWE",
@@ -21848,15 +21830,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "5_7tL1zLhOM",
-        "title": "Magic Academy’s Genius Blinker Chapter 98 ",
-        "link": "https://www.youtube.com/watch?v=5_7tL1zLhOM",
-        "author": "Manhwa Zone",
-        "published": "2026-05-29 20:50 UTC",
-        "published_at": 1780087846,
-        "summary": ""
-      },
-      {
         "id": "Wgz-zakAbTc",
         "title": "[ 2x Speed ] Magic academy's genius blinker react to Baek yuseol || Part - 1 ||",
         "link": "https://www.youtube.com/watch?v=Wgz-zakAbTc",
@@ -22785,15 +22758,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "BsrDB8Qj36E",
-        "title": "Green with Evil | Full Episodes | Mighty Morphin Power Rangers | Mini Movie | Action",
-        "link": "https://www.youtube.com/watch?v=BsrDB8Qj36E",
-        "author": "Power Rangers Official",
-        "published": "2023-12-30 16:40 UTC",
-        "published_at": 1703954446,
-        "summary": ""
-      },
       {
         "id": "wTh2Aj3gPqI",
         "title": "Day of the Dumpster | MMPR | Full Episode | S01 | E01 | Power Rangers Official",
@@ -24403,6 +24367,15 @@
         "author": "Ninja Kidz TV",
         "published": "2026-10-01 18:10 UTC",
         "published_at": 1790878243,
+        "summary": ""
+      },
+      {
+        "id": "5G6Iw02jr3E",
+        "title": "Gold Ranger vs. Evil Green Ranger | Power Rangers Zeo: Dawn of Power - Episode 1 (AI Fan Film)",
+        "link": "https://www.youtube.com/watch?v=5G6Iw02jr3E",
+        "author": "Lamon Mav Films",
+        "published": "2026-12-01 19:40 UTC",
+        "published_at": 1796154039,
         "summary": ""
       }
     ],
@@ -26224,10 +26197,10 @@
     "Ben 10": 1798834241.798961,
     "Pokémon": 1798834245.0967429,
     "Tensura": 1798834249.4939203,
-    "Oshi no Ko": 1798831918.3069093,
-    "Sword of Coming": 1798831933.1556976,
-    "Power Rangers": 1798832438.6343086,
-    "Short Drama": 1798832441.9411998
+    "Oshi no Ko": 1798834840.8794706,
+    "Sword of Coming": 1798834843.2566705,
+    "Power Rangers": 1798834845.5122118,
+    "Short Drama": 1798834850.0778024
   },
-  "next_discovery_keyword_index": 14
+  "next_discovery_keyword_index": 0
 }
