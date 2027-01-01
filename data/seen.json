@@ -1423,17 +1423,20 @@
     "TlZHVVhNrbU",
     "GQuU0anB1y0",
     "hanGEfLbeSs",
-    "rCXwcQDtZM4"
+    "rCXwcQDtZM4",
+    "1dAEhKbTPlI",
+    "TqxfeQHlufM",
+    "JRKyEfBcXFQ"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
-      1798826454.2859664
+      1798830056.3457863
     ],
     "Omniscient Reader": [
-      1798826455.058873
+      1798830056.8653188
     ],
     "Harry Potter": [
-      1798826455.520061
+      1798830057.4070418
     ],
     "Marvel": [
       1798827039.3574994
@@ -1481,5 +1484,5 @@
       1798827660.3946416
     ]
   },
-  "next_keyword_index": 9
+  "next_keyword_index": 10
 }

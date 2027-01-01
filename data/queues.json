@@ -15576,15 +15576,6 @@
     ],
     "One Piece": [
       {
-        "id": "1dAEhKbTPlI",
-        "title": "THE FIRST WORLD",
-        "link": "https://www.youtube.com/watch?v=1dAEhKbTPlI",
-        "author": "Ohara",
-        "published": "2026-12-24 15:10 UTC",
-        "published_at": 1798125049,
-        "summary": ""
-      },
-      {
         "id": "EcWgRsAg8_Y",
         "title": "How One Piece Would End If Modern Straw Hats Invaded Marineford",
         "link": "https://www.youtube.com/watch?v=EcWgRsAg8_Y",
@@ -17374,18 +17365,18 @@
         "published": "2026-12-30 17:30 UTC",
         "published_at": 1798651853,
         "summary": ""
+      },
+      {
+        "id": "WkOHy3-J-9w",
+        "title": "One Piece Brawl Release Trailer",
+        "link": "https://www.youtube.com/watch?v=WkOHy3-J-9w",
+        "author": "One Piece Brawl",
+        "published": "2026-12-30 18:10 UTC",
+        "published_at": 1798654250,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "TqxfeQHlufM",
-        "title": "The SECRET You Need to Know About Omniscient Reader's Prophecy Part 1 [English Dubbed]",
-        "link": "https://www.youtube.com/watch?v=TqxfeQHlufM",
-        "author": "BiggAI Motiva Studio",
-        "published": "2025-12-29 13:11 UTC",
-        "published_at": 1767013869,
-        "summary": ""
-      },
       {
         "id": "h4jduOJ-ETA",
         "title": "THIS MANHWA IS CRAZY🔥| omniscient reader's viewpoint in hindi | New Anime 2025",
@@ -18441,15 +18432,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "JRKyEfBcXFQ",
-        "title": "Harry Visits The Weasleys | Full Scene | Harry Potter and the Chamber of Secrets",
-        "link": "https://www.youtube.com/watch?v=JRKyEfBcXFQ",
-        "author": "Harry Potter",
-        "published": "2025-12-29 13:11 UTC",
-        "published_at": 1767013891,
-        "summary": ""
-      },
       {
         "id": "XW03LGMIcEQ",
         "title": "Harry Potter Life At Hogwarts Compilation",
@@ -26201,10 +26183,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798827049.5214856,
-    "Omniscient Reader": 1798827053.0411928,
-    "Harry Potter": 1798827676.0528917,
-    "Marvel": 1798827690.8781097,
+    "One Piece": 1798830073.8252454,
+    "Omniscient Reader": 1798830089.1494143,
+    "Harry Potter": 1798830104.719869,
+    "Marvel": 1798830120.4117224,
     "Academy Genius Blinker": 1798827705.6977003,
     "Reverend Insanity": 1798827720.5168924,
     "Lord of the Mysteries": 1798828250.0266283,
@@ -26220,5 +26202,5 @@
     "Power Rangers": 1798829455.5921803,
     "Short Drama": 1798829459.8723714
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
