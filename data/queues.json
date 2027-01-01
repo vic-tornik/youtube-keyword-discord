@@ -4225,6 +4225,15 @@
         "published": "2027-01-01 08:15 UTC",
         "published_at": 1798791347,
         "summary": ""
+      },
+      {
+        "id": "_Y3XELjyCfE",
+        "title": "I Tried to Slingshot Myself to HEAVEN in Roblox..",
+        "link": "https://www.youtube.com/watch?v=_Y3XELjyCfE",
+        "author": "CashBlox",
+        "published": "2026-12-31 09:31 UTC",
+        "published_at": 1798709468,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -26088,10 +26097,10 @@
     "Omniscient Reader": 1798797705.5734534,
     "Harry Potter": 1798797720.5759861,
     "Marvel": 1798797735.5800745,
-    "Academy Genius Blinker": 1798795250.0295455,
-    "Reverend Insanity": 1798795252.1698349,
-    "Lord of the Mysteries": 1798795864.4713829,
-    "Roblox": 1798795867.7179022,
+    "Academy Genius Blinker": 1798798240.1128097,
+    "Reverend Insanity": 1798798242.5482485,
+    "Lord of the Mysteries": 1798798244.835651,
+    "Roblox": 1798798247.832902,
     "Minecraft": 1798795870.9200718,
     "Wuthering Waves": 1798795874.068103,
     "Doraemon": 1798796451.9048958,
@@ -26103,5 +26112,5 @@
     "Power Rangers": 1798797103.2102234,
     "Short Drama": 1798797139.8526812
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
