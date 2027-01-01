@@ -17365,6 +17365,15 @@
         "published": "2027-01-01 14:00 UTC",
         "published_at": 1798812059,
         "summary": ""
+      },
+      {
+        "id": "nZWBxyJQFeY",
+        "title": "ranking every one piece arc",
+        "link": "https://www.youtube.com/watch?v=nZWBxyJQFeY",
+        "author": "hxsain",
+        "published": "2026-09-01 16:01 UTC",
+        "published_at": 1788278463,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -21808,6 +21817,15 @@
         "published": "2026-11-01 16:01 UTC",
         "published_at": 1793548870,
         "summary": ""
+      },
+      {
+        "id": "y0vETJjE_eM",
+        "title": "Avengers: DOOMSDAY Final Scene | Hulk And Natasha Saves Tony Stark In Battleworld | Fan AI Concept",
+        "link": "https://www.youtube.com/watch?v=y0vETJjE_eM",
+        "author": "Roman Marwell Recut",
+        "published": "2026-12-29 16:50 UTC",
+        "published_at": 1798563039,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -26174,10 +26192,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798821728.320495,
-    "Omniscient Reader": 1798821743.504098,
-    "Harry Potter": 1798822237.2783973,
-    "Marvel": 1798822240.5583477,
+    "One Piece": 1798824655.6516578,
+    "Omniscient Reader": 1798824658.373675,
+    "Harry Potter": 1798824662.149916,
+    "Marvel": 1798824664.9238706,
     "Academy Genius Blinker": 1798822244.8202436,
     "Reverend Insanity": 1798822249.7232053,
     "Lord of the Mysteries": 1798822857.643679,
@@ -26193,5 +26211,5 @@
     "Power Rangers": 1798824050.1111348,
     "Short Drama": 1798824055.9135523
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
