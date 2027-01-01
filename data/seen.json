@@ -1492,17 +1492,23 @@
     "Mv_RZqEYIWU",
     "6_xAmP0CciA",
     "w6ayTbRjEb4",
-    "SnQ6QRZWNh8"
+    "SnQ6QRZWNh8",
+    "5Ju3O2dL9cc",
+    "z6t7Tbji78c",
+    "0Zic-MUwTBc",
+    "rjWECzyyWCk",
+    "fE4PbUlpf58",
+    "88ztWB9OPEw"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
-      1798842036.188775
+      1798845648.5781314
     ],
     "Omniscient Reader": [
-      1798842037.0400653
+      1798845648.9295008
     ],
     "Harry Potter": [
-      1798842037.5124907
+      1798845649.2861943
     ],
     "Marvel": [
       1798842648.032236
@@ -1511,13 +1517,13 @@
       1798842648.6868372
     ],
     "Reverend Insanity": [
-      1798842037.9389033
+      1798845649.6982207
     ],
     "Lord of the Mysteries": [
-      1798842038.4018657
+      1798845650.058068
     ],
     "Roblox": [
-      1798842038.8605163
+      1798845650.4794583
     ],
     "Minecraft": [
       1798842649.0351844
@@ -1550,5 +1556,5 @@
       1798844460.9485643
     ]
   },
-  "next_keyword_index": 17
+  "next_keyword_index": 0
 }
