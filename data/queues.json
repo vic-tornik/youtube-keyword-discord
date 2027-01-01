@@ -2423,6 +2423,15 @@
         "published": "2026-12-25 02:40 UTC",
         "published_at": 1798166448,
         "summary": ""
+      },
+      {
+        "id": "cMG_uCEuGwM",
+        "title": "Quilangos vs Azik Full Fight | Lord of Mysteries [ENG DUB]",
+        "link": "https://www.youtube.com/watch?v=cMG_uCEuGwM",
+        "author": "Zenny the Berry",
+        "published": "2026-12-11 04:10 UTC",
+        "published_at": 1796962239,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -4215,6 +4224,15 @@
         "author": "Karry Mini",
         "published": "2026-12-31 12:40 UTC",
         "published_at": 1798720849,
+        "summary": ""
+      },
+      {
+        "id": "L6nWCBgOO7I",
+        "title": "ROBLOX NEW YEARS 2027 (LIVE EVENT)",
+        "link": "https://www.youtube.com/watch?v=L6nWCBgOO7I",
+        "author": "KreekCraft",
+        "published": "2027-01-01 04:10 UTC",
+        "published_at": 1798776643,
         "summary": ""
       }
     ],
@@ -6009,6 +6027,15 @@
         "published": "2026-12-31 17:50 UTC",
         "published_at": 1798739442,
         "summary": ""
+      },
+      {
+        "id": "mqGTKe2houU",
+        "title": "JJ and Mikey Found a Scary Abandoned Ship",
+        "link": "https://www.youtube.com/watch?v=mqGTKe2houU",
+        "author": "Mikey and JJ",
+        "published": "2026-12-31 14:31 UTC",
+        "published_at": 1798727492,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7801,6 +7828,15 @@
         "author": "DrybearGamers",
         "published": "2026-12-29 02:50 UTC",
         "published_at": 1798512646,
+        "summary": ""
+      },
+      {
+        "id": "TvETZnwe6pI",
+        "title": "Epic CO-OP Strider Mechsuit | Wuthering Waves 4.0",
+        "link": "https://www.youtube.com/watch?v=TvETZnwe6pI",
+        "author": "BleeeGMV",
+        "published": "2027-01-01 02:31 UTC",
+        "published_at": 1798770702,
         "summary": ""
       }
     ],
@@ -15396,15 +15432,6 @@
     ],
     "One Piece": [
       {
-        "id": "doQcjr_BT8g",
-        "title": "The WORST Straw Hat in EVERY Arc in One Piece Explained!",
-        "link": "https://www.youtube.com/watch?v=doQcjr_BT8g",
-        "author": "Sogeking",
-        "published": "2026-07-29 14:31 UTC",
-        "published_at": 1785335468,
-        "summary": ""
-      },
-      {
         "id": "dgB9UHHapq4",
         "title": "The Absurdity of EVERY One Piece Admiral",
         "link": "https://www.youtube.com/watch?v=dgB9UHHapq4",
@@ -22489,15 +22516,6 @@
     ],
     "Power Rangers": [
       {
-        "id": "w2ECqRS3oeY",
-        "title": "Every Legendary Power Source in Power Rangers Explained in 8 Minutes",
-        "link": "https://www.youtube.com/watch?v=w2ECqRS3oeY",
-        "author": "Morphin Explained",
-        "published": "2026-07-30 16:40 UTC",
-        "published_at": 1785429647,
-        "summary": ""
-      },
-      {
         "id": "RfsXm1Mep1g",
         "title": "🔴 LIVE 24/7 | Power Rangers Jungle Fury ⚡️Full Season Episodes 1–38 | Power Rangers Official",
         "link": "https://www.youtube.com/watch?v=RfsXm1Mep1g",
@@ -24011,15 +24029,6 @@
       }
     ],
     "Short Drama": [
-      {
-        "id": "ShFn0MFHDoM",
-        "title": "【full】Everyone Thinks She's a Sweet Heiress—But She's Actually an Elite Agent!#drama#shorts#usa",
-        "link": "https://www.youtube.com/watch?v=ShFn0MFHDoM",
-        "author": "AIYO Short Dramas and NN Short Dramas",
-        "published": "2026-11-30 16:40 UTC",
-        "published_at": 1796056849,
-        "summary": ""
-      },
       {
         "id": "tgzfLF8suWE",
         "title": "Reborn as a Poor Wife Eating Leftovers—I'm A Modern Chef! My Grilled Fish Wins Over an Picky Prince!",
@@ -25820,10 +25829,10 @@
     "Marvel": 1798779066.2940583,
     "Academy Genius Blinker": 1798779081.518188,
     "Reverend Insanity": 1798779096.9824128,
-    "Lord of the Mysteries": 1798776640.2345703,
-    "Roblox": 1798776643.4798918,
-    "Minecraft": 1798777263.556015,
-    "Wuthering Waves": 1798777278.5561001,
+    "Lord of the Mysteries": 1798779695.1451063,
+    "Roblox": 1798779709.9766552,
+    "Minecraft": 1798779724.807115,
+    "Wuthering Waves": 1798779739.6376324,
     "Doraemon": 1798777293.559823,
     "Ben 10": 1798777308.5630863,
     "Pokémon": 1798777853.801868,
@@ -25833,5 +25842,5 @@
     "Power Rangers": 1798778466.091585,
     "Short Drama": 1798778480.1096263
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
