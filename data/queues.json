@@ -17311,6 +17311,15 @@
         "published": "2026-03-01 13:01 UTC",
         "published_at": 1772370069,
         "summary": ""
+      },
+      {
+        "id": "pLNnMoqWQyU",
+        "title": "No One Talks About One Piece's Grooming Problem",
+        "link": "https://www.youtube.com/watch?v=pLNnMoqWQyU",
+        "author": "Big Dad",
+        "published": "2026-12-31 19:30 UTC",
+        "published_at": 1798745449,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -24305,6 +24314,33 @@
         "published": "2026-12-01 12:50 UTC",
         "published_at": 1796129443,
         "summary": ""
+      },
+      {
+        "id": "t6M6VbFuixY",
+        "title": "The Poisy Show | Super Ninja Steel | Power Rangers Christmas Special!🎄| Full Episode",
+        "link": "https://www.youtube.com/watch?v=t6M6VbFuixY",
+        "author": "Power Rangers Official",
+        "published": "2027-01-01 14:00 UTC",
+        "published_at": 1798812053,
+        "summary": ""
+      },
+      {
+        "id": "lZDZ0pHUR-s",
+        "title": "Power Rangers Ninja Steel | The Poisy Show | Full Episode | Action | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=lZDZ0pHUR-s",
+        "author": "Power Rangers Official and Power Rangers Kids - Official Channel",
+        "published": "2026-12-04 14:20 UTC",
+        "published_at": 1796394054,
+        "summary": ""
+      },
+      {
+        "id": "9kv8v4xWqB4",
+        "title": "Power Rangers: Cosmic Fury All Morphs",
+        "link": "https://www.youtube.com/watch?v=9kv8v4xWqB4",
+        "author": "Kaifinite",
+        "published": "2025-01-01 14:20 UTC",
+        "published_at": 1735741253,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26098,12 +26134,21 @@
         "published": "2027-01-01 12:40 UTC",
         "published_at": 1798807245,
         "summary": ""
+      },
+      {
+        "id": "t4KYgyK3q0A",
+        "title": "[Manga Dub] I Opened an Inn and My Ex-Boss Canceled 100 Guests! She Checked His Booking [RomCom]",
+        "link": "https://www.youtube.com/watch?v=t4KYgyK3q0A",
+        "author": "Hana's Romance Journal",
+        "published": "2027-01-01 14:00 UTC",
+        "published_at": 1798812057,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798813851.6791801,
-    "Omniscient Reader": 1798813853.6474195,
+    "One Piece": 1798816326.1895845,
+    "Omniscient Reader": 1798816341.4050977,
     "Harry Potter": 1798813856.2998412,
     "Marvel": 1798813858.70308,
     "Academy Genius Blinker": 1798814474.3084173,
@@ -26118,8 +26163,8 @@
     "Tensura": 1798815661.2958968,
     "Oshi no Ko": 1798815663.1065958,
     "Sword of Coming": 1798815664.905379,
-    "Power Rangers": 1798813254.0986524,
-    "Short Drama": 1798813257.009579
+    "Power Rangers": 1798816274.1433032,
+    "Short Drama": 1798816310.3411117
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
