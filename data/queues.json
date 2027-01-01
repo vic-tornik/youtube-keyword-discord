@@ -20069,6 +20069,15 @@
         "published": "2026-12-11 12:20 UTC",
         "published_at": 1796991639,
         "summary": ""
+      },
+      {
+        "id": "l89te_p4Skw",
+        "title": "The New Harry, Ron & Hermione Play Who's Most Likely To 👀",
+        "link": "https://www.youtube.com/watch?v=l89te_p4Skw",
+        "author": "VT",
+        "published": "2026-12-19 16:01 UTC",
+        "published_at": 1797696066,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21780,6 +21789,24 @@
         "author": "HammerRank ",
         "published": "2026-12-27 14:30 UTC",
         "published_at": 1798381857,
+        "summary": ""
+      },
+      {
+        "id": "N_yfWW45Hp0",
+        "title": "Secret Wars Explained Before Avengers Doomsday (2015)",
+        "link": "https://www.youtube.com/watch?v=N_yfWW45Hp0",
+        "author": "DypsyYaps",
+        "published": "2026-12-11 16:01 UTC",
+        "published_at": 1797004871,
+        "summary": ""
+      },
+      {
+        "id": "mSUF6Uh27So",
+        "title": "Everything People Get Wrong About Marvel Comics",
+        "link": "https://www.youtube.com/watch?v=mSUF6Uh27So",
+        "author": "Sammy's Shelf",
+        "published": "2026-11-01 16:01 UTC",
+        "published_at": 1793548870,
         "summary": ""
       }
     ],
@@ -26167,10 +26194,10 @@
   "last_discovered_at": {
     "One Piece": 1798821728.320495,
     "Omniscient Reader": 1798821743.504098,
-    "Harry Potter": 1798819267.544473,
-    "Marvel": 1798819270.9902377,
-    "Academy Genius Blinker": 1798819859.019991,
-    "Reverend Insanity": 1798819862.7452261,
+    "Harry Potter": 1798822237.2783973,
+    "Marvel": 1798822240.5583477,
+    "Academy Genius Blinker": 1798822244.8202436,
+    "Reverend Insanity": 1798822249.7232053,
     "Lord of the Mysteries": 1798819867.6417804,
     "Roblox": 1798819872.4454236,
     "Minecraft": 1798820435.6960037,
@@ -26184,5 +26211,5 @@
     "Power Rangers": 1798821676.5651393,
     "Short Drama": 1798821712.9576073
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
