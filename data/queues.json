@@ -4211,15 +4211,6 @@
     ],
     "Minecraft": [
       {
-        "id": "vIhPMPdsNpk",
-        "title": "Minecraft Has Been Spelling Its Own Name Wrong",
-        "link": "https://www.youtube.com/watch?v=vIhPMPdsNpk",
-        "author": "Vanity Hazard",
-        "published": "2026-12-28 14:10 UTC",
-        "published_at": 1798467059,
-        "summary": ""
-      },
-      {
         "id": "NjtOQp615uc",
         "title": "They Destroyed My Base, So I Built a SECRET Base...",
         "link": "https://www.youtube.com/watch?v=NjtOQp615uc",
@@ -6009,6 +6000,15 @@
         "published": "2027-01-01 14:50 UTC",
         "published_at": 1798815049,
         "summary": ""
+      },
+      {
+        "id": "Dw12uYEMqck",
+        "title": "JJ and Mikey Were KICKED OUT Of The Poor Village By Their Girlfriends!",
+        "link": "https://www.youtube.com/watch?v=Dw12uYEMqck",
+        "author": "Maizen - Minecraft Family",
+        "published": "2027-01-01 13:30 UTC",
+        "published_at": 1798810257,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7783,6 +7783,15 @@
         "author": "Quirk",
         "published": "2027-01-01 02:01 UTC",
         "published_at": 1798768865,
+        "summary": ""
+      },
+      {
+        "id": "GebH8UjDcbY",
+        "title": "Wuthering Waves - Kuro Created the Problem That RUINED Amethyst!",
+        "link": "https://www.youtube.com/watch?v=GebH8UjDcbY",
+        "author": "ACGamer",
+        "published": "2026-12-31 21:31 UTC",
+        "published_at": 1798752660,
         "summary": ""
       }
     ],
@@ -20082,15 +20091,6 @@
     ],
     "Marvel": [
       {
-        "id": "5cNhW29yp0w",
-        "title": "Avengers: Secret Wars – First Teaser Trailer (2027) | Doctor Doom & Multiverse | Fan Made Concept",
-        "link": "https://www.youtube.com/watch?v=5cNhW29yp0w",
-        "author": "HD TRAILER",
-        "published": "2026-12-25 15:10 UTC",
-        "published_at": 1798211455,
-        "summary": ""
-      },
-      {
         "id": "ydzJwKggjuU",
         "title": "Avengers: Doomsday Full Movie | Their Greatest Hero Returns as Their Worst Nightmare",
         "link": "https://www.youtube.com/watch?v=ydzJwKggjuU",
@@ -21821,15 +21821,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "1tDZdK960ow",
-        "title": "[1-100] | Magic Academy's Genius Blinker | He Can Only Use Blink Spell But Dominates Academy",
-        "link": "https://www.youtube.com/watch?v=1tDZdK960ow",
-        "author": "New Gen Manhwa",
-        "published": "2026-06-29 20:50 UTC",
-        "published_at": 1782766246,
-        "summary": ""
-      },
-      {
         "id": "5_7tL1zLhOM",
         "title": "Magic Academy’s Genius Blinker Chapter 98 ",
         "link": "https://www.youtube.com/watch?v=5_7tL1zLhOM",
@@ -22758,15 +22749,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "QPFiA93_s60",
-        "title": "Stuck on Christmas | E17 | Power Rangers Super Samurai | Full Episode | Power Rangers Official",
-        "link": "https://www.youtube.com/watch?v=QPFiA93_s60",
-        "author": "Power Rangers Official",
-        "published": "2023-12-30 16:40 UTC",
-        "published_at": 1703954447,
-        "summary": ""
-      },
       {
         "id": "BsrDB8Qj36E",
         "title": "Green with Evil | Full Episodes | Mighty Morphin Power Rangers | Mini Movie | Action",
@@ -26200,10 +26182,10 @@
     "Reverend Insanity": 1798830647.8072019,
     "Lord of the Mysteries": 1798830650.9688017,
     "Roblox": 1798830654.5735545,
-    "Minecraft": 1798828258.227621,
-    "Wuthering Waves": 1798828261.9076755,
-    "Doraemon": 1798828545.8417623,
-    "Ben 10": 1798828547.9403334,
+    "Minecraft": 1798831240.8602195,
+    "Wuthering Waves": 1798831244.7884161,
+    "Doraemon": 1798831248.9527783,
+    "Ben 10": 1798831252.2665381,
     "Pokémon": 1798828550.3741014,
     "Tensura": 1798828552.4504426,
     "Oshi no Ko": 1798829451.7879071,
@@ -26211,5 +26193,5 @@
     "Power Rangers": 1798829455.5921803,
     "Short Drama": 1798829459.8723714
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
