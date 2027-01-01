@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "8vlwceCRrE4",
-        "title": "Reverend Insanity: The Cruelest Protagonist in all of Fiction",
-        "link": "https://www.youtube.com/watch?v=8vlwceCRrE4",
-        "author": "Schikan",
-        "published": "2025-12-29 13:21 UTC",
-        "published_at": 1767014479,
-        "summary": ""
-      },
-      {
         "id": "WnkiRomfrxM",
         "title": "Why Reverend Insanity Was Banned?",
         "link": "https://www.youtube.com/watch?v=WnkiRomfrxM",
@@ -1300,15 +1291,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "9SEDMLWrnTg",
-        "title": "(Complete) Lord of the Mysteries Hindi Recap| Episodes 1-12 Explained | Anime Recap Hindi |",
-        "link": "https://www.youtube.com/watch?v=9SEDMLWrnTg",
-        "author": "Mind Relax Lofi",
-        "published": "2026-11-29 16:11 UTC",
-        "published_at": 1795968660,
-        "summary": ""
-      },
-      {
         "id": "Jo43vrblylA",
         "title": "(FULL) Lord of the Mysteries Season 5 Explained in Hindi | Red Priest Arc",
         "link": "https://www.youtube.com/watch?v=Jo43vrblylA",
@@ -2408,15 +2390,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "BC-RjTL2MXo",
-        "title": "ESCAPE The ANIMAL HOSPITAL With Moody! (Roblox)",
-        "link": "https://www.youtube.com/watch?v=BC-RjTL2MXo",
-        "author": "Cutie The Bunny",
-        "published": "2026-09-29 13:21 UTC",
-        "published_at": 1790688087,
-        "summary": ""
-      },
       {
         "id": "5pzcP9Vfspg",
         "title": "Mikey and JJ Survive the ANOMALY ELEVATOR in Roblox! (Maizen)",
@@ -7793,6 +7766,24 @@
         "published": "2026-12-18 11:01 UTC",
         "published_at": 1797591685,
         "summary": ""
+      },
+      {
+        "id": "VKKrsJBvZDQ",
+        "title": "How Wuthering Waves Keeps Raising the Bar in Gameplay",
+        "link": "https://www.youtube.com/watch?v=VKKrsJBvZDQ",
+        "author": "Gam!ng",
+        "published": "2027-01-01 10:31 UTC",
+        "published_at": 1798799462,
+        "summary": ""
+      },
+      {
+        "id": "F6rh8E6QEUQ",
+        "title": "THIS PEAK INTRO?! 4.0 New Federation Main Story REACTION part 1 | Wuthering Waves",
+        "link": "https://www.youtube.com/watch?v=F6rh8E6QEUQ",
+        "author": "EmiMatcha",
+        "published": "2026-12-31 23:31 UTC",
+        "published_at": 1798759862,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -9262,6 +9253,24 @@
         "published": "2026-12-01 11:10 UTC",
         "published_at": 1796123439,
         "summary": ""
+      },
+      {
+        "id": "2BKRqskESHE",
+        "title": "Doraemon new episode in hindi | doraemon cartoon | without zoom | new episode",
+        "link": "https://www.youtube.com/watch?v=2BKRqskESHE",
+        "author": "Muhammad Afaq",
+        "published": "2026-12-31 12:40 UTC",
+        "published_at": 1798720846,
+        "summary": ""
+      },
+      {
+        "id": "6_mgfUp2_3o",
+        "title": "Doraemon ongoing 937",
+        "link": "https://www.youtube.com/watch?v=6_mgfUp2_3o",
+        "author": "YaaTa MM channel 2",
+        "published": "2026-11-01 12:40 UTC",
+        "published_at": 1793536846,
+        "summary": ""
       }
     ],
     "Ben 10": [
@@ -10586,6 +10595,15 @@
         "author": "Here's Johnny",
         "published": "2026-10-01 11:10 UTC",
         "published_at": 1790853041,
+        "summary": ""
+      },
+      {
+        "id": "7pwarkYmaQU",
+        "title": "Ben 10 | Baby Ben and Baby Gwen| Boomerang UK",
+        "link": "https://www.youtube.com/watch?v=7pwarkYmaQU",
+        "author": "Boomerang UK",
+        "published": "2023-01-01 12:40 UTC",
+        "published_at": 1672576849,
         "summary": ""
       }
     ],
@@ -26047,10 +26065,10 @@
     "Reverend Insanity": 1798809039.399467,
     "Lord of the Mysteries": 1798809041.3591595,
     "Roblox": 1798809043.918475,
-    "Minecraft": 1798806660.7382574,
-    "Wuthering Waves": 1798806662.976127,
-    "Doraemon": 1798807246.3770528,
-    "Ben 10": 1798807250.1030626,
+    "Minecraft": 1798809656.5017247,
+    "Wuthering Waves": 1798809659.0335786,
+    "Doraemon": 1798809660.87674,
+    "Ben 10": 1798809662.973402,
     "Pokémon": 1798807254.6868377,
     "Tensura": 1798807256.9405994,
     "Oshi no Ko": 1798807840.13604,
@@ -26058,5 +26076,5 @@
     "Power Rangers": 1798807843.6768353,
     "Short Drama": 1798807846.5836265
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
