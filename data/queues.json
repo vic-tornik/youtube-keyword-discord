@@ -17185,6 +17185,15 @@
         "published": "2025-01-01 03:10 UTC",
         "published_at": 1735701046,
         "summary": ""
+      },
+      {
+        "id": "fWRLzaO8Sfg",
+        "title": "I Wasn't Prepared For This... (1202)",
+        "link": "https://www.youtube.com/watch?v=fWRLzaO8Sfg",
+        "author": "GrandLineReview",
+        "published": "2026-12-19 04:41 UTC",
+        "published_at": 1797655286,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -19889,6 +19898,51 @@
         "published": "2026-08-01 04:01 UTC",
         "published_at": 1785556870,
         "summary": ""
+      },
+      {
+        "id": "AoJ3Kk3LBWM",
+        "title": "The New Harry Potter Cast Being Hilarious for 14 Minutes Straight!",
+        "link": "https://www.youtube.com/watch?v=AoJ3Kk3LBWM",
+        "author": "Comedy Code",
+        "published": "2026-12-31 18:50 UTC",
+        "published_at": 1798743042,
+        "summary": ""
+      },
+      {
+        "id": "Wf63Z_B2EHI",
+        "title": "Who Loves Harry and Who Hates Him? ⚡ Harry Potter Relationships",
+        "link": "https://www.youtube.com/watch?v=Wf63Z_B2EHI",
+        "author": "Hogwarts Data",
+        "published": "2026-12-31 15:50 UTC",
+        "published_at": 1798732242,
+        "summary": ""
+      },
+      {
+        "id": "rj5FPaQIsK8",
+        "title": "the harry potter cast forgetting they’re supposed to be enemies",
+        "link": "https://www.youtube.com/watch?v=rj5FPaQIsK8",
+        "author": "All Star Lovely",
+        "published": "2026-12-31 13:50 UTC",
+        "published_at": 1798725042,
+        "summary": ""
+      },
+      {
+        "id": "IzZ4nlOBvQ4",
+        "title": "HARRY POTTER WAS GOING THRU IT IN THE GOBLET OF FIRE",
+        "link": "https://www.youtube.com/watch?v=IzZ4nlOBvQ4",
+        "author": "BrandonDTM",
+        "published": "2026-12-26 04:50 UTC",
+        "published_at": 1798260651,
+        "summary": ""
+      },
+      {
+        "id": "mq8UkrubOnQ",
+        "title": "I am Lord Voldemort | Full Scene | Harry Potter and the Chamber of Secrets",
+        "link": "https://www.youtube.com/watch?v=mq8UkrubOnQ",
+        "author": "Harry Potter",
+        "published": "2026-05-01 04:50 UTC",
+        "published_at": 1777611041,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21537,6 +21591,33 @@
         "author": "Disney Jr. ",
         "published": "2026-01-01 04:01 UTC",
         "published_at": 1767240075,
+        "summary": ""
+      },
+      {
+        "id": "Wco7cmgzKb8",
+        "title": "Marvel Actors SPEAKS OUT On Ryan Reynolds Obsession With His Ex-Wife",
+        "link": "https://www.youtube.com/watch?v=Wco7cmgzKb8",
+        "author": "Meryl Welch",
+        "published": "2026-12-01 04:51 UTC",
+        "published_at": 1796100667,
+        "summary": ""
+      },
+      {
+        "id": "fyyJjYpER5g",
+        "title": "How Every Marvel Hero Got Their Powers Explained in 15 Minutes",
+        "link": "https://www.youtube.com/watch?v=fyyJjYpER5g",
+        "author": "Stickman 616",
+        "published": "2026-08-01 04:51 UTC",
+        "published_at": 1785559867,
+        "summary": ""
+      },
+      {
+        "id": "ESuudOYb5Y8",
+        "title": "Avengers: Doomsday _ X-Men Reveal Trailer (2026) Marvel 4K",
+        "link": "https://www.youtube.com/watch?v=ESuudOYb5Y8",
+        "author": "MovieGasm‍․com",
+        "published": "2026-02-01 04:51 UTC",
+        "published_at": 1769921467,
         "summary": ""
       }
     ],
@@ -25859,10 +25940,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798778486.3547912,
-    "Omniscient Reader": 1798778488.7904968,
-    "Harry Potter": 1798779049.6502566,
-    "Marvel": 1798779066.2940583,
+    "One Piece": 1798781445.9437628,
+    "Omniscient Reader": 1798781448.3202605,
+    "Harry Potter": 1798781450.5476186,
+    "Marvel": 1798781453.6539576,
     "Academy Genius Blinker": 1798779081.518188,
     "Reverend Insanity": 1798779096.9824128,
     "Lord of the Mysteries": 1798779695.1451063,
@@ -25878,5 +25959,5 @@
     "Power Rangers": 1798780885.473349,
     "Short Drama": 1798780921.844632
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
