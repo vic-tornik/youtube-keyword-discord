@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "mCDeV8LS7ZA",
-        "title": "Why Reverend Insanity Is The Best Cultivation Novel",
-        "link": "https://www.youtube.com/watch?v=mCDeV8LS7ZA",
-        "author": "Boofy",
-        "published": "2025-12-29 13:21 UTC",
-        "published_at": 1767014480,
-        "summary": ""
-      },
-      {
         "id": "awdRGKpqOCM",
         "title": "Fang Yuan's Quotes: 2hrs compilation x Ambient sound - Reverend Insanity",
         "link": "https://www.youtube.com/watch?v=awdRGKpqOCM",
@@ -1327,15 +1318,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "ExpDsGFEV0U",
-        "title": "DONGHUA OF THE YEAR!! Lord of the Mysteries Season 2 Official Trailer 3 | Reaction/Analysis",
-        "link": "https://www.youtube.com/watch?v=ExpDsGFEV0U",
-        "author": "ezgeeky",
-        "published": "2026-12-25 14:01 UTC",
-        "published_at": 1798207277,
-        "summary": ""
-      },
-      {
         "id": "Lem4qegYXxo",
         "title": "Hanged Man Pathway FULLY Explained in Lord of Mysteries",
         "link": "https://www.youtube.com/watch?v=Lem4qegYXxo",
@@ -2453,15 +2435,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "ALKIhg6G3Po",
-        "title": "JJ and Mikey CHAINED DON'T SPLASH in Roblox!",
-        "link": "https://www.youtube.com/watch?v=ALKIhg6G3Po",
-        "author": "Mikey & JJ - Roblox",
-        "published": "2026-11-29 13:21 UTC",
-        "published_at": 1795958487,
-        "summary": ""
-      },
       {
         "id": "zB1oOWJjlsQ",
         "title": "Our School Morning Routine Was Going Fine… Then the School Called! | Roblox Dubai RP",
@@ -20087,6 +20060,15 @@
         "published": "2026-12-30 07:50 UTC",
         "published_at": 1798617048,
         "summary": ""
+      },
+      {
+        "id": "CLvU3Hb0rkk",
+        "title": "These people are lunatics",
+        "link": "https://www.youtube.com/watch?v=CLvU3Hb0rkk",
+        "author": "Sydney Watson",
+        "published": "2027-01-01 04:20 UTC",
+        "published_at": 1798777243,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21780,6 +21762,15 @@
         "author": "Talkin' Bout",
         "published": "2026-11-01 07:01 UTC",
         "published_at": 1793516466,
+        "summary": ""
+      },
+      {
+        "id": "QJZmNl6Qnuc",
+        "title": "Who is Marvel's Hyperion? Savage \"Superman\" is Namor's WORST Nightmare.",
+        "link": "https://www.youtube.com/watch?v=QJZmNl6Qnuc",
+        "author": "New Sage",
+        "published": "2026-12-31 09:20 UTC",
+        "published_at": 1798708846,
         "summary": ""
       }
     ],
@@ -26093,10 +26084,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798794724.1267548,
-    "Omniscient Reader": 1798794739.3734732,
-    "Harry Potter": 1798795244.337956,
-    "Marvel": 1798795247.4233298,
+    "One Piece": 1798797690.5704298,
+    "Omniscient Reader": 1798797705.5734534,
+    "Harry Potter": 1798797720.5759861,
+    "Marvel": 1798797735.5800745,
     "Academy Genius Blinker": 1798795250.0295455,
     "Reverend Insanity": 1798795252.1698349,
     "Lord of the Mysteries": 1798795864.4713829,
@@ -26112,5 +26103,5 @@
     "Power Rangers": 1798797103.2102234,
     "Short Drama": 1798797139.8526812
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
