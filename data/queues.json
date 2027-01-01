@@ -20042,6 +20042,15 @@
         "published": "2026-12-28 17:31 UTC",
         "published_at": 1798479063,
         "summary": ""
+      },
+      {
+        "id": "x1Twm1t2d_M",
+        "title": "HBO Original: Harry Potter and the Philosopher’s Stone | Episode 1 & 2 | Now Streaming  JioHotstar",
+        "link": "https://www.youtube.com/watch?v=x1Twm1t2d_M",
+        "author": "JioHotstar",
+        "published": "2026-12-29 19:01 UTC",
+        "published_at": 1798570897,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21772,6 +21781,15 @@
         "published": "2026-12-20 17:31 UTC",
         "published_at": 1797787864,
         "summary": ""
+      },
+      {
+        "id": "7kud7Skox_w",
+        "title": "AVENGERS: DOOMSDAY Cast Interview | Evans, Hemsworth, Pascal, Pugh, Marsden, Rudd, Stan & more!",
+        "link": "https://www.youtube.com/watch?v=7kud7Skox_w",
+        "author": "Jake's Takes",
+        "published": "2026-12-18 19:01 UTC",
+        "published_at": 1797620513,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
@@ -22700,6 +22718,15 @@
         "author": "The Oldest Dream (가장 오래된 꿈)",
         "published": "2026-01-01 13:50 UTC",
         "published_at": 1767275448,
+        "summary": ""
+      },
+      {
+        "id": "TSByJyfRP58",
+        "title": "|MANHWA| Magic Academy’s Genius Blinker react to",
+        "link": "https://www.youtube.com/watch?v=TSByJyfRP58",
+        "author": "Yu Yeon ",
+        "published": "2025-01-01 19:10 UTC",
+        "published_at": 1735758640,
         "summary": ""
       }
     ],
@@ -26131,10 +26158,10 @@
   "last_discovered_at": {
     "One Piece": 1798832444.4023736,
     "Omniscient Reader": 1798832446.7596145,
-    "Harry Potter": 1798830104.719869,
-    "Marvel": 1798830120.4117224,
-    "Academy Genius Blinker": 1798830640.5565438,
-    "Reverend Insanity": 1798830647.8072019,
+    "Harry Potter": 1798833036.7371686,
+    "Marvel": 1798833043.5054367,
+    "Academy Genius Blinker": 1798833045.4968395,
+    "Reverend Insanity": 1798833047.5053473,
     "Lord of the Mysteries": 1798830650.9688017,
     "Roblox": 1798830654.5735545,
     "Minecraft": 1798831240.8602195,
@@ -26148,5 +26175,5 @@
     "Power Rangers": 1798832438.6343086,
     "Short Drama": 1798832441.9411998
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
