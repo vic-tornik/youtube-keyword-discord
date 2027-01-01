@@ -17149,6 +17149,42 @@
         "published": "2026-12-01 01:40 UTC",
         "published_at": 1796089245,
         "summary": ""
+      },
+      {
+        "id": "XXrxflstYbM",
+        "title": "Usopp Is the Sun God of Elbaph",
+        "link": "https://www.youtube.com/watch?v=XXrxflstYbM",
+        "author": "Joy Boy Tale",
+        "published": "2026-12-30 03:10 UTC",
+        "published_at": 1798600246,
+        "summary": ""
+      },
+      {
+        "id": "TU3vGTT3i48",
+        "title": "Who And What Is The D. CLAN?",
+        "link": "https://www.youtube.com/watch?v=TU3vGTT3i48",
+        "author": "Lulusia and Ohara",
+        "published": "2026-10-01 03:10 UTC",
+        "published_at": 1790824245,
+        "summary": ""
+      },
+      {
+        "id": "gFzEwLEqyyk",
+        "title": "One Piece: Dressrosa Saga (စဆုံး Recap) | SMART Recaps",
+        "link": "https://www.youtube.com/watch?v=gFzEwLEqyyk",
+        "author": "SMART Recaps Vol.2",
+        "published": "2026-01-01 03:10 UTC",
+        "published_at": 1767237046,
+        "summary": ""
+      },
+      {
+        "id": "1CyD0cr6k6w",
+        "title": "Garp's Galaxy Impact | One Piece",
+        "link": "https://www.youtube.com/watch?v=1CyD0cr6k6w",
+        "author": "Crunchyroll",
+        "published": "2025-01-01 03:10 UTC",
+        "published_at": 1735701046,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -25805,10 +25841,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798773047.1420178,
-    "Omniscient Reader": 1798773049.5630696,
-    "Harry Potter": 1798773682.2866335,
-    "Marvel": 1798773697.2895057,
+    "One Piece": 1798776066.6700354,
+    "Omniscient Reader": 1798776068.7178133,
+    "Harry Potter": 1798776071.753339,
+    "Marvel": 1798776074.6431875,
     "Academy Genius Blinker": 1798773712.29253,
     "Reverend Insanity": 1798773727.2962034,
     "Lord of the Mysteries": 1798774267.673391,
@@ -25824,5 +25860,5 @@
     "Power Rangers": 1798775441.2491343,
     "Short Drama": 1798775444.3556304
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
