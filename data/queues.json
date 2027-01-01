@@ -6045,6 +6045,15 @@
         "published": "2026-12-31 16:50 UTC",
         "published_at": 1798735836,
         "summary": ""
+      },
+      {
+        "id": "33EykSHXL9E",
+        "title": "Minecraft, but I Defy the Gods with Guns",
+        "link": "https://www.youtube.com/watch?v=33EykSHXL9E",
+        "author": "imKaiL00L",
+        "published": "2026-12-31 15:31 UTC",
+        "published_at": 1798731064,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7837,6 +7846,15 @@
         "author": "Izaya's Hub",
         "published": "2026-12-31 21:50 UTC",
         "published_at": 1798753840,
+        "summary": ""
+      },
+      {
+        "id": "Q7ZZpHOTopQ",
+        "title": "Wuthering Waves Version 4.0 Official Trailer",
+        "link": "https://www.youtube.com/watch?v=Q7ZZpHOTopQ",
+        "author": "XBOX",
+        "published": "2026-12-19 00:31 UTC",
+        "published_at": 1797640271,
         "summary": ""
       }
     ],
@@ -25750,10 +25768,10 @@
     "Reverend Insanity": 1798765882.1772766,
     "Lord of the Mysteries": 1798765897.1869953,
     "Roblox": 1798765912.1958334,
-    "Minecraft": 1798763466.8567865,
-    "Wuthering Waves": 1798763471.6423583,
-    "Doraemon": 1798764039.818515,
-    "Ben 10": 1798764043.242686,
+    "Minecraft": 1798766438.9445724,
+    "Wuthering Waves": 1798766445.4495733,
+    "Doraemon": 1798766450.4677873,
+    "Ben 10": 1798766454.3536649,
     "Pokémon": 1798764047.0212238,
     "Tensura": 1798764051.9831827,
     "Oshi no Ko": 1798764672.5456705,
@@ -25761,5 +25779,5 @@
     "Power Rangers": 1798764702.5710049,
     "Short Drama": 1798764739.1534731
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
