@@ -17410,6 +17410,15 @@
         "published": "2026-12-30 18:10 UTC",
         "published_at": 1798654250,
         "summary": ""
+      },
+      {
+        "id": "Q8sEw4dAN-A",
+        "title": "Nami vs Boa Hancock 1 | One-Piece Anime Girl fight | Kling 4.5",
+        "link": "https://www.youtube.com/watch?v=Q8sEw4dAN-A",
+        "author": "SmoothSorrow",
+        "published": "2026-12-30 19:40 UTC",
+        "published_at": 1798659643,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18455,6 +18464,15 @@
         "author": "NTC Anime Explain and NTC Anime Shorts",
         "published": "2027-01-01 13:30 UTC",
         "published_at": 1798810249,
+        "summary": ""
+      },
+      {
+        "id": "yW-EYiZfXzQ",
+        "title": "(1) He Already Knows How The World Ends Explained in Hindi | Omniscient Reader's Viewpoint | NTC",
+        "link": "https://www.youtube.com/watch?v=yW-EYiZfXzQ",
+        "author": "NTC Anime Explain and NTC Anime Shorts",
+        "published": "2026-04-01 19:40 UTC",
+        "published_at": 1775072447,
         "summary": ""
       }
     ],
@@ -21825,6 +21843,24 @@
         "author": "Jake's Takes",
         "published": "2026-12-18 19:01 UTC",
         "published_at": 1797620513,
+        "summary": ""
+      },
+      {
+        "id": "QT_6_21j4ho",
+        "title": "Avengers: Doomsday | Assembled",
+        "link": "https://www.youtube.com/watch?v=QT_6_21j4ho",
+        "author": "Marvel Entertainment",
+        "published": "2026-12-31 19:50 UTC",
+        "published_at": 1798746642,
+        "summary": ""
+      },
+      {
+        "id": "E-dTsyUU988",
+        "title": "Only TRUE Marvel Fans Will Pass This Ultimate Marvel & MCU Quiz!",
+        "link": "https://www.youtube.com/watch?v=E-dTsyUU988",
+        "author": "Fun Quiz Questions",
+        "published": "2026-12-19 19:50 UTC",
+        "published_at": 1797709844,
         "summary": ""
       }
     ],
@@ -26183,10 +26219,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798832444.4023736,
-    "Omniscient Reader": 1798832446.7596145,
-    "Harry Potter": 1798833036.7371686,
-    "Marvel": 1798833043.5054367,
+    "One Piece": 1798835482.9031413,
+    "Omniscient Reader": 1798835497.9188862,
+    "Harry Potter": 1798835512.9309828,
+    "Marvel": 1798835527.9397757,
     "Academy Genius Blinker": 1798833045.4968395,
     "Reverend Insanity": 1798833047.5053473,
     "Lord of the Mysteries": 1798833663.1006875,
@@ -26202,5 +26238,5 @@
     "Power Rangers": 1798834845.5122118,
     "Short Drama": 1798834850.0778024
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
