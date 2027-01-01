@@ -4184,15 +4184,6 @@
     ],
     "Minecraft": [
       {
-        "id": "BCIEA_QMWmc",
-        "title": "I BUILT A ZOO FOR EVERY HORROR MOB In Minecraft",
-        "link": "https://www.youtube.com/watch?v=BCIEA_QMWmc",
-        "author": "Maizen",
-        "published": "2026-10-29 13:31 UTC",
-        "published_at": 1793280666,
-        "summary": ""
-      },
-      {
         "id": "jccqEa0Qd40",
         "title": "1 Year in Alaska in ULTRA REALISTIC Minecraft",
         "link": "https://www.youtube.com/watch?v=jccqEa0Qd40",
@@ -15495,15 +15486,6 @@
     ],
     "One Piece": [
       {
-        "id": "92n9mXFwbF8",
-        "title": "【One Piece】Episode 1000 Opening : We Are! – English Version (Vic Mignogna)",
-        "link": "https://www.youtube.com/watch?v=92n9mXFwbF8",
-        "author": "NTMK",
-        "published": "2021-12-29 14:31 UTC",
-        "published_at": 1640788271,
-        "summary": ""
-      },
-      {
         "id": "dXbcfESKEEo",
         "title": "One Piece Episode 566 Tamil Explanation ",
         "link": "https://www.youtube.com/watch?v=dXbcfESKEEo",
@@ -17293,18 +17275,18 @@
         "published": "2025-01-01 12:10 UTC",
         "published_at": 1735733444,
         "summary": ""
+      },
+      {
+        "id": "e5Wedjdki6M",
+        "title": "The ENTIRE ELBAPH ARC EXPLAINED | ONE PIECE",
+        "link": "https://www.youtube.com/watch?v=e5Wedjdki6M",
+        "author": "Mipax",
+        "published": "2026-03-01 13:01 UTC",
+        "published_at": 1772370069,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "8601GNgtOXU",
-        "title": "Omniscient Reader's Viewpoint | Memes 2",
-        "link": "https://www.youtube.com/watch?v=8601GNgtOXU",
-        "author": "Anime Vega",
-        "published": "2025-12-29 13:11 UTC",
-        "published_at": 1767013875,
-        "summary": ""
-      },
       {
         "id": "E1v3Tj_WU4Y",
         "title": "[EXCLUSIVE] Shall KoreanUpdates! Be Friends with the OMNISCIENT READER: THE PROPHECY Cast?",
@@ -18384,18 +18366,18 @@
         "published": "2027-01-01 11:30 UTC",
         "published_at": 1798803006,
         "summary": ""
+      },
+      {
+        "id": "KJcFHoJXLoM",
+        "title": "[Omniscient Reader's Viewpoint | 전지적 독자 시점 PV] ERROR || SPOILER WARNING!!",
+        "link": "https://www.youtube.com/watch?v=KJcFHoJXLoM",
+        "author": "Waltzfor-Zizi",
+        "published": "2022-01-01 13:01 UTC",
+        "published_at": 1641042084,
+        "summary": ""
       }
     ],
     "Harry Potter": [
-      {
-        "id": "pnfh52yeM9M",
-        "title": "Harry Potter: From Film to Series ft. David Heyman",
-        "link": "https://www.youtube.com/watch?v=pnfh52yeM9M",
-        "author": "Harry Potter",
-        "published": "2026-09-29 13:11 UTC",
-        "published_at": 1790687491,
-        "summary": ""
-      },
       {
         "id": "SJVmeJaS44s",
         "title": "Harry Potter and the Philosopher's Stone | Official Teaser Trailer | HBO Max",
@@ -20063,15 +20045,6 @@
       }
     ],
     "Marvel": [
-      {
-        "id": "CYf8cEJpcig",
-        "title": "Avengers Doomsday - Marvel's Admission of FAILURE",
-        "link": "https://www.youtube.com/watch?v=CYf8cEJpcig",
-        "author": "Nerdrotic",
-        "published": "2026-12-15 14:31 UTC",
-        "published_at": 1797345081,
-        "summary": ""
-      },
       {
         "id": "O81f2sztBpc",
         "title": "Return to the Spider-Verse – Part 4 | Ultimate Spider-Man S4 E19 | Full Episode | @MarvelHQ",
@@ -21748,15 +21721,6 @@
       }
     ],
     "Academy Genius Blinker": [
-      {
-        "id": "6CvPVWaIoCU",
-        "title": "Magic Academy's Genius Blinker Manhwa Mc is 😲🤫",
-        "link": "https://www.youtube.com/watch?v=6CvPVWaIoCU",
-        "author": " All Manhwa 🥶",
-        "published": "2026-12-26 20:50 UTC",
-        "published_at": 1798318246,
-        "summary": ""
-      },
       {
         "id": "QzeVN9XOngE",
         "title": "My Big Sister 💔🥀  | Magic Academy's Genius Blinker",
@@ -24278,6 +24242,15 @@
         "published": "2026-11-01 12:10 UTC",
         "published_at": 1793535039,
         "summary": ""
+      },
+      {
+        "id": "gThvxfO2l5c",
+        "title": "Power Rangers Ninja Steel | Doom Signal | Full Episode | Action | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=gThvxfO2l5c",
+        "author": "Power Rangers Official and Power Rangers Kids - Official Channel",
+        "published": "2026-12-01 12:50 UTC",
+        "published_at": 1796129443,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26084,8 +26057,8 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798808468.793917,
-    "Omniscient Reader": 1798808483.9819221,
+    "One Piece": 1798810846.9579594,
+    "Omniscient Reader": 1798810848.7158477,
     "Harry Potter": 1798808499.4190042,
     "Marvel": 1798808514.7912445,
     "Academy Genius Blinker": 1798809037.6431656,
@@ -26100,8 +26073,8 @@
     "Tensura": 1798810247.837732,
     "Oshi no Ko": 1798810250.335436,
     "Sword of Coming": 1798810252.3833032,
-    "Power Rangers": 1798807843.6768353,
-    "Short Drama": 1798807846.5836265
+    "Power Rangers": 1798810841.8564782,
+    "Short Drama": 1798810844.8220515
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
