@@ -24422,6 +24422,15 @@
         "published": "2026-08-02 01:40 UTC",
         "published_at": 1785634838,
         "summary": ""
+      },
+      {
+        "id": "Pz_X4EBSXKI",
+        "title": "Your Life as RJ: The Secret Wolf Master (Power Rangers Jungle Fury)",
+        "link": "https://www.youtube.com/watch?v=Pz_X4EBSXKI",
+        "author": "story unskipped",
+        "published": "2027-01-01 19:21 UTC",
+        "published_at": 1798831272,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26228,8 +26237,8 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798857060.4841754,
-    "Omniscient Reader": 1798857076.9167786,
+    "One Piece": 1798859443.1904483,
+    "Omniscient Reader": 1798859446.2836192,
     "Harry Potter": 1798857092.4621656,
     "Marvel": 1798857110.300136,
     "Academy Genius Blinker": 1798857650.7628558,
@@ -26244,8 +26253,8 @@
     "Tensura": 1798858898.3176217,
     "Oshi no Ko": 1798858913.139866,
     "Sword of Coming": 1798858927.972327,
-    "Power Rangers": 1798856470.345691,
-    "Short Drama": 1798856475.8432198
+    "Power Rangers": 1798859436.76169,
+    "Short Drama": 1798859440.8577821
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
