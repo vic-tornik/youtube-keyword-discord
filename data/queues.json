@@ -15576,15 +15576,6 @@
     ],
     "One Piece": [
       {
-        "id": "DNnqrhD-9cc",
-        "title": "Oda Just Revealed Something HUGE About Imu's Final Form (One Piece 1203)",
-        "link": "https://www.youtube.com/watch?v=DNnqrhD-9cc",
-        "author": "The MrTommo Pirates",
-        "published": "2026-12-29 00:01 UTC",
-        "published_at": 1798502461,
-        "summary": ""
-      },
-      {
         "id": "jW5omh_GquQ",
         "title": "Brook's AWAKENING Is WAY More Broken Than We Thought! Soul God vs Imu Has Begun!",
         "link": "https://www.youtube.com/watch?v=jW5omh_GquQ",
@@ -17377,15 +17368,6 @@
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "rArOTXkYkd0",
-        "title": "বইয়ের দুনিয়ায় মৃত্যুর খেলা | Movie Explained In Bangla | Omniscient Reader-The Prophecy",
-        "link": "https://www.youtube.com/watch?v=rArOTXkYkd0",
-        "author": "Farhad's Fiction",
-        "published": "2026-03-29 14:31 UTC",
-        "published_at": 1774794674,
-        "summary": ""
-      },
       {
         "id": "5Ms5MlvUc6I",
         "title": "🔥Omniscient Reader: The Prophecy | Resumen Completo",
@@ -20032,6 +20014,33 @@
         "author": "Nerdrotic",
         "published": "2027-01-01 21:20 UTC",
         "published_at": 1798838443,
+        "summary": ""
+      },
+      {
+        "id": "0R4WOonXDMY",
+        "title": "the harry potter press tour vs. daniel radcliffe’s one request",
+        "link": "https://www.youtube.com/watch?v=0R4WOonXDMY",
+        "author": "All Star Lovely",
+        "published": "2026-12-29 23:30 UTC",
+        "published_at": 1798587050,
+        "summary": ""
+      },
+      {
+        "id": "emTWYWtYUmA",
+        "title": "The Truth About The Harry Potter Ratings",
+        "link": "https://www.youtube.com/watch?v=emTWYWtYUmA",
+        "author": "Mr H Reviews",
+        "published": "2026-12-27 23:30 UTC",
+        "published_at": 1798414252,
+        "summary": ""
+      },
+      {
+        "id": "euUrzEYbAWk",
+        "title": "Las próximas semanas | Harry Potter y la Piedra Filosofal | HBO Max",
+        "link": "https://www.youtube.com/watch?v=euUrzEYbAWk",
+        "author": "HBO Max Latinoamérica",
+        "published": "2026-12-25 23:30 UTC",
+        "published_at": 1798241450,
         "summary": ""
       }
     ],
@@ -22727,6 +22736,15 @@
         "author": "Slimelite (Emperor)",
         "published": "2026-01-01 19:50 UTC",
         "published_at": 1767297045,
+        "summary": ""
+      },
+      {
+        "id": "BZavO8vT558",
+        "title": "🇧🇷 Magic Academy's Genius Blinker React ( GUERRA | Mokushiroku | Lancelot ‎‎‎| @AniRap )",
+        "link": "https://www.youtube.com/watch?v=BZavO8vT558",
+        "author": "☪ Gal-Sal ☪",
+        "published": "2026-01-01 23:40 UTC",
+        "published_at": 1767310855,
         "summary": ""
       }
     ],
@@ -26293,10 +26311,10 @@
   "last_discovered_at": {
     "One Piece": 1798848637.2376487,
     "Omniscient Reader": 1798848639.8432894,
-    "Harry Potter": 1798846251.218734,
-    "Marvel": 1798846254.9624465,
-    "Academy Genius Blinker": 1798846853.993986,
-    "Reverend Insanity": 1798846869.733101,
+    "Harry Potter": 1798849252.9775972,
+    "Marvel": 1798849256.6156933,
+    "Academy Genius Blinker": 1798849260.4128973,
+    "Reverend Insanity": 1798849264.1953883,
     "Lord of the Mysteries": 1798846885.284782,
     "Roblox": 1798846901.0991452,
     "Minecraft": 1798847442.798433,
@@ -26310,5 +26328,5 @@
     "Power Rangers": 1798848629.9574318,
     "Short Drama": 1798848634.907676
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
