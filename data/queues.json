@@ -1242,6 +1242,24 @@
         "published": "2026-12-26 10:50 UTC",
         "published_at": 1798282246,
         "summary": ""
+      },
+      {
+        "id": "4M6Jh6-3ETM",
+        "title": "Remastered 40 ~ Rank 8 Vs Fang Yuan || Reverend Insanity Fan Made Created By MJ Reverb Society",
+        "link": "https://www.youtube.com/watch?v=4M6Jh6-3ETM",
+        "author": "MJ Reverb Society",
+        "published": "2027-01-02 11:00 UTC",
+        "published_at": 1798887642,
+        "summary": ""
+      },
+      {
+        "id": "kXZWBmQl6zU",
+        "title": "Reverend Insanity — Episode 1 | The Beginning of Fang Yuan",
+        "link": "https://www.youtube.com/watch?v=kXZWBmQl6zU",
+        "author": "IMAGO Studio",
+        "published": "2027-01-02 09:40 UTC",
+        "published_at": 1798882842,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -15378,15 +15396,6 @@
     ],
     "One Piece": [
       {
-        "id": "oNK_uPGWQxA",
-        "title": "Gunko Fires at Brogy | ONE PIECE",
-        "link": "https://www.youtube.com/watch?v=oNK_uPGWQxA",
-        "author": "Crunchyroll",
-        "published": "2026-11-29 19:20 UTC",
-        "published_at": 1795980053,
-        "summary": ""
-      },
-      {
         "id": "WzgLV_Km_14",
         "title": "Luffy Has LOST Control! Chapter 1199's Monkey God Is TERRIFYING | One Piece",
         "link": "https://www.youtube.com/watch?v=WzgLV_Km_14",
@@ -19817,6 +19826,15 @@
         "published": "2026-12-31 10:50 UTC",
         "published_at": 1798714237,
         "summary": ""
+      },
+      {
+        "id": "3zFa4XZSao8",
+        "title": "THE BLACK SNAPE IN THE ROOM – Harry Potter Season 1 Episodes 1-2 FNT REVIEW",
+        "link": "https://www.youtube.com/watch?v=3zFa4XZSao8",
+        "author": "Nerdrotic Daily",
+        "published": "2027-01-02 00:30 UTC",
+        "published_at": 1798849854,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21609,6 +21627,15 @@
         "author": "Everything Always",
         "published": "2026-12-28 10:50 UTC",
         "published_at": 1798455041,
+        "summary": ""
+      },
+      {
+        "id": "YHPw2nPd5Ws",
+        "title": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
+        "link": "https://www.youtube.com/watch?v=YHPw2nPd5Ws",
+        "author": "Battleworld Central",
+        "published": "2026-12-19 11:31 UTC",
+        "published_at": 1797679863,
         "summary": ""
       }
     ],
@@ -26086,10 +26113,10 @@
   "last_discovered_at": {
     "One Piece": 1798891921.9564984,
     "Omniscient Reader": 1798891936.897334,
-    "Harry Potter": 1798889454.9562347,
-    "Marvel": 1798889461.9477444,
-    "Academy Genius Blinker": 1798890041.002793,
-    "Reverend Insanity": 1798890043.7407098,
+    "Harry Potter": 1798892472.288607,
+    "Marvel": 1798892487.1374373,
+    "Academy Genius Blinker": 1798892501.985371,
+    "Reverend Insanity": 1798892516.8325412,
     "Lord of the Mysteries": 1798890045.7731369,
     "Roblox": 1798890048.4116077,
     "Minecraft": 1798890665.255711,
@@ -26103,5 +26130,5 @@
     "Power Rangers": 1798891870.6478326,
     "Short Drama": 1798891906.915427
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
