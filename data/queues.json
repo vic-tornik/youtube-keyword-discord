@@ -5901,6 +5901,15 @@
         "published": "2027-01-01 16:01 UTC",
         "published_at": 1798819260,
         "summary": ""
+      },
+      {
+        "id": "-iiiGbTUfQc",
+        "title": "SCARIEST MONSTER CAUGHT ON HIDDEN CAMERA in Minecraft",
+        "link": "https://www.youtube.com/watch?v=-iiiGbTUfQc",
+        "author": "NAMNAM TV",
+        "published": "2027-01-02 02:30 UTC",
+        "published_at": 1798857050,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7685,6 +7694,15 @@
         "published": "2026-12-30 07:20 UTC",
         "published_at": 1798615245,
         "summary": ""
+      },
+      {
+        "id": "ksCqVD10Cqc",
+        "title": "Wuthering Waves Version 3.6 Official Trailer | Lamplight in Mirage, Sword's Resolve in Heart",
+        "link": "https://www.youtube.com/watch?v=ksCqVD10Cqc",
+        "author": "Wuthering Waves",
+        "published": "2026-09-02 09:30 UTC",
+        "published_at": 1788341454,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -9252,6 +9270,24 @@
         "author": "Intip Dulu Boss",
         "published": "2027-01-02 04:10 UTC",
         "published_at": 1798863039,
+        "summary": ""
+      },
+      {
+        "id": "dEUEkzw5dL0",
+        "title": "Today New Video",
+        "link": "https://www.youtube.com/watch?v=dEUEkzw5dL0",
+        "author": "Tahirkhan",
+        "published": "2026-12-23 09:40 UTC",
+        "published_at": 1798018854,
+        "summary": ""
+      },
+      {
+        "id": "rX7CL08AeeY",
+        "title": "😱 Doraemon Ke Saare Dost Ban Gaye Avengers! 🔥 Dekho Khatarnak Superhero Powers Aur Looks ⚡💥 😈🔥💯 WOW!",
+        "link": "https://www.youtube.com/watch?v=rX7CL08AeeY",
+        "author": "Zixxu Cartoons •5.4M Views • 6 Hour Ago         ….",
+        "published": "2026-12-19 09:40 UTC",
+        "published_at": 1797673255,
         "summary": ""
       }
     ],
@@ -15378,15 +15414,6 @@
     ],
     "One Piece": [
       {
-        "id": "sxhOAZBL13E",
-        "title": "One Piece Chapter 1202: Nika’s Terrifying Power Comes at a Deadly Price! Theory & Spoiler",
-        "link": "https://www.youtube.com/watch?v=sxhOAZBL13E",
-        "author": "T Anime Preview",
-        "published": "2026-12-08 19:20 UTC",
-        "published_at": 1796757653,
-        "summary": ""
-      },
-      {
         "id": "493yG2Di3MQ",
         "title": "Ranking Every One Piece Villain",
         "link": "https://www.youtube.com/watch?v=493yG2Di3MQ",
@@ -17179,15 +17206,6 @@
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "iLBEW_ixAqM",
-        "title": "WIP | Past Omniscient Reader’s Viewpoint Reacts to the Future (Gacha Reactions, GCRV, Gacha Club)",
-        "link": "https://www.youtube.com/watch?v=iLBEW_ixAqM",
-        "author": "akira",
-        "published": "2026-12-29 15:40 UTC",
-        "published_at": 1798558850,
-        "summary": ""
-      },
       {
         "id": "7mU9OI21y0g",
         "title": "The Real Hero Arrives | Omniscient Reader’s Viewpoint (Part 2) | Manhwa Recap",
@@ -26128,10 +26146,10 @@
     "Reverend Insanity": 1798884645.832425,
     "Lord of the Mysteries": 1798884648.8368084,
     "Roblox": 1798884652.6679626,
-    "Minecraft": 1798882251.6519651,
-    "Wuthering Waves": 1798882254.275799,
-    "Doraemon": 1798882854.5180466,
-    "Ben 10": 1798882857.6431222,
+    "Minecraft": 1798885237.9180129,
+    "Wuthering Waves": 1798885240.347245,
+    "Doraemon": 1798885242.1364532,
+    "Ben 10": 1798885244.1351306,
     "Pokémon": 1798882860.4444568,
     "Tensura": 1798882863.7312794,
     "Oshi no Ko": 1798883435.5142226,
@@ -26139,5 +26157,5 @@
     "Power Rangers": 1798883439.2941148,
     "Short Drama": 1798883441.8896177
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
