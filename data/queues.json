@@ -4085,15 +4085,6 @@
     ],
     "Minecraft": [
       {
-        "id": "wrIn3eGy2g8",
-        "title": "CAN PILLAGERS DEFEAT MINECRAFT'S STRONGEST ORE BOSSES?",
-        "link": "https://www.youtube.com/watch?v=wrIn3eGy2g8",
-        "author": "SquareEyes",
-        "published": "2026-12-29 11:20 UTC",
-        "published_at": 1798543249,
-        "summary": ""
-      },
-      {
         "id": "a31k_HYth_g",
         "title": "Dark JJ Became the KING of EVERYONE in Minecraft ?! Maizen",
         "link": "https://www.youtube.com/watch?v=a31k_HYth_g",
@@ -17203,6 +17194,15 @@
         "published": "2027-01-01 17:40 UTC",
         "published_at": 1798825245,
         "summary": ""
+      },
+      {
+        "id": "XIw0H86pc88",
+        "title": "All Ultimate Finishers In One Piece Ambition (All Fatalities)",
+        "link": "https://www.youtube.com/watch?v=XIw0H86pc88",
+        "author": "STORM MASTER",
+        "published": "2027-01-01 22:30 UTC",
+        "published_at": 1798842649,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -19839,15 +19839,6 @@
     ],
     "Marvel": [
       {
-        "id": "0AaXxunh1D0",
-        "title": "All Marvel Movies Collection List | All Marvel Hits and Flops Movies ",
-        "link": "https://www.youtube.com/watch?v=0AaXxunh1D0",
-        "author": "Movie Spot ",
-        "published": "2026-12-08 16:01 UTC",
-        "published_at": 1796745674,
-        "summary": ""
-      },
-      {
         "id": "RkrfcFVQjyw",
         "title": "AVENGERS 5: Doomsday Finaler Trailer German Deutsch (2026) Marvel",
         "link": "https://www.youtube.com/watch?v=RkrfcFVQjyw",
@@ -21637,18 +21628,18 @@
         "published": "2026-12-19 11:31 UTC",
         "published_at": 1797679863,
         "summary": ""
+      },
+      {
+        "id": "bVIkcLZNoag",
+        "title": "AVENGERS : DOOMSDAY Bande Annonce VF Finale (2026) Marvel",
+        "link": "https://www.youtube.com/watch?v=bVIkcLZNoag",
+        "author": "FilmsActu",
+        "published": "2026-12-02 11:31 UTC",
+        "published_at": 1796211061,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
-      {
-        "id": "i3haZjZ6eGo",
-        "title": "Magic Academy's Genius Blinker #manga #manhwa #manhua #webtoon #mangareader ",
-        "link": "https://www.youtube.com/watch?v=i3haZjZ6eGo",
-        "author": "FXT ORZ ",
-        "published": "2026-12-27 22:50 UTC",
-        "published_at": 1798411849,
-        "summary": ""
-      },
       {
         "id": "mV8hLukusoI",
         "title": "Magic Academy's Genius Blinker Chapter - 97 ✨",
@@ -22524,15 +22515,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "yPEh7HkCGUs",
-        "title": "Power Rangers Beast Morphers Before and After 2026",
-        "link": "https://www.youtube.com/watch?v=yPEh7HkCGUs",
-        "author": "CronkieTV",
-        "published": "2026-08-30 17:20 UTC",
-        "published_at": 1788110452,
-        "summary": ""
-      },
       {
         "id": "4lGazjIKOQQ",
         "title": "POWER RANGERS Save the Playground! | Ninja Z",
@@ -26111,10 +26093,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798891921.9564984,
-    "Omniscient Reader": 1798891936.897334,
-    "Harry Potter": 1798892472.288607,
-    "Marvel": 1798892487.1374373,
+    "One Piece": 1798894859.2332861,
+    "Omniscient Reader": 1798894861.1661184,
+    "Harry Potter": 1798894864.3333433,
+    "Marvel": 1798894866.917146,
     "Academy Genius Blinker": 1798892501.985371,
     "Reverend Insanity": 1798892516.8325412,
     "Lord of the Mysteries": 1798893047.7540514,
@@ -26130,5 +26112,5 @@
     "Power Rangers": 1798894240.4712083,
     "Short Drama": 1798894243.197391
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
