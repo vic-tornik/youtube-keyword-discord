@@ -17194,18 +17194,18 @@
         "published": "2026-04-02 09:10 UTC",
         "published_at": 1775121045,
         "summary": ""
+      },
+      {
+        "id": "ukssmTzsJIM",
+        "title": "THIS LORE PIECE IS INCREDIBLE…One Piece Episodes 763-770 | Reaction/Review",
+        "link": "https://www.youtube.com/watch?v=ukssmTzsJIM",
+        "author": "Studio Gek",
+        "published": "2027-01-01 17:40 UTC",
+        "published_at": 1798825245,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "7mU9OI21y0g",
-        "title": "The Real Hero Arrives | Omniscient Reader’s Viewpoint (Part 2) | Manhwa Recap",
-        "link": "https://www.youtube.com/watch?v=7mU9OI21y0g",
-        "author": "Manhwa in Motion",
-        "published": "2026-12-29 17:53 UTC",
-        "published_at": 1798566789,
-        "summary": ""
-      },
       {
         "id": "obIgKimEKs0",
         "title": "He Knows How the World Ends | Omniscient Reader’s Viewpoint (Part 1) | Manhwa Recap",
@@ -18176,6 +18176,15 @@
         "author": "Procrastinating",
         "published": "2026-12-02 07:42 UTC",
         "published_at": 1796197321,
+        "summary": ""
+      },
+      {
+        "id": "Bxc6plcK9Ho",
+        "title": "【Omniscient Reader’s Viewpoint React 】「ORV」『ft. 0th Turn』❗️⚠️ Novel Spoilers⚠️❗️《 Rumi 》",
+        "link": "https://www.youtube.com/watch?v=Bxc6plcK9Ho",
+        "author": "Rumi.",
+        "published": "2023-01-02 10:40 UTC",
+        "published_at": 1672656046,
         "summary": ""
       }
     ],
@@ -19834,6 +19843,15 @@
         "author": "Hogwarts Visions",
         "published": "2026-11-02 09:20 UTC",
         "published_at": 1793611238,
+        "summary": ""
+      },
+      {
+        "id": "GkuW_946SxI",
+        "title": "What If Harry Potter Landed at Kevin’s House? | Home Alone × Harry Potter",
+        "link": "https://www.youtube.com/watch?v=GkuW_946SxI",
+        "author": "Try CGI",
+        "published": "2026-12-31 10:50 UTC",
+        "published_at": 1798714237,
         "summary": ""
       }
     ],
@@ -21627,6 +21645,15 @@
         "author": "Alexander Coccia",
         "published": "2027-01-01 23:20 UTC",
         "published_at": 1798845642,
+        "summary": ""
+      },
+      {
+        "id": "RfL8ftuQTV0",
+        "title": "THE MCU REBOOT OFFICIALLY REVEALED",
+        "link": "https://www.youtube.com/watch?v=RfL8ftuQTV0",
+        "author": "Everything Always",
+        "published": "2026-12-28 10:50 UTC",
+        "published_at": 1798455041,
         "summary": ""
       }
     ],
@@ -26120,10 +26147,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798886444.9702914,
-    "Omniscient Reader": 1798886446.7848902,
-    "Harry Potter": 1798887038.7863839,
-    "Marvel": 1798887041.0554986,
+    "One Piece": 1798889449.364219,
+    "Omniscient Reader": 1798889451.6304123,
+    "Harry Potter": 1798889454.9562347,
+    "Marvel": 1798889461.9477444,
     "Academy Genius Blinker": 1798887043.1682851,
     "Reverend Insanity": 1798887046.3928843,
     "Lord of the Mysteries": 1798887671.2714615,
@@ -26139,5 +26166,5 @@
     "Power Rangers": 1798888840.2715225,
     "Short Drama": 1798888843.3484135
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
