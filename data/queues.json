@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "RTbi7Id6Leo",
-        "title": "Reverend Insanity Audiobook chapters 1-63",
-        "link": "https://www.youtube.com/watch?v=RTbi7Id6Leo",
-        "author": "The Crazed Eccentric",
-        "published": "2025-12-29 14:01 UTC",
-        "published_at": 1767016874,
-        "summary": ""
-      },
-      {
         "id": "yOh_O6hP1bQ",
         "title": "Reverend Insanity Chapter 1198",
         "link": "https://www.youtube.com/watch?v=yOh_O6hP1bQ",
@@ -1282,15 +1273,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "NyMiu-7jpe0",
-        "title": "Superman Fan Reacts to Fool Pathway EXPLAINED in Lord of Mysteries | Lumian Central",
-        "link": "https://www.youtube.com/watch?v=NyMiu-7jpe0",
-        "author": "Kryptonite Korner Reacts",
-        "published": "2026-10-29 18:11 UTC",
-        "published_at": 1793297463,
-        "summary": ""
-      },
-      {
         "id": "YadEcYnd3aA",
         "title": "Lord of Mysteries Characters Moving Version in Real Life - 😱 2 Versions💥",
         "link": "https://www.youtube.com/watch?v=YadEcYnd3aA",
@@ -2363,15 +2345,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "zovnojZCNBQ",
-        "title": "Can I get back to #1 on Throw Food for Animals",
-        "link": "https://www.youtube.com/watch?v=zovnojZCNBQ",
-        "author": "BachaBlox",
-        "published": "2026-12-28 16:11 UTC",
-        "published_at": 1798474265,
-        "summary": ""
-      },
       {
         "id": "QNLMZJlSkzQ",
         "title": "This Goofy Horror Game Is TERRIFYING!",
@@ -4161,6 +4134,15 @@
         "author": "Votex",
         "published": "2026-12-31 23:01 UTC",
         "published_at": 1798758068,
+        "summary": ""
+      },
+      {
+        "id": "LHRY08VHD28",
+        "title": "Spent $973,961 For The BEST CLIFF SIDE MANSION In Roblox!",
+        "link": "https://www.youtube.com/watch?v=LHRY08VHD28",
+        "author": "OmzBlox",
+        "published": "2027-01-01 23:31 UTC",
+        "published_at": 1798846293,
         "summary": ""
       }
     ],
@@ -7747,6 +7729,24 @@
         "author": "Wuthering Waves",
         "published": "2026-11-01 23:01 UTC",
         "published_at": 1793574076,
+        "summary": ""
+      },
+      {
+        "id": "nYycef467WE",
+        "title": "How Wuthering Waves Set A Bar So High Even AMETHYST Feels ORDINARY",
+        "link": "https://www.youtube.com/watch?v=nYycef467WE",
+        "author": "The Nigerian perspective",
+        "published": "2027-01-01 02:50 UTC",
+        "published_at": 1798771844,
+        "summary": ""
+      },
+      {
+        "id": "S92Y4PDF9UA",
+        "title": "🔴I'M BACK!! HAPPY NEW YEARS!! TODAY WE FINISH 3.0 FOR WUTHERING WAVES!! #wutheringwaves #gaming",
+        "link": "https://www.youtube.com/watch?v=S92Y4PDF9UA",
+        "author": "Brad Hahn",
+        "published": "2027-01-01 00:50 UTC",
+        "published_at": 1798764645,
         "summary": ""
       }
     ],
@@ -18397,15 +18397,6 @@
     ],
     "Harry Potter": [
       {
-        "id": "csI8K6scb2o",
-        "title": "Harry Potter Episodes 1&2 Quick Reaction - John Campea",
-        "link": "https://www.youtube.com/watch?v=csI8K6scb2o",
-        "author": "John Campea",
-        "published": "2026-12-25 14:31 UTC",
-        "published_at": 1798209077,
-        "summary": ""
-      },
-      {
         "id": "AncTVl1Rsd8",
         "title": "Dominic McLaughlin, Arabella Stanton and Alastair Stout Reveal If They Are Harry Potter Fans",
         "link": "https://www.youtube.com/watch?v=AncTVl1Rsd8",
@@ -26315,10 +26306,10 @@
     "Marvel": 1798849256.6156933,
     "Academy Genius Blinker": 1798849260.4128973,
     "Reverend Insanity": 1798849264.1953883,
-    "Lord of the Mysteries": 1798846885.284782,
-    "Roblox": 1798846901.0991452,
-    "Minecraft": 1798847442.798433,
-    "Wuthering Waves": 1798847445.15832,
+    "Lord of the Mysteries": 1798849847.0711226,
+    "Roblox": 1798849850.8186579,
+    "Minecraft": 1798849854.239072,
+    "Wuthering Waves": 1798849857.8436065,
     "Doraemon": 1798847447.1330163,
     "Ben 10": 1798847451.4112515,
     "Pokémon": 1798848061.6911657,
@@ -26328,5 +26319,5 @@
     "Power Rangers": 1798848629.9574318,
     "Short Drama": 1798848634.907676
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
