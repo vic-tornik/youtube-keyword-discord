@@ -2297,6 +2297,24 @@
         "published": "2026-01-02 01:10 UTC",
         "published_at": 1767316250,
         "summary": ""
+      },
+      {
+        "id": "E9KeJhkKOrg",
+        "title": "The anime that NO ONE understood (Lord of Mysteries)",
+        "link": "https://www.youtube.com/watch?v=E9KeJhkKOrg",
+        "author": "Yacineovich",
+        "published": "2026-01-02 05:00 UTC",
+        "published_at": 1767330056,
+        "summary": ""
+      },
+      {
+        "id": "j2SXG4o3J64",
+        "title": "Sleepless Pathway FULLY Explained in Lord of Mysteries",
+        "link": "https://www.youtube.com/watch?v=j2SXG4o3J64",
+        "author": "Lumian Central",
+        "published": "2026-01-02 05:00 UTC",
+        "published_at": 1767330056,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -26142,10 +26160,10 @@
     "Omniscient Reader": 1798867876.7358837,
     "Harry Potter": 1798867885.5125258,
     "Marvel": 1798867891.6707308,
-    "Academy Genius Blinker": 1798865441.1150696,
-    "Reverend Insanity": 1798865445.131318,
-    "Lord of the Mysteries": 1798866055.9688294,
-    "Roblox": 1798866060.641851,
+    "Academy Genius Blinker": 1798868436.4272506,
+    "Reverend Insanity": 1798868438.398448,
+    "Lord of the Mysteries": 1798868440.6327658,
+    "Roblox": 1798868443.5540183,
     "Minecraft": 1798866065.9266274,
     "Wuthering Waves": 1798866069.9936364,
     "Doraemon": 1798866644.5280282,
@@ -26157,5 +26175,5 @@
     "Power Rangers": 1798867284.6856625,
     "Short Drama": 1798867321.3330631
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
