@@ -5937,6 +5937,15 @@
         "published": "2027-01-01 14:01 UTC",
         "published_at": 1798812071,
         "summary": ""
+      },
+      {
+        "id": "jwzPJAcxxMo",
+        "title": "I Joined Minecraft's Deadliest Server...",
+        "link": "https://www.youtube.com/watch?v=jwzPJAcxxMo",
+        "author": "Sword4000",
+        "published": "2027-01-01 15:30 UTC",
+        "published_at": 1798817452,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -15513,15 +15522,6 @@
     ],
     "One Piece": [
       {
-        "id": "jW5omh_GquQ",
-        "title": "Brook's AWAKENING Is WAY More Broken Than We Thought! Soul God vs Imu Has Begun!",
-        "link": "https://www.youtube.com/watch?v=jW5omh_GquQ",
-        "author": "Anime Balls Deep",
-        "published": "2026-12-19 16:01 UTC",
-        "published_at": 1797696065,
-        "summary": ""
-      },
-      {
         "id": "cbr_po24-YI",
         "title": "Gear 5 Luffy vs. Imu Full Fight 💀「One Piece AMV」4K 60FPS",
         "link": "https://www.youtube.com/watch?v=cbr_po24-YI",
@@ -17314,15 +17314,6 @@
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "5Ms5MlvUc6I",
-        "title": "🔥Omniscient Reader: The Prophecy | Resumen Completo",
-        "link": "https://www.youtube.com/watch?v=5Ms5MlvUc6I",
-        "author": "Te Cuento Un Drama ",
-        "published": "2025-12-29 14:31 UTC",
-        "published_at": 1767018674,
-        "summary": ""
-      },
       {
         "id": "Ih8bhDiKmKY",
         "title": "[Omniscient Reader/전독시] I AM THE MAN Meme",
@@ -26263,10 +26254,10 @@
     "Reverend Insanity": 1798852247.3367836,
     "Lord of the Mysteries": 1798852250.150127,
     "Roblox": 1798852253.1826847,
-    "Minecraft": 1798849854.239072,
-    "Wuthering Waves": 1798849857.8436065,
-    "Doraemon": 1798850441.9927907,
-    "Ben 10": 1798850453.1125631,
+    "Minecraft": 1798852871.0916243,
+    "Wuthering Waves": 1798852886.1015084,
+    "Doraemon": 1798852901.1084137,
+    "Ben 10": 1798852916.108385,
     "Pokémon": 1798850460.29054,
     "Tensura": 1798850463.9494455,
     "Oshi no Ko": 1798851039.1740398,
@@ -26274,5 +26265,5 @@
     "Power Rangers": 1798851047.4029677,
     "Short Drama": 1798851052.9798477
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
