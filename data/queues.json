@@ -15405,15 +15405,6 @@
     ],
     "One Piece": [
       {
-        "id": "z4KW47dtgNY",
-        "title": "Prime Whitebeard vs Gear 5 Luffy | One Piece Fan Animation",
-        "link": "https://www.youtube.com/watch?v=z4KW47dtgNY",
-        "author": "Halfway Animated",
-        "published": "2026-12-15 19:20 UTC",
-        "published_at": 1797362453,
-        "summary": ""
-      },
-      {
         "id": "sxhOAZBL13E",
         "title": "One Piece Chapter 1202: Nika’s Terrifying Power Comes at a Deadly Price! Theory & Spoiler",
         "link": "https://www.youtube.com/watch?v=sxhOAZBL13E",
@@ -17203,18 +17194,18 @@
         "published": "2027-01-01 17:41 UTC",
         "published_at": 1798825306,
         "summary": ""
+      },
+      {
+        "id": "MFC1OZTCA_I",
+        "title": "ODA'S MESSAGE FOR 2027! | JUMP FESTA 2027",
+        "link": "https://www.youtube.com/watch?v=MFC1OZTCA_I",
+        "author": "EneruReview PH",
+        "published": "2027-01-01 13:31 UTC",
+        "published_at": 1798810273,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "fsg6PNCZ6bg",
-        "title": "Omniscient Reader: The Prophecy (2025) Explained in Hindi | Full Movie Explanation",
-        "link": "https://www.youtube.com/watch?v=fsg6PNCZ6bg",
-        "author": "Movie Explainer",
-        "published": "2026-08-29 16:01 UTC",
-        "published_at": 1788019268,
-        "summary": ""
-      },
       {
         "id": "iLBEW_ixAqM",
         "title": "WIP | Past Omniscient Reader’s Viewpoint Reacts to the Future (Gacha Reactions, GCRV, Gacha Club)",
@@ -26152,12 +26143,21 @@
         "published": "2026-12-28 07:41 UTC",
         "published_at": 1798443690,
         "summary": ""
+      },
+      {
+        "id": "oyNYWdZjEUA",
+        "title": "[Manga Dub] The campus beauty queen came to my room, and saw my overflowing trash can...",
+        "link": "https://www.youtube.com/watch?v=oyNYWdZjEUA",
+        "author": "Kanon's RomCom Mangas",
+        "published": "2026-12-31 08:20 UTC",
+        "published_at": 1798705247,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798878672.2106938,
-    "Omniscient Reader": 1798878676.6285708,
+    "One Piece": 1798881045.5353315,
+    "Omniscient Reader": 1798881047.4247193,
     "Harry Potter": 1798878680.0892367,
     "Marvel": 1798878682.372623,
     "Academy Genius Blinker": 1798879238.1250377,
@@ -26172,8 +26172,8 @@
     "Tensura": 1798880480.0164003,
     "Oshi no Ko": 1798880481.6654387,
     "Sword of Coming": 1798880483.3546858,
-    "Power Rangers": 1798878042.4606054,
-    "Short Drama": 1798878047.3541954
+    "Power Rangers": 1798881040.0562398,
+    "Short Drama": 1798881043.261797
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
