@@ -4085,15 +4085,6 @@
     ],
     "Minecraft": [
       {
-        "id": "diIAjFHrKRk",
-        "title": "Mikey and JJ: NOOB vs PRO EPIC BUS Battle in Minecraft - Maizen",
-        "link": "https://www.youtube.com/watch?v=diIAjFHrKRk",
-        "author": "Blomzy - Mikey & JJ Minecraft",
-        "published": "2026-12-28 15:31 UTC",
-        "published_at": 1798471883,
-        "summary": ""
-      },
-      {
         "id": "d6G_j6AwONA",
         "title": "Mastering Minecraft's New Weapon (ft. Jettism)",
         "link": "https://www.youtube.com/watch?v=d6G_j6AwONA",
@@ -17221,6 +17212,15 @@
         "published": "2027-01-01 16:07 UTC",
         "published_at": 1798819651,
         "summary": ""
+      },
+      {
+        "id": "7YWwWCXeGb4",
+        "title": "Garp COOKS The Blackbeard Pirates... | ONE PIECE EPS 1113 - 1114 | REACTION & DISCUSSION",
+        "link": "https://www.youtube.com/watch?v=7YWwWCXeGb4",
+        "author": "Jason & Heather ",
+        "published": "2027-01-01 17:41 UTC",
+        "published_at": 1798825306,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18212,6 +18212,15 @@
         "author": "ManhwaLoop",
         "published": "2027-01-02 02:10 UTC",
         "published_at": 1798855846,
+        "summary": ""
+      },
+      {
+        "id": "WHzVRw04KAE",
+        "title": "Omniscient Reader Fan OST: 2. The Protagonist (Webtoon Chapters 7 - 12)",
+        "link": "https://www.youtube.com/watch?v=WHzVRw04KAE",
+        "author": "Procrastinating",
+        "published": "2026-12-02 07:42 UTC",
+        "published_at": 1796197321,
         "summary": ""
       }
     ],
@@ -19865,15 +19874,6 @@
       }
     ],
     "Marvel": [
-      {
-        "id": "WDnresB22Sc",
-        "title": "How Fast Marvel Characters Can Destroy the Universe?",
-        "link": "https://www.youtube.com/watch?v=WDnresB22Sc",
-        "author": "NaLa_Data",
-        "published": "2026-12-24 16:01 UTC",
-        "published_at": 1798128074,
-        "summary": ""
-      },
       {
         "id": "HQp563ZEadM",
         "title": "Never Trust A Marvel Trailer 💀",
@@ -21664,18 +21664,18 @@
         "published": "2025-01-02 06:20 UTC",
         "published_at": 1735798848,
         "summary": ""
+      },
+      {
+        "id": "4UNb7ELlRcA",
+        "title": "When Iron Man Stops Holding Back And Plays GOD In The Marvel Universe",
+        "link": "https://www.youtube.com/watch?v=4UNb7ELlRcA",
+        "author": "The Hero Informer",
+        "published": "2025-01-02 06:20 UTC",
+        "published_at": 1735798848,
+        "summary": ""
       }
     ],
     "Academy Genius Blinker": [
-      {
-        "id": "txYVNjYeHyU",
-        "title": "*S1* Tr*sh Player Becomes The ONLY ONE With A Blink Skill And Must Rewrite The Game! - Manhwa Recap",
-        "link": "https://www.youtube.com/watch?v=txYVNjYeHyU",
-        "author": "Magical Manhwa Recaps",
-        "published": "2025-12-29 21:30 UTC",
-        "published_at": 1767043854,
-        "summary": ""
-      },
       {
         "id": "y8YgubtDpuA",
         "title": "The Academy Genius Blinker React To Baek yuseol || all part ||hope u enjoy|| pls read description",
@@ -22587,15 +22587,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "ayFvVTqtvqo",
-        "title": "Big Ranger, Little Ranger, Goldar Attacks! | NEW Full Episode | Power Rangers Re-Ignition Toy Force",
-        "link": "https://www.youtube.com/watch?v=ayFvVTqtvqo",
-        "author": "Power Rangers Official",
-        "published": "2026-11-30 17:20 UTC",
-        "published_at": 1796059252,
-        "summary": ""
-      },
       {
         "id": "5qjGslrRf6o",
         "title": "POWER RANGERS NINJA Z! (THE FINAL SHOWDOWN) | Ninja Kidz TV",
@@ -26192,10 +26183,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798875706.039617,
-    "Omniscient Reader": 1798875721.267867,
-    "Harry Potter": 1798876303.942522,
-    "Marvel": 1798876318.9539702,
+    "One Piece": 1798878672.2106938,
+    "Omniscient Reader": 1798878676.6285708,
+    "Harry Potter": 1798878680.0892367,
+    "Marvel": 1798878682.372623,
     "Academy Genius Blinker": 1798876333.965562,
     "Reverend Insanity": 1798876348.9683971,
     "Lord of the Mysteries": 1798876855.7904544,
@@ -26211,5 +26202,5 @@
     "Power Rangers": 1798878042.4606054,
     "Short Drama": 1798878047.3541954
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
