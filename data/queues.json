@@ -5928,6 +5928,15 @@
         "published": "2027-01-01 10:30 UTC",
         "published_at": 1798799453,
         "summary": ""
+      },
+      {
+        "id": "mhhHVT8Syh0",
+        "title": "YOU Are The ONLY BOY in a GIRLS ONLY PRISON in Minecraft",
+        "link": "https://www.youtube.com/watch?v=mhhHVT8Syh0",
+        "author": "Kory",
+        "published": "2027-01-01 20:50 UTC",
+        "published_at": 1798836636,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7711,6 +7720,24 @@
         "author": "Sunny kizumi ",
         "published": "2027-01-01 19:01 UTC",
         "published_at": 1798830068,
+        "summary": ""
+      },
+      {
+        "id": "jNB8xwEkEro",
+        "title": "WE NEED MORE MALE CHARACTERS LIKE THIS! - 4.0 MSQ Wuthering Waves Story Playthrough Part 2 FINALE",
+        "link": "https://www.youtube.com/watch?v=jNB8xwEkEro",
+        "author": "AleXXorTV",
+        "published": "2026-12-30 02:50 UTC",
+        "published_at": 1798599041,
+        "summary": ""
+      },
+      {
+        "id": "c6njTc7ySiU",
+        "title": "Wuthering Waves | Resonator Showcase | Suisui — CHONGMING",
+        "link": "https://www.youtube.com/watch?v=c6njTc7ySiU",
+        "author": "Wuthering Waves",
+        "published": "2026-08-02 02:50 UTC",
+        "published_at": 1785639042,
         "summary": ""
       }
     ],
@@ -15468,15 +15495,6 @@
     ],
     "One Piece": [
       {
-        "id": "z_wsLuC7AfM",
-        "title": "Scopper Gaban vs. Sommers l ONE PIECE l Episode 1178",
-        "link": "https://www.youtube.com/watch?v=z_wsLuC7AfM",
-        "author": "Toei Animation",
-        "published": "2026-09-29 16:01 UTC",
-        "published_at": 1790697665,
-        "summary": ""
-      },
-      {
         "id": "HUXxeX43niw",
         "title": "USOPP'S SECRET WEAPON! | One Piece Tagalog Analysis",
         "link": "https://www.youtube.com/watch?v=HUXxeX43niw",
@@ -17269,15 +17287,6 @@
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "hlMz7cuV4hg",
-        "title": "Omniscient Reader's Viewpoint Characters React to Adam | Lord of the Mystery | LOTM x ORV #lotm #orv",
-        "link": "https://www.youtube.com/watch?v=hlMz7cuV4hg",
-        "author": "mewhoaura ",
-        "published": "2026-12-28 19:10 UTC",
-        "published_at": 1798485051,
-        "summary": ""
-      },
       {
         "id": "vydMN5-oaWw",
         "title": "[MV] 윤하 (YOUNHA) - 필사적 필사 (The only manuscript) | 전지적 독자 시점 OST",
@@ -26198,10 +26207,10 @@
     "Marvel": 1798860106.660597,
     "Academy Genius Blinker": 1798860121.663792,
     "Reverend Insanity": 1798860136.6708686,
-    "Lord of the Mysteries": 1798857681.3555257,
-    "Roblox": 1798857697.9448066,
-    "Minecraft": 1798858237.8118136,
-    "Wuthering Waves": 1798858242.1430907,
+    "Lord of the Mysteries": 1798860686.3919077,
+    "Roblox": 1798860701.412207,
+    "Minecraft": 1798860716.4328814,
+    "Wuthering Waves": 1798860731.4552906,
     "Doraemon": 1798858244.9894643,
     "Ben 10": 1798858248.5696924,
     "Pokémon": 1798858883.390768,
@@ -26211,5 +26220,5 @@
     "Power Rangers": 1798859436.76169,
     "Short Drama": 1798859440.8577821
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
