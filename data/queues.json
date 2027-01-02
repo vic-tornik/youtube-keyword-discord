@@ -17203,6 +17203,15 @@
         "published": "2027-01-01 22:30 UTC",
         "published_at": 1798842649,
         "summary": ""
+      },
+      {
+        "id": "78EIS6mCtW8",
+        "title": "NEW YEAR, NEW ERA! One Piece Endgame React to NIKA GEAR 6! | React To One Piecee",
+        "link": "https://www.youtube.com/watch?v=78EIS6mCtW8",
+        "author": "Monkey D. Loki",
+        "published": "2027-01-01 22:00 UTC",
+        "published_at": 1798840858,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -24287,6 +24296,33 @@
         "published": "2026-09-02 10:40 UTC",
         "published_at": 1788345640,
         "summary": ""
+      },
+      {
+        "id": "2yLF3fWlT5k",
+        "title": "10 Times a Megazord Used a Replacement Zord | NERD EMPIRE",
+        "link": "https://www.youtube.com/watch?v=2yLF3fWlT5k",
+        "author": "𝙉𝙚𝙧𝙙 𝙀𝙢𝙥𝙞𝙧𝙚",
+        "published": "2026-12-28 12:50 UTC",
+        "published_at": 1798462240,
+        "summary": ""
+      },
+      {
+        "id": "Re1p8QRP3pA",
+        "title": "Power Rangers Acceleracers | Full Movie",
+        "link": "https://www.youtube.com/watch?v=Re1p8QRP3pA",
+        "author": "IonBlink",
+        "published": "2026-12-21 12:50 UTC",
+        "published_at": 1797857440,
+        "summary": ""
+      },
+      {
+        "id": "YfGeh0LndX0",
+        "title": "Power Rangers Ninja Steel | Fan Frenzy | Full Episode | Action | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=YfGeh0LndX0",
+        "author": "Power Rangers Official and Power Rangers Kids - Official Channel",
+        "published": "2026-11-02 12:50 UTC",
+        "published_at": 1793623840,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26080,12 +26116,21 @@
         "published": "2027-01-02 01:20 UTC",
         "published_at": 1798852844,
         "summary": ""
+      },
+      {
+        "id": "f6Cyeaah6BM",
+        "title": "[Manga Dub] My boss called the system I built as a mid-career hire \"Garbage\" [RomCom]",
+        "link": "https://www.youtube.com/watch?v=f6Cyeaah6BM",
+        "author": "Manga Bear Nana Kuma",
+        "published": "2027-01-02 12:00 UTC",
+        "published_at": 1798891243,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798894859.2332861,
-    "Omniscient Reader": 1798894861.1661184,
+    "One Piece": 1798896905.6026707,
+    "Omniscient Reader": 1798896920.7899635,
     "Harry Potter": 1798894864.3333433,
     "Marvel": 1798894866.917146,
     "Academy Genius Blinker": 1798895462.219482,
@@ -26100,8 +26145,8 @@
     "Tensura": 1798896653.3529742,
     "Oshi no Ko": 1798896655.050962,
     "Sword of Coming": 1798896657.0843272,
-    "Power Rangers": 1798894240.4712083,
-    "Short Drama": 1798894243.197391
+    "Power Rangers": 1798896853.8147125,
+    "Short Drama": 1798896890.21848
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
