@@ -17275,6 +17275,15 @@
         "published": "2026-12-31 01:40 UTC",
         "published_at": 1798681245,
         "summary": ""
+      },
+      {
+        "id": "2k7UhPVOnnI",
+        "title": "One Piece 2027 HYPE Stream!!",
+        "link": "https://www.youtube.com/watch?v=2k7UhPVOnnI",
+        "author": "Mr Morj",
+        "published": "2027-01-02 01:10 UTC",
+        "published_at": 1798852242,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18294,6 +18303,15 @@
         "published": "2026-09-02 00:10 UTC",
         "published_at": 1788307841,
         "summary": "Miya pamelo presents a reaction video where characters from Omniscient Reader's Viewpoint explore the complex and challenging history of Kim Dokja. This compilation uses intense music and visual edits to reflect on the deep emotional burdens and personal struggles faced throughout the protagonist's life."
+      },
+      {
+        "id": "7TBZk5tbi0k",
+        "title": "Someone Else Changed This Round | Omniscient Reader's Viewpoint Chapter 289",
+        "link": "https://www.youtube.com/watch?v=7TBZk5tbi0k",
+        "author": "ManhwaLoop",
+        "published": "2027-01-02 02:10 UTC",
+        "published_at": 1798855846,
+        "summary": ""
       }
     ],
     "Harry Potter": [
@@ -19937,15 +19955,6 @@
       }
     ],
     "Marvel": [
-      {
-        "id": "zdu2fvbfN5c",
-        "title": "Avengers: Infinity War (2018) - \"Thanos Throws A Moon\" | Movie Clip HD",
-        "link": "https://www.youtube.com/watch?v=zdu2fvbfN5c",
-        "author": "Marvel Universe Entertainment",
-        "published": "2019-12-29 15:10 UTC",
-        "published_at": 1577632255,
-        "summary": ""
-      },
       {
         "id": "f17J3AXVK5w",
         "title": "ALL HAIL GOD EMPEROR DOOM",
@@ -26228,10 +26237,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798859443.1904483,
-    "Omniscient Reader": 1798859446.2836192,
-    "Harry Potter": 1798860091.6548064,
-    "Marvel": 1798860106.660597,
+    "One Piece": 1798862483.2903318,
+    "Omniscient Reader": 1798862498.29739,
+    "Harry Potter": 1798862513.3044937,
+    "Marvel": 1798862528.3050067,
     "Academy Genius Blinker": 1798860121.663792,
     "Reverend Insanity": 1798860136.6708686,
     "Lord of the Mysteries": 1798860686.3919077,
@@ -26247,5 +26256,5 @@
     "Power Rangers": 1798861843.4109461,
     "Short Drama": 1798861848.8491282
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
