@@ -5883,6 +5883,15 @@
         "published": "2027-01-01 21:20 UTC",
         "published_at": 1798838441,
         "summary": ""
+      },
+      {
+        "id": "zHT2OsrvRZA",
+        "title": "I Joined Minecraft's Actual Deadliest Server",
+        "link": "https://www.youtube.com/watch?v=zHT2OsrvRZA",
+        "author": "Myles",
+        "published": "2027-01-01 16:01 UTC",
+        "published_at": 1798819260,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -9261,6 +9270,15 @@
         "author": "piyush ",
         "published": "2026-10-02 07:20 UTC",
         "published_at": 1790925647,
+        "summary": ""
+      },
+      {
+        "id": "eJnN7_8KvY4",
+        "title": "My new friend is a giant dolphin || Doraemon Indonesian dub",
+        "link": "https://www.youtube.com/watch?v=eJnN7_8KvY4",
+        "author": "Intip Dulu Boss",
+        "published": "2027-01-02 04:10 UTC",
+        "published_at": 1798863039,
         "summary": ""
       }
     ],
@@ -26200,10 +26218,10 @@
     "Reverend Insanity": 1798879240.052725,
     "Lord of the Mysteries": 1798879242.0117428,
     "Roblox": 1798879244.894582,
-    "Minecraft": 1798876861.8946934,
-    "Wuthering Waves": 1798876864.1458075,
-    "Doraemon": 1798877441.3474386,
-    "Ben 10": 1798877443.3409698,
+    "Minecraft": 1798879865.6039875,
+    "Wuthering Waves": 1798879880.612384,
+    "Doraemon": 1798879895.6209514,
+    "Ben 10": 1798879910.628677,
     "Pokémon": 1798877445.7198672,
     "Tensura": 1798877448.924542,
     "Oshi no Ko": 1798878037.879115,
@@ -26211,5 +26229,5 @@
     "Power Rangers": 1798878042.4606054,
     "Short Drama": 1798878047.3541954
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
