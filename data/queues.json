@@ -2324,6 +2324,24 @@
         "published": "2026-01-01 22:10 UTC",
         "published_at": 1767305447,
         "summary": ""
+      },
+      {
+        "id": "ispjUiQUows",
+        "title": "Lord of Mysteries Keeps Getting Better | Special Episodes 2 & 3",
+        "link": "https://www.youtube.com/watch?v=ispjUiQUows",
+        "author": "KenWorksEXE",
+        "published": "2026-09-02 01:10 UTC",
+        "published_at": 1788311450,
+        "summary": ""
+      },
+      {
+        "id": "IDDu-XyF-c8",
+        "title": "Klein’s Fate Was Never His Own | Lord of the Mysteries Theory",
+        "link": "https://www.youtube.com/watch?v=IDDu-XyF-c8",
+        "author": "Lone Pursuit",
+        "published": "2026-01-02 01:10 UTC",
+        "published_at": 1767316250,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -4117,6 +4135,15 @@
         "published": "2027-01-01 23:31 UTC",
         "published_at": 1798846293,
         "summary": ""
+      },
+      {
+        "id": "scEtFRDEkTs",
+        "title": "I Opened an Airport for Ragdolls in ROBLOX",
+        "link": "https://www.youtube.com/watch?v=scEtFRDEkTs",
+        "author": "Lurkanim",
+        "published": "2027-01-01 04:10 UTC",
+        "published_at": 1798776651,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -5909,6 +5936,15 @@
         "author": "Sword4000",
         "published": "2027-01-01 15:30 UTC",
         "published_at": 1798817452,
+        "summary": ""
+      },
+      {
+        "id": "pg7Jinwgiak",
+        "title": "MAIZEN : JJ's Sister BEST Compilation 2026?! - Minecraft Animation JJ & Mikey",
+        "link": "https://www.youtube.com/watch?v=pg7Jinwgiak",
+        "author": "Takuto - Minecraft Animation",
+        "published": "2027-01-01 10:30 UTC",
+        "published_at": 1798799453,
         "summary": ""
       }
     ],
@@ -26261,10 +26297,10 @@
     "Marvel": 1798854660.8590271,
     "Academy Genius Blinker": 1798854667.2855854,
     "Reverend Insanity": 1798854675.8046868,
-    "Lord of the Mysteries": 1798852250.150127,
-    "Roblox": 1798852253.1826847,
-    "Minecraft": 1798852871.0916243,
-    "Wuthering Waves": 1798852886.1015084,
+    "Lord of the Mysteries": 1798855254.8324313,
+    "Roblox": 1798855258.3012357,
+    "Minecraft": 1798855262.111984,
+    "Wuthering Waves": 1798855272.517476,
     "Doraemon": 1798852901.1084137,
     "Ben 10": 1798852916.108385,
     "Pokémon": 1798853451.33722,
@@ -26274,5 +26310,5 @@
     "Power Rangers": 1798854037.1897545,
     "Short Drama": 1798854041.9799457
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
