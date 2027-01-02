@@ -15504,15 +15504,6 @@
     ],
     "One Piece": [
       {
-        "id": "cbr_po24-YI",
-        "title": "Gear 5 Luffy vs. Imu Full Fight 💀「One Piece AMV」4K 60FPS",
-        "link": "https://www.youtube.com/watch?v=cbr_po24-YI",
-        "author": "LUMINA ☯︎",
-        "published": "2026-12-16 16:01 UTC",
-        "published_at": 1797436865,
-        "summary": ""
-      },
-      {
         "id": "z_wsLuC7AfM",
         "title": "Scopper Gaban vs. Sommers l ONE PIECE l Episode 1178",
         "link": "https://www.youtube.com/watch?v=z_wsLuC7AfM",
@@ -17302,18 +17293,18 @@
         "published": "2027-01-01 16:00 UTC",
         "published_at": 1798819255,
         "summary": ""
+      },
+      {
+        "id": "k3x1mV9hbDA",
+        "title": "One Piece Krillion is ADDICTING...",
+        "link": "https://www.youtube.com/watch?v=k3x1mV9hbDA",
+        "author": "JackTheBus",
+        "published": "2026-12-31 01:40 UTC",
+        "published_at": 1798681245,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "Ih8bhDiKmKY",
-        "title": "[Omniscient Reader/전독시] I AM THE MAN Meme",
-        "link": "https://www.youtube.com/watch?v=Ih8bhDiKmKY",
-        "author": "Nezo the Mandrake",
-        "published": "2020-12-29 14:31 UTC",
-        "published_at": 1609252274,
-        "summary": ""
-      },
       {
         "id": "hlMz7cuV4hg",
         "title": "Omniscient Reader's Viewpoint Characters React to Adam | Lord of the Mystery | LOTM x ORV #lotm #orv",
@@ -21753,6 +21744,15 @@
         "author": "MiniSuperHeroesToday",
         "published": "2027-01-01 17:50 UTC",
         "published_at": 1798825845,
+        "summary": ""
+      },
+      {
+        "id": "3vgZzNEYhjA",
+        "title": "10+ MARVEL CHARACTERS I NEED TO SEE ADDED IN 2027! - MCOC - Giveaway Video",
+        "link": "https://www.youtube.com/watch?v=3vgZzNEYhjA",
+        "author": "Grass MCoC",
+        "published": "2027-01-01 18:31 UTC",
+        "published_at": 1798828310,
         "summary": ""
       }
     ],
@@ -26237,10 +26237,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798854044.7173212,
-    "Omniscient Reader": 1798854047.1172214,
-    "Harry Potter": 1798854658.8786144,
-    "Marvel": 1798854660.8590271,
+    "One Piece": 1798857060.4841754,
+    "Omniscient Reader": 1798857076.9167786,
+    "Harry Potter": 1798857092.4621656,
+    "Marvel": 1798857110.300136,
     "Academy Genius Blinker": 1798854667.2855854,
     "Reverend Insanity": 1798854675.8046868,
     "Lord of the Mysteries": 1798855254.8324313,
@@ -26256,5 +26256,5 @@
     "Power Rangers": 1798856470.345691,
     "Short Drama": 1798856475.8432198
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
