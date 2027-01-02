@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "3npIAQHkDBU",
-        "title": "Reverend Insanity | Part 14: The Rock Gambling Den (Chapters 39-41) [Animated]",
-        "link": "https://www.youtube.com/watch?v=3npIAQHkDBU",
-        "author": "Phenom Novels ",
-        "published": "2026-12-29 18:19 UTC",
-        "published_at": 1798568399,
-        "summary": ""
-      },
-      {
         "id": "zFleBATjnjk",
         "title": "The 7 Levels of Evil Webnovel Protagonists",
         "link": "https://www.youtube.com/watch?v=zFleBATjnjk",
@@ -1255,15 +1246,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "tZt4mKthlc4",
-        "title": "𝐈𝐟 𝐲𝐨𝐮 𝐰𝐢𝐬𝐡 𝐭𝐨 𝐀𝐝𝐝𝐫𝐞𝐬𝐬 𝐦𝐞, 𝐜𝐚𝐥𝐥 𝐦𝐞 𝐭𝐡𝐞 𝐟𝐨𝐨𝐥. Gray Fog Meeting whole scene Eng Dub",
-        "link": "https://www.youtube.com/watch?v=tZt4mKthlc4",
-        "author": "jueto",
-        "published": "2025-12-29 20:10 UTC",
-        "published_at": 1767039058,
-        "summary": ""
-      },
-      {
         "id": "DPR_2t56UZQ",
         "title": "badly explaining Lord of the Mysteries in 16 minutes",
         "link": "https://www.youtube.com/watch?v=DPR_2t56UZQ",
@@ -2291,15 +2273,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "s-VCK_fGS4U",
-        "title": "I let AI CHOOSE MY WEAPONS in Roblox Rivals...",
-        "link": "https://www.youtube.com/watch?v=s-VCK_fGS4U",
-        "author": "MiniBloxia",
-        "published": "2026-12-29 11:50 UTC",
-        "published_at": 1798545058,
-        "summary": ""
-      },
       {
         "id": "Kgwpm4whgx8",
         "title": "Shinchan Hunted WILD Animals And Drove Through The Jungle In Roblox! 🐅😱",
@@ -17216,15 +17189,6 @@
     ],
     "Omniscient Reader": [
       {
-        "id": "2LVVx3CtzgI",
-        "title": "Jab Puri Duniya Novel Ke Hisaab Se Chalne Lagi || Movie Explained Hindi",
-        "link": "https://www.youtube.com/watch?v=2LVVx3CtzgI",
-        "author": "Scoop Explained",
-        "published": "2026-09-29 19:20 UTC",
-        "published_at": 1790709655,
-        "summary": ""
-      },
-      {
         "id": "zyPKfpuSRbQ",
         "title": "He Had 10 Minutes Against the Sun God | Omniscient Reader Recap",
         "link": "https://www.youtube.com/watch?v=zyPKfpuSRbQ",
@@ -18189,15 +18153,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "RAJHRQIcF-Q",
-        "title": "You're Not Going to Like My Harry Potter Take",
-        "link": "https://www.youtube.com/watch?v=RAJHRQIcF-Q",
-        "author": "Ben Shapiro",
-        "published": "2026-12-29 12:40 UTC",
-        "published_at": 1798548051,
-        "summary": ""
-      },
       {
         "id": "iIKMPm8ZytY",
         "title": "Harry Potter and the Philosopher’s Stone | Making Magic Episode 1 | HBO Max",
@@ -19843,6 +19798,33 @@
         "author": "Nerdrotic Daily",
         "published": "2027-01-02 00:30 UTC",
         "published_at": 1798849854,
+        "summary": ""
+      },
+      {
+        "id": "dTgmdIl6Cfc",
+        "title": "J.K. Rowling Is Not Transphobic: A Transsexual's Take on the Harry Potter Boycott",
+        "link": "https://www.youtube.com/watch?v=dTgmdIl6Cfc",
+        "author": "Buck Angel",
+        "published": "2027-01-02 00:01 UTC",
+        "published_at": 1798848064,
+        "summary": ""
+      },
+      {
+        "id": "GUTwnacZEIE",
+        "title": "Yes, You SHOULD Feel Bad For Supporting Harry Potter",
+        "link": "https://www.youtube.com/watch?v=GUTwnacZEIE",
+        "author": "Riverboat Jack",
+        "published": "2027-01-01 19:01 UTC",
+        "published_at": 1798830064,
+        "summary": ""
+      },
+      {
+        "id": "MddsX6atsoA",
+        "title": "Harry Potter And The Goblet of Fire | Harry's Name Is Drawn | ClipZone: Heroes & Villains",
+        "link": "https://www.youtube.com/watch?v=MddsX6atsoA",
+        "author": "ClipZone: Heroes & Villains",
+        "published": "2026-01-02 13:01 UTC",
+        "published_at": 1767358864,
         "summary": ""
       }
     ],
@@ -26131,10 +26113,10 @@
   "last_discovered_at": {
     "One Piece": 1798896905.6026707,
     "Omniscient Reader": 1798896920.7899635,
-    "Harry Potter": 1798894864.3333433,
-    "Marvel": 1798894866.917146,
-    "Academy Genius Blinker": 1798895462.219482,
-    "Reverend Insanity": 1798895466.8677094,
+    "Harry Potter": 1798897840.1487734,
+    "Marvel": 1798897842.4946241,
+    "Academy Genius Blinker": 1798897844.5779598,
+    "Reverend Insanity": 1798897846.610577,
     "Lord of the Mysteries": 1798895469.3073072,
     "Roblox": 1798895473.5272152,
     "Minecraft": 1798896044.0100906,
@@ -26148,5 +26130,5 @@
     "Power Rangers": 1798896853.8147125,
     "Short Drama": 1798896890.21848
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
