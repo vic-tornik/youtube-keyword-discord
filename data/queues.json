@@ -19862,6 +19862,24 @@
         "published": "2027-01-01 08:31 UTC",
         "published_at": 1798792278,
         "summary": ""
+      },
+      {
+        "id": "tnyPwCGNgdY",
+        "title": "All the Harry Potter Lore JK Rowling Made Up Later",
+        "link": "https://www.youtube.com/watch?v=tnyPwCGNgdY",
+        "author": "Vault",
+        "published": "2026-12-02 09:20 UTC",
+        "published_at": 1796203238,
+        "summary": ""
+      },
+      {
+        "id": "hbF2GcOR5Pw",
+        "title": "What If Harry Potter Had a Twin Sister? | The Girl Who Lived Too",
+        "link": "https://www.youtube.com/watch?v=hbF2GcOR5Pw",
+        "author": "Hogwarts Visions",
+        "published": "2026-11-02 09:20 UTC",
+        "published_at": 1793611238,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21654,6 +21672,15 @@
         "author": "The Hero Informer",
         "published": "2025-01-02 06:20 UTC",
         "published_at": 1735798848,
+        "summary": ""
+      },
+      {
+        "id": "N1r53Ifak-I",
+        "title": "TOP 10 BEST DECKS IN MARVEL SNAP | Weekly Marvel Snap Meta Report #216",
+        "link": "https://www.youtube.com/watch?v=N1r53Ifak-I",
+        "author": "Alexander Coccia",
+        "published": "2027-01-01 23:20 UTC",
+        "published_at": 1798845642,
         "summary": ""
       }
     ],
@@ -26147,10 +26174,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798881045.5353315,
-    "Omniscient Reader": 1798881047.4247193,
-    "Harry Potter": 1798881639.5056243,
-    "Marvel": 1798881641.6746285,
+    "One Piece": 1798884082.5322554,
+    "Omniscient Reader": 1798884097.5372186,
+    "Harry Potter": 1798884112.5405114,
+    "Marvel": 1798884127.54319,
     "Academy Genius Blinker": 1798881643.5922196,
     "Reverend Insanity": 1798881645.3029697,
     "Lord of the Mysteries": 1798882245.8125358,
@@ -26166,5 +26193,5 @@
     "Power Rangers": 1798883439.2941148,
     "Short Drama": 1798883441.8896177
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
