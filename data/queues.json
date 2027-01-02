@@ -7721,6 +7721,15 @@
         "published": "2027-01-01 00:50 UTC",
         "published_at": 1798764645,
         "summary": ""
+      },
+      {
+        "id": "A3KKn11yzss",
+        "title": "Wuthering Waves x Steel Ball Run | Fan-made Animation",
+        "link": "https://www.youtube.com/watch?v=A3KKn11yzss",
+        "author": "Sunny kizumi ",
+        "published": "2027-01-01 19:01 UTC",
+        "published_at": 1798830068,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -9279,6 +9288,15 @@
         "author": "Netflix India",
         "published": "2026-01-01 22:21 UTC",
         "published_at": 1767306087,
+        "summary": ""
+      },
+      {
+        "id": "ElapQK2oYMs",
+        "title": "Doraemon Latest Episode 2026 |Hindi Dubbed | No Zoom Effect Full Episode Hindi",
+        "link": "https://www.youtube.com/watch?v=ElapQK2oYMs",
+        "author": "Fab Hamza  and Arc Explained",
+        "published": "2026-12-28 02:10 UTC",
+        "published_at": 1798423841,
         "summary": ""
       }
     ],
@@ -26227,10 +26245,10 @@
     "Reverend Insanity": 1798857666.044968,
     "Lord of the Mysteries": 1798857681.3555257,
     "Roblox": 1798857697.9448066,
-    "Minecraft": 1798855262.111984,
-    "Wuthering Waves": 1798855272.517476,
-    "Doraemon": 1798855841.9592245,
-    "Ben 10": 1798855844.4208243,
+    "Minecraft": 1798858237.8118136,
+    "Wuthering Waves": 1798858242.1430907,
+    "Doraemon": 1798858244.9894643,
+    "Ben 10": 1798858248.5696924,
     "Pokémon": 1798855846.854238,
     "Tensura": 1798855849.1761954,
     "Oshi no Ko": 1798856456.1006095,
@@ -26238,5 +26256,5 @@
     "Power Rangers": 1798856470.345691,
     "Short Drama": 1798856475.8432198
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
