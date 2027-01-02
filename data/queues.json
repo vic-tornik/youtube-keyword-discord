@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "3UMe_GLi7ro",
-        "title": "Reverend Insanity Volume 2  FULLY Explained",
-        "link": "https://www.youtube.com/watch?v=3UMe_GLi7ro",
-        "author": "Mr.Mysteries",
-        "published": "2026-09-29 16:10 UTC",
-        "published_at": 1790698258,
-        "summary": ""
-      },
-      {
         "id": "qyZ_VSFeR3s",
         "title": "[REPOST] The Entirety of Reverend insanity in One Meme  FY journey [Spoilers for the entire novel]",
         "link": "https://www.youtube.com/watch?v=qyZ_VSFeR3s",
@@ -1254,15 +1245,6 @@
       }
     ],
     "Lord of the Mysteries": [
-      {
-        "id": "gNZ1TAImTfI",
-        "title": "WHAT JUST HAPPENED TO ME?! 🤯 Reaction to Lord of The Mysteries Episode 1-2 | 诡秘之主 |",
-        "link": "https://www.youtube.com/watch?v=gNZ1TAImTfI",
-        "author": "FLEXIEJAYANIME",
-        "published": "2025-12-29 18:11 UTC",
-        "published_at": 1767031863,
-        "summary": ""
-      },
       {
         "id": "O5zE2ZZGPec",
         "title": "Lord of the Mysteries - who broke it? (Animation)",
@@ -15459,15 +15441,6 @@
     ],
     "One Piece": [
       {
-        "id": "HUXxeX43niw",
-        "title": "USOPP'S SECRET WEAPON! | One Piece Tagalog Analysis",
-        "link": "https://www.youtube.com/watch?v=HUXxeX43niw",
-        "author": "EneruReview PH",
-        "published": "2026-12-28 16:40 UTC",
-        "published_at": 1798476046,
-        "summary": ""
-      },
-      {
         "id": "hafbo5FetlY",
         "title": "【THE ONE PIECE】本予告",
         "link": "https://www.youtube.com/watch?v=hafbo5FetlY",
@@ -17257,18 +17230,18 @@
         "published": "2027-01-02 01:10 UTC",
         "published_at": 1798852242,
         "summary": ""
+      },
+      {
+        "id": "IYENu1JINZQ",
+        "title": "How Strong Is EVERY Straw Hat Right Now? | One Piece",
+        "link": "https://www.youtube.com/watch?v=IYENu1JINZQ",
+        "author": "Saturn",
+        "published": "2026-12-25 03:10 UTC",
+        "published_at": 1798168244,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
-      {
-        "id": "vydMN5-oaWw",
-        "title": "[MV] 윤하 (YOUNHA) - 필사적 필사 (The only manuscript) | 전지적 독자 시점 OST",
-        "link": "https://www.youtube.com/watch?v=vydMN5-oaWw",
-        "author": "REDICE+ (레드아이스)",
-        "published": "2026-12-08 15:10 UTC",
-        "published_at": 1796742651,
-        "summary": ""
-      },
       {
         "id": "IjqPMPWsA30",
         "title": "No “Omniscient Reader” 전지적 독자 시점 without Lee Min-ho 이민호?  没有李敏镐，就没有《全知读者视觉：灭世预言》？#justswipelah",
@@ -18288,15 +18261,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "hTEMBp4W7DY",
-        "title": "ALL 72 Deleted Scenes In Harry Potter Ranked!",
-        "link": "https://www.youtube.com/watch?v=hTEMBp4W7DY",
-        "author": "Starshow",
-        "published": "2026-12-29 04:10 UTC",
-        "published_at": 1798517452,
-        "summary": ""
-      },
       {
         "id": "B_V0x0_0PrA",
         "title": "Harry Potter Series Review - Flop Or Masterpiece? 🤫 ● Harry Potter Web Series ● Harry Potter Review ",
@@ -24386,6 +24350,15 @@
         "published": "2026-11-02 03:10 UTC",
         "published_at": 1793589036,
         "summary": ""
+      },
+      {
+        "id": "fPpN3U73vt0",
+        "title": "Path Of The Rhino | Power Rangers Jungle Fury | Full Episode | E19 | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=fPpN3U73vt0",
+        "author": "Power Rangers Official",
+        "published": "2022-01-02 03:50 UTC",
+        "published_at": 1641095441,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26179,12 +26152,21 @@
         "published": "2027-01-01 11:10 UTC",
         "published_at": 1798801841,
         "summary": ""
+      },
+      {
+        "id": "2JX6ZU8PRNQ",
+        "title": "Infinite Regression in a cultivation World #02 ( Hindi explained ) ll #anime #manga #manhwa #comics ",
+        "link": "https://www.youtube.com/watch?v=2JX6ZU8PRNQ",
+        "author": "Manhwa hindi explainer",
+        "published": "2027-01-01 13:50 UTC",
+        "published_at": 1798811446,
+        "summary": ""
       }
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798862483.2903318,
-    "Omniscient Reader": 1798862498.29739,
+    "One Piece": 1798864850.3035662,
+    "Omniscient Reader": 1798864853.5814276,
     "Harry Potter": 1798862513.3044937,
     "Marvel": 1798862528.3050067,
     "Academy Genius Blinker": 1798863039.2109644,
@@ -26199,8 +26181,8 @@
     "Tensura": 1798864277.0700839,
     "Oshi no Ko": 1798864292.2003021,
     "Sword of Coming": 1798864307.8020375,
-    "Power Rangers": 1798861843.4109461,
-    "Short Drama": 1798861848.8491282
+    "Power Rangers": 1798864844.404262,
+    "Short Drama": 1798864847.4877415
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
