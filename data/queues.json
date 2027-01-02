@@ -5910,6 +5910,15 @@
         "published": "2027-01-01 20:50 UTC",
         "published_at": 1798836636,
         "summary": ""
+      },
+      {
+        "id": "XPkCUoVlcho",
+        "title": "The Mojang Files Just Dropped",
+        "link": "https://www.youtube.com/watch?v=XPkCUoVlcho",
+        "author": "Tayler",
+        "published": "2027-01-01 20:50 UTC",
+        "published_at": 1798836636,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -9271,6 +9280,15 @@
         "published": "2026-12-28 02:10 UTC",
         "published_at": 1798423841,
         "summary": ""
+      },
+      {
+        "id": "NHn8WLWIMFI",
+        "title": "Doraemon 901 Sub Indo Terbaru: Trofi Juara & Palu Ajaib Uchide no Kozuchi!",
+        "link": "https://www.youtube.com/watch?v=NHn8WLWIMFI",
+        "author": "Dorajaib",
+        "published": "2027-01-01 10:40 UTC",
+        "published_at": 1798800040,
+        "summary": ""
       }
     ],
     "Ben 10": [
@@ -10613,6 +10631,15 @@
         "author": "Shen And Cyber",
         "published": "2026-12-05 02:50 UTC",
         "published_at": 1796439050,
+        "summary": ""
+      },
+      {
+        "id": "cQDM6BYknHU",
+        "title": "The WORST Ben 10 Fan Series EVER?! | E-10 Horizons (Ben 10)",
+        "link": "https://www.youtube.com/watch?v=cQDM6BYknHU",
+        "author": "AstroEvada",
+        "published": "2027-01-01 03:40 UTC",
+        "published_at": 1798774844,
         "summary": ""
       }
     ],
@@ -26227,10 +26254,10 @@
     "Reverend Insanity": 1798863041.9886334,
     "Lord of the Mysteries": 1798863044.8945904,
     "Roblox": 1798863050.3395133,
-    "Minecraft": 1798860716.4328814,
-    "Wuthering Waves": 1798860731.4552906,
-    "Doraemon": 1798861240.459084,
-    "Ben 10": 1798861244.943166,
+    "Minecraft": 1798863638.8943439,
+    "Wuthering Waves": 1798863641.1159277,
+    "Doraemon": 1798863643.6794357,
+    "Ben 10": 1798863646.1561759,
     "Pokémon": 1798861249.0085347,
     "Tensura": 1798861252.104557,
     "Oshi no Ko": 1798861837.2061718,
@@ -26238,5 +26265,5 @@
     "Power Rangers": 1798861843.4109461,
     "Short Drama": 1798861848.8491282
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
