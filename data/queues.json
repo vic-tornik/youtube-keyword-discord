@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "sXJmz723RJM",
-        "title": "Reverend Insanity Chapter 227",
-        "link": "https://www.youtube.com/watch?v=sXJmz723RJM",
-        "author": "Novel Wave",
-        "published": "2025-12-29 14:01 UTC",
-        "published_at": 1767016874,
-        "summary": ""
-      },
-      {
         "id": "V4th90ANfpE",
         "title": "Reverend Insanity Chapter 871",
         "link": "https://www.youtube.com/watch?v=V4th90ANfpE",
@@ -1260,18 +1251,18 @@
         "published": "2026-01-01 19:50 UTC",
         "published_at": 1767297047,
         "summary": ""
+      },
+      {
+        "id": "SBzCEXXk6Ck",
+        "title": "He Follows a Drunk Worm to a Secret Cave | Reverend Insanity Chapter 14",
+        "link": "https://www.youtube.com/watch?v=SBzCEXXk6Ck",
+        "author": "Dao Toons",
+        "published": "2027-01-02 01:35 UTC",
+        "published_at": 1798853712,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
-      {
-        "id": "VAq7FIFN5gI",
-        "title": "Lord of Mysteries 1/13 ANIME COMPLETO En Español Latino HD",
-        "link": "https://www.youtube.com/watch?v=VAq7FIFN5gI",
-        "author": "maokail",
-        "published": "2025-12-29 18:11 UTC",
-        "published_at": 1767031863,
-        "summary": ""
-      },
       {
         "id": "LrCPp7pIEHM",
         "title": "KLEIN DRINKS THE SEERS POTION🔥 LORD OF MYSTERIES!",
@@ -2345,15 +2336,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "_sNqlPM6ypA",
-        "title": "This Roblox Player Went Missing",
-        "link": "https://www.youtube.com/watch?v=_sNqlPM6ypA",
-        "author": "CaylusBlox Movies",
-        "published": "2026-12-28 16:11 UTC",
-        "published_at": 1798474264,
-        "summary": ""
-      },
       {
         "id": "-u8hecNoKig",
         "title": "Is This The NEW DRESS TO IMPRESS? (ROBLOX THRIFT OFF)",
@@ -4143,6 +4125,15 @@
         "author": "Lurkanim",
         "published": "2027-01-01 04:10 UTC",
         "published_at": 1798776651,
+        "summary": ""
+      },
+      {
+        "id": "5TwSAPAdX6c",
+        "title": "HE IS NOT HUMAN IN ROBLOX ANOMALY SCHOOL ROBLOX !!",
+        "link": "https://www.youtube.com/watch?v=5TwSAPAdX6c",
+        "author": "Shivang Mini",
+        "published": "2027-01-01 10:00 UTC",
+        "published_at": 1798797656,
         "summary": ""
       }
     ],
@@ -18334,15 +18325,6 @@
     ],
     "Harry Potter": [
       {
-        "id": "sENS4qfKq8A",
-        "title": "The Problem With Magic In Harry Potter",
-        "link": "https://www.youtube.com/watch?v=sENS4qfKq8A",
-        "author": "The Harry Plotter",
-        "published": "2026-10-29 14:31 UTC",
-        "published_at": 1793284278,
-        "summary": ""
-      },
-      {
         "id": "VVJ9-qlYaxE",
         "title": "The Original Harry Potter Cast Reacts To New Harry Potter Series",
         "link": "https://www.youtube.com/watch?v=VVJ9-qlYaxE",
@@ -26241,10 +26223,10 @@
     "Omniscient Reader": 1798857076.9167786,
     "Harry Potter": 1798857092.4621656,
     "Marvel": 1798857110.300136,
-    "Academy Genius Blinker": 1798854667.2855854,
-    "Reverend Insanity": 1798854675.8046868,
-    "Lord of the Mysteries": 1798855254.8324313,
-    "Roblox": 1798855258.3012357,
+    "Academy Genius Blinker": 1798857650.7628558,
+    "Reverend Insanity": 1798857666.044968,
+    "Lord of the Mysteries": 1798857681.3555257,
+    "Roblox": 1798857697.9448066,
     "Minecraft": 1798855262.111984,
     "Wuthering Waves": 1798855272.517476,
     "Doraemon": 1798855841.9592245,
@@ -26256,5 +26238,5 @@
     "Power Rangers": 1798856470.345691,
     "Short Drama": 1798856475.8432198
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
