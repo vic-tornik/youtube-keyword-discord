@@ -5941,15 +5941,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "k1ePlI531oM",
-        "title": "Can a Threnodian Actually Die? | Wuthering Waves Analysis",
-        "link": "https://www.youtube.com/watch?v=k1ePlI531oM",
-        "author": "KlemenTime",
-        "published": "2026-12-29 14:20 UTC",
-        "published_at": 1798554052,
-        "summary": ""
-      },
-      {
         "id": "Q8-o18r3ojU",
         "title": "Wuthering Waves 4.0 Changes EVERYTHING",
         "link": "https://www.youtube.com/watch?v=Q8-o18r3ojU",
@@ -7743,15 +7734,6 @@
     ],
     "Doraemon": [
       {
-        "id": "NvpDazEWQaw",
-        "title": "Doraemon new episode in hindi | Doraemon Cartoon",
-        "link": "https://www.youtube.com/watch?v=NvpDazEWQaw",
-        "author": "Doraemon Cartoon",
-        "published": "2026-12-19 15:31 UTC",
-        "published_at": 1797694314,
-        "summary": ""
-      },
-      {
         "id": "fsKew_L6pBU",
         "title": "Doraemon: The Antarctica Adventure 🐧❄️ | Full Movie in Telugu | Doraemon Telugu",
         "link": "https://www.youtube.com/watch?v=fsKew_L6pBU",
@@ -9319,15 +9301,6 @@
       }
     ],
     "Ben 10": [
-      {
-        "id": "d1Jea_pc59k",
-        "title": "Ben 10 × Invincible | Ben 10 vs. the Viltrumite Invasion",
-        "link": "https://www.youtube.com/watch?v=d1Jea_pc59k",
-        "author": "WhosGonnaSayIt",
-        "published": "2026-12-29 09:57 UTC",
-        "published_at": 1798538264,
-        "summary": ""
-      },
       {
         "id": "qevrf9k8SGs",
         "title": "Every Ben 10 Alien in Real Life Part 2 — Ultimate Aliens Reimagined",
@@ -17365,6 +17338,15 @@
         "published": "2026-10-01 22:40 UTC",
         "published_at": 1790894442,
         "summary": ""
+      },
+      {
+        "id": "JLdVjDs6ahQ",
+        "title": "What Happens After Elbaph?| Explained by a Native Japanese Speaker",
+        "link": "https://www.youtube.com/watch?v=JLdVjDs6ahQ",
+        "author": "LunaPienArt - Japanese Translator",
+        "published": "2027-01-01 17:10 UTC",
+        "published_at": 1798823436,
+        "summary": ""
       }
     ],
     "Omniscient Reader": [
@@ -18393,6 +18375,24 @@
         "published": "2027-01-01 20:30 UTC",
         "published_at": 1798835447,
         "summary": ""
+      },
+      {
+        "id": "X1LlBfKk9K8",
+        "title": "Omniscient Reader Chapters 41-45 Explained | Jihye Gains the Great Admiral's Stigma! | Episode 9",
+        "link": "https://www.youtube.com/watch?v=X1LlBfKk9K8",
+        "author": "THE LAST PUPPETEER",
+        "published": "2027-01-01 15:10 UTC",
+        "published_at": 1798816241,
+        "summary": ""
+      },
+      {
+        "id": "GQb8qFyekf8",
+        "title": "| omniscient reader's viewpoint react to Kim Dokja past | orv | 2X | 🇷🇺/🇬🇧 |",
+        "link": "https://www.youtube.com/watch?v=GQb8qFyekf8",
+        "author": "-ˏˋ𝘔𝘪𝘺𝘢 𝘱𝘢𝘮𝘦𝘭𝘰",
+        "published": "2026-09-02 00:10 UTC",
+        "published_at": 1788307841,
+        "summary": "Miya pamelo presents a reaction video where characters from Omniscient Reader's Viewpoint explore the complex and challenging history of Kim Dokja. This compilation uses intense music and visual edits to reflect on the deep emotional burdens and personal struggles faced throughout the protagonist's life."
       }
     ],
     "Harry Potter": [
@@ -20032,6 +20032,15 @@
         "author": "HBO Max Latinoamérica",
         "published": "2026-12-25 23:30 UTC",
         "published_at": 1798241450,
+        "summary": ""
+      },
+      {
+        "id": "clr-0TtK5BI",
+        "title": "The Complete Harry Potter Timeline Explained in 3 Hours",
+        "link": "https://www.youtube.com/watch?v=clr-0TtK5BI",
+        "author": "Dragon Explains",
+        "published": "2026-10-02 00:20 UTC",
+        "published_at": 1790900452,
         "summary": ""
       }
     ],
@@ -26291,10 +26300,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798848637.2376487,
-    "Omniscient Reader": 1798848639.8432894,
-    "Harry Potter": 1798849252.9775972,
-    "Marvel": 1798849256.6156933,
+    "One Piece": 1798851656.7157004,
+    "Omniscient Reader": 1798851659.2511744,
+    "Harry Potter": 1798851662.500199,
+    "Marvel": 1798851668.2174547,
     "Academy Genius Blinker": 1798849260.4128973,
     "Reverend Insanity": 1798849264.1953883,
     "Lord of the Mysteries": 1798849847.0711226,
@@ -26310,5 +26319,5 @@
     "Power Rangers": 1798851047.4029677,
     "Short Drama": 1798851052.9798477
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
