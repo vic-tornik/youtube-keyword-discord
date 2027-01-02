@@ -24404,6 +24404,15 @@
         "published": "2027-01-02 04:07 UTC",
         "published_at": 1798862845,
         "summary": ""
+      },
+      {
+        "id": "aGxVtz9nXMs",
+        "title": "Power Rangers Ninja Storm First Battle | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=aGxVtz9nXMs",
+        "author": "Power Rangers Official",
+        "published": "2020-01-02 06:51 UTC",
+        "published_at": 1577947881,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26210,8 +26219,8 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798873289.1275375,
-    "Omniscient Reader": 1798873304.1303675,
+    "One Piece": 1798875706.039617,
+    "Omniscient Reader": 1798875721.267867,
     "Harry Potter": 1798873319.139891,
     "Marvel": 1798873334.146501,
     "Academy Genius Blinker": 1798873855.3464644,
@@ -26226,8 +26235,8 @@
     "Tensura": 1798875056.6486855,
     "Oshi no Ko": 1798875059.2502072,
     "Sword of Coming": 1798875061.4403918,
-    "Power Rangers": 1798872681.3184972,
-    "Short Drama": 1798872717.9866908
+    "Power Rangers": 1798875653.981389,
+    "Short Drama": 1798875690.3462908
   },
-  "next_discovery_keyword_index": 16
+  "next_discovery_keyword_index": 2
 }
