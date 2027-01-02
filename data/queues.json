@@ -14283,6 +14283,15 @@
         "published": "2024-01-02 12:01 UTC",
         "published_at": 1704196867,
         "summary": ""
+      },
+      {
+        "id": "FYHK8ly_TUg",
+        "title": "[Karaoke] Idol - YOASOBI　【Oshi No Ko】 OP",
+        "link": "https://www.youtube.com/watch?v=FYHK8ly_TUg",
+        "author": "KWAIRU",
+        "published": "2024-01-02 13:30 UTC",
+        "published_at": 1704202255,
+        "summary": ""
       }
     ],
     "Sword of Coming": [
@@ -24305,6 +24314,15 @@
         "published": "2026-11-02 12:50 UTC",
         "published_at": 1793623840,
         "summary": ""
+      },
+      {
+        "id": "aSoRkf3AvIA",
+        "title": "Power Rangers Jungle Fury Full Season | Episodes 1-38 | 🔴 LIVE 24/7 | Power Rangers Official",
+        "link": "https://www.youtube.com/watch?v=aSoRkf3AvIA",
+        "author": "Power Rangers Official",
+        "published": "2026-01-02 12:50 UTC",
+        "published_at": 1767358240,
+        "summary": ""
       }
     ],
     "Short Drama": [
@@ -26125,10 +26143,10 @@
     "Ben 10": 1798899092.2833285,
     "Pokémon": 1798899107.289726,
     "Tensura": 1798899122.2961218,
-    "Oshi no Ko": 1798896655.050962,
-    "Sword of Coming": 1798896657.0843272,
-    "Power Rangers": 1798896853.8147125,
-    "Short Drama": 1798896890.21848
+    "Oshi no Ko": 1798899637.7563047,
+    "Sword of Coming": 1798899639.5969338,
+    "Power Rangers": 1798899641.339881,
+    "Short Drama": 1798899645.6222558
   },
-  "next_discovery_keyword_index": 14
+  "next_discovery_keyword_index": 0
 }
