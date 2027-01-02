@@ -7685,6 +7685,24 @@
         "published": "2026-12-31 05:50 UTC",
         "published_at": 1798696244,
         "summary": ""
+      },
+      {
+        "id": "eGRf2hBAM8U",
+        "title": "Wuthering Waves Story Cinematics | A Heart Born of a Lie",
+        "link": "https://www.youtube.com/watch?v=eGRf2hBAM8U",
+        "author": "Wuthering Waves",
+        "published": "2027-01-02 05:30 UTC",
+        "published_at": 1798867858,
+        "summary": ""
+      },
+      {
+        "id": "alo2kVTNqz0",
+        "title": "VIEWER'S MATRIX PILOTING SPEEDRUN | WUTHERING WAVES",
+        "link": "https://www.youtube.com/watch?v=alo2kVTNqz0",
+        "author": "JulleeusCH",
+        "published": "2027-01-01 18:30 UTC",
+        "published_at": 1798828258,
+        "summary": ""
       }
     ],
     "Doraemon": [
@@ -26236,10 +26254,10 @@
     "Reverend Insanity": 1798873870.9198108,
     "Lord of the Mysteries": 1798873886.16722,
     "Roblox": 1798873901.601467,
-    "Minecraft": 1798871456.226556,
-    "Wuthering Waves": 1798871459.522937,
-    "Doraemon": 1798872044.8457582,
-    "Ben 10": 1798872048.000176,
+    "Minecraft": 1798874442.525745,
+    "Wuthering Waves": 1798874444.8978732,
+    "Doraemon": 1798874446.987019,
+    "Ben 10": 1798874449.8326583,
     "Pokémon": 1798872054.9308617,
     "Tensura": 1798872071.7657268,
     "Oshi no Ko": 1798872650.2569518,
@@ -26247,5 +26265,5 @@
     "Power Rangers": 1798872681.3184972,
     "Short Drama": 1798872717.9866908
   },
-  "next_discovery_keyword_index": 8
+  "next_discovery_keyword_index": 12
 }
