@@ -5901,6 +5901,15 @@
         "published": "2027-01-02 00:50 UTC",
         "published_at": 1798851041,
         "summary": ""
+      },
+      {
+        "id": "VccV4MesH9E",
+        "title": "locking in for 2027...",
+        "link": "https://www.youtube.com/watch?v=VccV4MesH9E",
+        "author": "Freshlol",
+        "published": "2027-01-01 21:20 UTC",
+        "published_at": 1798838441,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7693,6 +7702,15 @@
         "author": "JulleeusCH",
         "published": "2027-01-01 18:30 UTC",
         "published_at": 1798828258,
+        "summary": ""
+      },
+      {
+        "id": "nTGnCC0WtPA",
+        "title": "CAIRN IS ABSOLUTELY INSANE | 4.1 Resonator Reveal",
+        "link": "https://www.youtube.com/watch?v=nTGnCC0WtPA",
+        "author": "Saintontas",
+        "published": "2026-12-30 07:20 UTC",
+        "published_at": 1798615245,
         "summary": ""
       }
     ],
@@ -26189,10 +26207,10 @@
     "Marvel": 1798876318.9539702,
     "Academy Genius Blinker": 1798876333.965562,
     "Reverend Insanity": 1798876348.9683971,
-    "Lord of the Mysteries": 1798873886.16722,
-    "Roblox": 1798873901.601467,
-    "Minecraft": 1798874442.525745,
-    "Wuthering Waves": 1798874444.8978732,
+    "Lord of the Mysteries": 1798876855.7904544,
+    "Roblox": 1798876859.344973,
+    "Minecraft": 1798876861.8946934,
+    "Wuthering Waves": 1798876864.1458075,
     "Doraemon": 1798874446.987019,
     "Ben 10": 1798874449.8326583,
     "Pokémon": 1798875055.8770945,
@@ -26202,5 +26220,5 @@
     "Power Rangers": 1798875653.981389,
     "Short Drama": 1798875690.3462908
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
