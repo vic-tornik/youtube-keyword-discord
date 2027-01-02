@@ -2301,15 +2301,6 @@
     ],
     "Roblox": [
       {
-        "id": "hGKmlOWZCXA",
-        "title": "EXPLORING the LORE of FATAL BABOONS...",
-        "link": "https://www.youtube.com/watch?v=hGKmlOWZCXA",
-        "author": "Flush",
-        "published": "2026-12-27 16:11 UTC",
-        "published_at": 1798387864,
-        "summary": ""
-      },
-      {
         "id": "kt3qhZoOkhU",
         "title": "Your BLOOD Decides Your Rank (Roblox Movie)",
         "link": "https://www.youtube.com/watch?v=kt3qhZoOkhU",
@@ -4098,6 +4089,15 @@
         "author": "CaylusBlox",
         "published": "2027-01-01 23:41 UTC",
         "published_at": 1798846890,
+        "summary": ""
+      },
+      {
+        "id": "2OEAYCiNAq8",
+        "title": "i should’ve never adopted this dog.. (Roblox)",
+        "link": "https://www.youtube.com/watch?v=2OEAYCiNAq8",
+        "author": "GWK",
+        "published": "2027-01-01 19:10 UTC",
+        "published_at": 1798830648,
         "summary": ""
       }
     ],
@@ -26171,10 +26171,10 @@
     "Marvel": 1798865438.3362353,
     "Academy Genius Blinker": 1798865441.1150696,
     "Reverend Insanity": 1798865445.131318,
-    "Lord of the Mysteries": 1798863044.8945904,
-    "Roblox": 1798863050.3395133,
-    "Minecraft": 1798863638.8943439,
-    "Wuthering Waves": 1798863641.1159277,
+    "Lord of the Mysteries": 1798866055.9688294,
+    "Roblox": 1798866060.641851,
+    "Minecraft": 1798866065.9266274,
+    "Wuthering Waves": 1798866069.9936364,
     "Doraemon": 1798863643.6794357,
     "Ben 10": 1798863646.1561759,
     "Pokémon": 1798864261.8117547,
@@ -26184,5 +26184,5 @@
     "Power Rangers": 1798864844.404262,
     "Short Drama": 1798864847.4877415
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
