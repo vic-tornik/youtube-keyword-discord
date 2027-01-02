@@ -4108,18 +4108,18 @@
         "published": "2027-01-01 10:00 UTC",
         "published_at": 1798797656,
         "summary": ""
+      },
+      {
+        "id": "6r4L1VB10Fc",
+        "title": "Finding Every Anomaly in School.. (ROBLOX)",
+        "link": "https://www.youtube.com/watch?v=6r4L1VB10Fc",
+        "author": "CaylusBlox",
+        "published": "2027-01-01 23:41 UTC",
+        "published_at": 1798846890,
+        "summary": ""
       }
     ],
     "Minecraft": [
-      {
-        "id": "BvzY-NUdYXw",
-        "title": "Trapping My Friends in a 1x1 Block World in Minecraft",
-        "link": "https://www.youtube.com/watch?v=BvzY-NUdYXw",
-        "author": "BeckBroJack",
-        "published": "2026-12-28 20:31 UTC",
-        "published_at": 1798489883,
-        "summary": ""
-      },
       {
         "id": "yWCEkEaZYpE",
         "title": "The best AI for making Minecraft Hacks",
@@ -21731,15 +21731,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "S1Rg_gvP1eo",
-        "title": "Magic Academy's Genius Blinker | HE HAD THE WORST SKILL IN THE GAME... UNTIL HE BROKE IT! ⚡",
-        "link": "https://www.youtube.com/watch?v=S1Rg_gvP1eo",
-        "author": "cueXM",
-        "published": "2026-08-29 21:30 UTC",
-        "published_at": 1788039054,
-        "summary": ""
-      },
-      {
         "id": "muqPPFkIiuI",
         "title": "MAGB React to Baek Yusol as Ronan From Academy genius swordsman [2x Speed]",
         "link": "https://www.youtube.com/watch?v=muqPPFkIiuI",
@@ -22632,15 +22623,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "EVMjZKZMmLM",
-        "title": "What if YOU Were In The World Of Power Rangers S.P.D?",
-        "link": "https://www.youtube.com/watch?v=EVMjZKZMmLM",
-        "author": "If What Verse",
-        "published": "2026-12-29 17:20 UTC",
-        "published_at": 1798564852,
-        "summary": ""
-      },
       {
         "id": "Qn9oyF2VNcI",
         "title": "🔴 LIVE 24/7 | Power Rangers Jungle Fury ⚡️Full Season Episodes 1–38 | Power Rangers Official",
@@ -26241,10 +26223,10 @@
     "Omniscient Reader": 1798862498.29739,
     "Harry Potter": 1798862513.3044937,
     "Marvel": 1798862528.3050067,
-    "Academy Genius Blinker": 1798860121.663792,
-    "Reverend Insanity": 1798860136.6708686,
-    "Lord of the Mysteries": 1798860686.3919077,
-    "Roblox": 1798860701.412207,
+    "Academy Genius Blinker": 1798863039.2109644,
+    "Reverend Insanity": 1798863041.9886334,
+    "Lord of the Mysteries": 1798863044.8945904,
+    "Roblox": 1798863050.3395133,
     "Minecraft": 1798860716.4328814,
     "Wuthering Waves": 1798860731.4552906,
     "Doraemon": 1798861240.459084,
@@ -26256,5 +26238,5 @@
     "Power Rangers": 1798861843.4109461,
     "Short Drama": 1798861848.8491282
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
