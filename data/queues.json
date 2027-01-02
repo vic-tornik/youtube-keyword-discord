@@ -4090,6 +4090,15 @@
         "published": "2027-01-01 23:40 UTC",
         "published_at": 1798846845,
         "summary": ""
+      },
+      {
+        "id": "nMrxeHzhsek",
+        "title": "I Made TRILLIONS Building MAX Oil Tycoon in Roblox!",
+        "link": "https://www.youtube.com/watch?v=nMrxeHzhsek",
+        "author": "Quacks",
+        "published": "2027-01-01 23:10 UTC",
+        "published_at": 1798845051,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -5883,6 +5892,15 @@
         "published": "2027-01-02 02:30 UTC",
         "published_at": 1798857050,
         "summary": ""
+      },
+      {
+        "id": "d6d0E4oEtqc",
+        "title": "The SCARIEST Horror Mod on Minecraft Bedrock Just Updated...",
+        "link": "https://www.youtube.com/watch?v=d6d0E4oEtqc",
+        "author": "Evident",
+        "published": "2027-01-01 23:20 UTC",
+        "published_at": 1798845636,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7675,6 +7693,15 @@
         "author": "Wuthering Waves",
         "published": "2026-09-02 09:30 UTC",
         "published_at": 1788341454,
+        "summary": ""
+      },
+      {
+        "id": "QX7Gg3PDH-w",
+        "title": "Traces Of Past : Normal & Hard Diffculty [DAY 3] Wuthering Waves 4.0 New Event #wutheringwaves",
+        "link": "https://www.youtube.com/watch?v=QX7Gg3PDH-w",
+        "author": "ItsOnlyGacha",
+        "published": "2027-01-01 21:20 UTC",
+        "published_at": 1798838440,
         "summary": ""
       }
     ],
@@ -26117,10 +26144,10 @@
     "Marvel": 1798887041.0554986,
     "Academy Genius Blinker": 1798887043.1682851,
     "Reverend Insanity": 1798887046.3928843,
-    "Lord of the Mysteries": 1798884648.8368084,
-    "Roblox": 1798884652.6679626,
-    "Minecraft": 1798885237.9180129,
-    "Wuthering Waves": 1798885240.347245,
+    "Lord of the Mysteries": 1798887671.2714615,
+    "Roblox": 1798887673.90773,
+    "Minecraft": 1798887676.4895792,
+    "Wuthering Waves": 1798887679.086277,
     "Doraemon": 1798885242.1364532,
     "Ben 10": 1798885244.1351306,
     "Pokémon": 1798885865.6412654,
@@ -26130,5 +26157,5 @@
     "Power Rangers": 1798886440.2974267,
     "Short Drama": 1798886442.783815
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
