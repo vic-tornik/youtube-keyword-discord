@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "yoDsW4yXcHI",
-        "title": "Reverend Insanity Chapter 1749",
-        "link": "https://www.youtube.com/watch?v=yoDsW4yXcHI",
-        "author": "Novel Wave",
-        "published": "2026-08-29 17:31 UTC",
-        "published_at": 1788024670,
-        "summary": ""
-      },
-      {
         "id": "oFil8SGnP1Y",
         "title": "Reverend Insanity Chapter 1693",
         "link": "https://www.youtube.com/watch?v=oFil8SGnP1Y",
@@ -1246,15 +1237,6 @@
     ],
     "Lord of the Mysteries": [
       {
-        "id": "F3JkHFAEJUs",
-        "title": "😱 Adam Is Always Watching | Lord of Mysteries Reaction",
-        "link": "https://www.youtube.com/watch?v=F3JkHFAEJUs",
-        "author": "KhunShawn",
-        "published": "2026-12-26 20:10 UTC",
-        "published_at": 1798315858,
-        "summary": ""
-      },
-      {
         "id": "MJLH070nUxk",
         "title": "Lord of the Mysteries — What Grows in the Dark | Season 1 Trailer | Dark Fantasy AI Film",
         "link": "https://www.youtube.com/watch?v=MJLH070nUxk",
@@ -2291,15 +2273,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "SOrWwK2T-ng",
-        "title": "😳 I Could Feel EVERYTHING My Crush Felt! 💓 Roblox TTS Story",
-        "link": "https://www.youtube.com/watch?v=SOrWwK2T-ng",
-        "author": "Roblox LEO",
-        "published": "2026-12-08 16:11 UTC",
-        "published_at": 1796746264,
-        "summary": ""
-      },
       {
         "id": "_caxs5K4cS0",
         "title": "In This Town—In This Town Roblox Stories–(1 HOUR)",
@@ -18199,15 +18172,6 @@
     ],
     "Harry Potter": [
       {
-        "id": "jvDK4MpN3P0",
-        "title": "TV Critic REFUSES To Review New Harry Potter Show (For DUMBEST Reason!)",
-        "link": "https://www.youtube.com/watch?v=jvDK4MpN3P0",
-        "author": "Brad Polumbo",
-        "published": "2026-12-28 22:01 UTC",
-        "published_at": 1798495271,
-        "summary": ""
-      },
-      {
         "id": "H23kR0frpI8",
         "title": "HBO Original Harry Potter and the Philosopher’s Stone - Official Trailer | HBO Max on Prime Video",
         "link": "https://www.youtube.com/watch?v=H23kR0frpI8",
@@ -19843,6 +19807,15 @@
         "author": "Corny Costner",
         "published": "2026-12-02 06:20 UTC",
         "published_at": 1796192443,
+        "summary": ""
+      },
+      {
+        "id": "CSvqbS1wvec",
+        "title": "The New Harry Potter Is Exactly Like The Books Finally",
+        "link": "https://www.youtube.com/watch?v=CSvqbS1wvec",
+        "author": "Ai Ruins Everything",
+        "published": "2027-01-01 08:31 UTC",
+        "published_at": 1798792278,
         "summary": ""
       }
     ],
@@ -26158,10 +26131,10 @@
   "last_discovered_at": {
     "One Piece": 1798881045.5353315,
     "Omniscient Reader": 1798881047.4247193,
-    "Harry Potter": 1798878680.0892367,
-    "Marvel": 1798878682.372623,
-    "Academy Genius Blinker": 1798879238.1250377,
-    "Reverend Insanity": 1798879240.052725,
+    "Harry Potter": 1798881639.5056243,
+    "Marvel": 1798881641.6746285,
+    "Academy Genius Blinker": 1798881643.5922196,
+    "Reverend Insanity": 1798881645.3029697,
     "Lord of the Mysteries": 1798879242.0117428,
     "Roblox": 1798879244.894582,
     "Minecraft": 1798879865.6039875,
@@ -26175,5 +26148,5 @@
     "Power Rangers": 1798881040.0562398,
     "Short Drama": 1798881043.261797
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
