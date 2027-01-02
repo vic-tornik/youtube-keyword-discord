@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "DYFBDnWWSKA",
-        "title": "[ENG DUB] REVEREND INSANITY EP.1 - The Demonic Rebirth | 3D CG Series",
-        "link": "https://www.youtube.com/watch?v=DYFBDnWWSKA",
-        "author": "Pink Piglet Animation",
-        "published": "2026-06-29 18:10 UTC",
-        "published_at": 1782756658,
-        "summary": ""
-      },
-      {
         "id": "BjD0VE-G5pI",
         "title": "Reverend Insanity Chapter 1573",
         "link": "https://www.youtube.com/watch?v=BjD0VE-G5pI",
@@ -1242,18 +1233,18 @@
         "published": "2027-01-02 07:10 UTC",
         "published_at": 1798873843,
         "summary": ""
+      },
+      {
+        "id": "JlJcERXzI0U",
+        "title": "The Brother Nobody Looked At | Reverend Insanity Chapter 6",
+        "link": "https://www.youtube.com/watch?v=JlJcERXzI0U",
+        "author": "Dao Toons",
+        "published": "2026-12-26 10:50 UTC",
+        "published_at": 1798282246,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
-      {
-        "id": "ZrLC3a7JcUs",
-        "title": "THE CREATOR IS BEING BORN?!? - [Lord of Mysteries Reaction Ep 12 & 13]",
-        "link": "https://www.youtube.com/watch?v=ZrLC3a7JcUs",
-        "author": "DylanLight55 TV",
-        "published": "2026-12-22 20:10 UTC",
-        "published_at": 1797970258,
-        "summary": ""
-      },
       {
         "id": "hqydga-xSMA",
         "title": "lost in the gray fog - Ambience Lord of the Mysteries",
@@ -2300,15 +2291,6 @@
       }
     ],
     "Roblox": [
-      {
-        "id": "aQv0H3iGy_s",
-        "title": "CURSED Roblox Memes🥀😭",
-        "link": "https://www.youtube.com/watch?v=aQv0H3iGy_s",
-        "author": "MANDO",
-        "published": "2026-07-29 16:11 UTC",
-        "published_at": 1785341464,
-        "summary": ""
-      },
       {
         "id": "RrFEfY9cYIs",
         "title": "You Might Get F*cking Hacked",
@@ -4098,6 +4080,15 @@
         "author": "Quacks",
         "published": "2027-01-01 23:10 UTC",
         "published_at": 1798845051,
+        "summary": ""
+      },
+      {
+        "id": "lbtpRQoWEng",
+        "title": "I Became A Teacher In Roblox..",
+        "link": "https://www.youtube.com/watch?v=lbtpRQoWEng",
+        "author": "Foltyn",
+        "published": "2027-01-01 18:01 UTC",
+        "published_at": 1798826472,
         "summary": ""
       }
     ],
@@ -18190,15 +18181,6 @@
     ],
     "Harry Potter": [
       {
-        "id": "ao8s1JSHqH8",
-        "title": "Nighttime at Hogwarts | Compilation | Harry Potter",
-        "link": "https://www.youtube.com/watch?v=ao8s1JSHqH8",
-        "author": "Harry Potter",
-        "published": "2026-07-29 16:01 UTC",
-        "published_at": 1785340871,
-        "summary": ""
-      },
-      {
         "id": "dM2absiAvc4",
         "title": "Harry Potter Series Has RECORD Ratings As Woke Trans Boycott Fails AGAIN",
         "link": "https://www.youtube.com/watch?v=dM2absiAvc4",
@@ -26151,10 +26133,10 @@
     "Omniscient Reader": 1798889451.6304123,
     "Harry Potter": 1798889454.9562347,
     "Marvel": 1798889461.9477444,
-    "Academy Genius Blinker": 1798887043.1682851,
-    "Reverend Insanity": 1798887046.3928843,
-    "Lord of the Mysteries": 1798887671.2714615,
-    "Roblox": 1798887673.90773,
+    "Academy Genius Blinker": 1798890041.002793,
+    "Reverend Insanity": 1798890043.7407098,
+    "Lord of the Mysteries": 1798890045.7731369,
+    "Roblox": 1798890048.4116077,
     "Minecraft": 1798887676.4895792,
     "Wuthering Waves": 1798887679.086277,
     "Doraemon": 1798888244.6498806,
@@ -26166,5 +26148,5 @@
     "Power Rangers": 1798888840.2715225,
     "Short Drama": 1798888843.3484135
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
