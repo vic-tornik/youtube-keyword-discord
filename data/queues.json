@@ -1233,6 +1233,15 @@
         "published": "2026-01-02 05:40 UTC",
         "published_at": 1767332438,
         "summary": ""
+      },
+      {
+        "id": "F2J6Ra3zd58",
+        "title": "Fang Yuan got exposed... ",
+        "link": "https://www.youtube.com/watch?v=F2J6Ra3zd58",
+        "author": "Shadow Sect",
+        "published": "2027-01-01 06:20 UTC",
+        "published_at": 1798784453,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -4080,6 +4089,15 @@
         "author": "LuminatiGames",
         "published": "2027-01-01 19:40 UTC",
         "published_at": 1798832442,
+        "summary": ""
+      },
+      {
+        "id": "LkVb6Zn5vVI",
+        "title": "I Can't Drive To Save My Life... (Roblox Funny Moments)",
+        "link": "https://www.youtube.com/watch?v=LkVb6Zn5vVI",
+        "author": "Sonu Roy",
+        "published": "2027-01-02 06:21 UTC",
+        "published_at": 1798870911,
         "summary": ""
       }
     ],
@@ -26214,10 +26232,10 @@
     "Omniscient Reader": 1798873304.1303675,
     "Harry Potter": 1798873319.139891,
     "Marvel": 1798873334.146501,
-    "Academy Genius Blinker": 1798870850.0932589,
-    "Reverend Insanity": 1798870852.6088219,
-    "Lord of the Mysteries": 1798871447.2558453,
-    "Roblox": 1798871451.6250527,
+    "Academy Genius Blinker": 1798873855.3464644,
+    "Reverend Insanity": 1798873870.9198108,
+    "Lord of the Mysteries": 1798873886.16722,
+    "Roblox": 1798873901.601467,
     "Minecraft": 1798871456.226556,
     "Wuthering Waves": 1798871459.522937,
     "Doraemon": 1798872044.8457582,
@@ -26229,5 +26247,5 @@
     "Power Rangers": 1798872681.3184972,
     "Short Drama": 1798872717.9866908
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }
