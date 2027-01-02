@@ -10636,15 +10636,6 @@
     ],
     "Pokémon": [
       {
-        "id": "3FOqRvkr-Rg",
-        "title": "Every Pokémon Vs Their Modern Counterpart",
-        "link": "https://www.youtube.com/watch?v=3FOqRvkr-Rg",
-        "author": "JPR",
-        "published": "2026-12-19 15:50 UTC",
-        "published_at": 1797695450,
-        "summary": ""
-      },
-      {
         "id": "dVptaGMFzVc",
         "title": "Losing Its Lustrous! | POKÉMON FULL EPISODE 44 | Season 11",
         "link": "https://www.youtube.com/watch?v=dVptaGMFzVc",
@@ -12438,15 +12429,6 @@
     ],
     "Tensura": [
       {
-        "id": "6epeDsWkyOY",
-        "title": "Tensura : Diablo Vs Feldway Vol 22 Fan animation AI (Focus on Diablo and Feldway fight)",
-        "link": "https://www.youtube.com/watch?v=6epeDsWkyOY",
-        "author": "CelestinAuRSA",
-        "published": "2026-12-20 16:31 UTC",
-        "published_at": 1797784286,
-        "summary": ""
-      },
-      {
         "id": "s-UNrqyfiFU",
         "title": "Can Rimuru Solo Re:Zero? It Isn't Close (Tensura vs Re:Zero)",
         "link": "https://www.youtube.com/watch?v=s-UNrqyfiFU",
@@ -13330,15 +13312,6 @@
       }
     ],
     "Oshi no Ko": [
-      {
-        "id": "uZDyBiOksE0",
-        "title": "I'm good - Ai Hoshino \"Oshi no ko\" [Edit/AMV]",
-        "link": "https://www.youtube.com/watch?v=uZDyBiOksE0",
-        "author": "Axen AMV",
-        "published": "2023-12-29 15:01 UTC",
-        "published_at": 1703862096,
-        "summary": ""
-      },
       {
         "id": "-5S6SRdeeYg",
         "title": "Oshi no Ko 「 AMV 」Firework",
@@ -14358,15 +14331,6 @@
       }
     ],
     "Sword of Coming": [
-      {
-        "id": "2kTS9Oppdh0",
-        "title": "Swords Of Gods Season 2 Part 1 Explained in Hindi | Swords Of Coming S2 in Hindi | @ExplainerZuMu  ",
-        "link": "https://www.youtube.com/watch?v=2kTS9Oppdh0",
-        "author": "Explainer ZuMu",
-        "published": "2025-12-29 14:21 UTC",
-        "published_at": 1767018091,
-        "summary": ""
-      },
       {
         "id": "U46-abZthFI",
         "title": "អមតៈភាពនៃដាវឈិនភីងអាន EP06 / Jian Lai / Sword Of Coming សម្រាយរឿង",
@@ -24458,18 +24422,18 @@
         "published": "2019-01-02 00:10 UTC",
         "published_at": 1546387832,
         "summary": ""
+      },
+      {
+        "id": "h65tnmua3Lo",
+        "title": "Morphin Master | Dino Fury S2 | S29 E15 | PRCLIPS",
+        "link": "https://www.youtube.com/watch?v=h65tnmua3Lo",
+        "author": "Power Rangers Clips",
+        "published": "2026-08-02 01:40 UTC",
+        "published_at": 1785634838,
+        "summary": ""
       }
     ],
     "Short Drama": [
-      {
-        "id": "oayhM2i1MCA",
-        "title": "[RomCom] I met my ex-girlfriend on the train [Manga Dub]",
-        "link": "https://www.youtube.com/watch?v=oayhM2i1MCA",
-        "author": "Uta's RomCom Manga Dubs",
-        "published": "2026-12-30 00:10 UTC",
-        "published_at": 1798589458,
-        "summary": ""
-      },
       {
         "id": "3H_z86qkKME",
         "title": "My Coworker Dissed Me & Hijacked My Client Presentation! But Then…[RomCom Manga Dub]",
@@ -26260,6 +26224,15 @@
         "published": "2027-01-01 19:50 UTC",
         "published_at": 1798833050,
         "summary": ""
+      },
+      {
+        "id": "WV1ZQKmqpp8",
+        "title": "[Manga Dub] My Husband Moved His Love Child In, So I Left—But Was She Even His Daughter?",
+        "link": "https://www.youtube.com/watch?v=WV1ZQKmqpp8",
+        "author": "Yomeko's Manga",
+        "published": "2027-01-02 00:40 UTC",
+        "published_at": 1798850442,
+        "summary": ""
       }
     ]
   },
@@ -26278,10 +26251,10 @@
     "Ben 10": 1798855844.4208243,
     "Pokémon": 1798855846.854238,
     "Tensura": 1798855849.1761954,
-    "Oshi no Ko": 1798853466.2556548,
-    "Sword of Coming": 1798853468.055542,
-    "Power Rangers": 1798854037.1897545,
-    "Short Drama": 1798854041.9799457
+    "Oshi no Ko": 1798856456.1006095,
+    "Sword of Coming": 1798856462.7628982,
+    "Power Rangers": 1798856470.345691,
+    "Short Drama": 1798856475.8432198
   },
-  "next_discovery_keyword_index": 14
+  "next_discovery_keyword_index": 0
 }
