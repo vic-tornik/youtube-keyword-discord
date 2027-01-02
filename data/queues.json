@@ -4099,6 +4099,15 @@
         "published": "2027-01-01 19:10 UTC",
         "published_at": 1798830648,
         "summary": ""
+      },
+      {
+        "id": "tetgOQxfaWY",
+        "title": "I Turned Roblox's Sky Into a Horror Game (Free)",
+        "link": "https://www.youtube.com/watch?v=tetgOQxfaWY",
+        "author": "LuminatiGames",
+        "published": "2027-01-01 19:40 UTC",
+        "published_at": 1798832442,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -5892,6 +5901,15 @@
         "published": "2027-01-01 22:01 UTC",
         "published_at": 1798840865,
         "summary": ""
+      },
+      {
+        "id": "HwB4Q5tBJHU",
+        "title": "Minecraft Cave Horror Project Ep. 2",
+        "link": "https://www.youtube.com/watch?v=HwB4Q5tBJHU",
+        "author": "MoreCaseOh",
+        "published": "2027-01-02 00:50 UTC",
+        "published_at": 1798851041,
+        "summary": ""
       }
     ],
     "Wuthering Waves": [
@@ -7675,6 +7693,15 @@
         "author": "Wuthering Waves",
         "published": "2026-08-02 02:50 UTC",
         "published_at": 1785639042,
+        "summary": ""
+      },
+      {
+        "id": "Ei_IgdGYT6k",
+        "title": "Wuthering Waves CN x Iphone 18 Pro Collaboration | 4K Review Video | 鸣潮",
+        "link": "https://www.youtube.com/watch?v=Ei_IgdGYT6k",
+        "author": "AngSai",
+        "published": "2026-12-31 05:50 UTC",
+        "published_at": 1798696244,
         "summary": ""
       }
     ],
@@ -26189,10 +26216,10 @@
     "Marvel": 1798870848.3488498,
     "Academy Genius Blinker": 1798870850.0932589,
     "Reverend Insanity": 1798870852.6088219,
-    "Lord of the Mysteries": 1798868440.6327658,
-    "Roblox": 1798868443.5540183,
-    "Minecraft": 1798869042.4063222,
-    "Wuthering Waves": 1798869046.0383122,
+    "Lord of the Mysteries": 1798871447.2558453,
+    "Roblox": 1798871451.6250527,
+    "Minecraft": 1798871456.226556,
+    "Wuthering Waves": 1798871459.522937,
     "Doraemon": 1798869049.7912915,
     "Ben 10": 1798869052.9143207,
     "Pokémon": 1798869656.075213,
@@ -26202,5 +26229,5 @@
     "Power Rangers": 1798870046.5794125,
     "Short Drama": 1798870049.5475712
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
