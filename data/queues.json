@@ -1233,6 +1233,15 @@
         "published": "2027-01-02 09:05 UTC",
         "published_at": 1798880744,
         "summary": ""
+      },
+      {
+        "id": "ONYvFw7ASC8",
+        "title": "Reverend Insanity is not a Dark Novel | Gu Zhen Ren ",
+        "link": "https://www.youtube.com/watch?v=ONYvFw7ASC8",
+        "author": "The Omniarch ",
+        "published": "2027-01-02 07:10 UTC",
+        "published_at": 1798873843,
+        "summary": ""
       }
     ],
     "Lord of the Mysteries": [
@@ -4084,15 +4093,6 @@
       }
     ],
     "Minecraft": [
-      {
-        "id": "ubmB38CWA1Y",
-        "title": "Evolving from POOR to MILLIONAIRE Airplane!",
-        "link": "https://www.youtube.com/watch?v=ubmB38CWA1Y",
-        "author": "TechyCraft",
-        "published": "2026-12-29 13:20 UTC",
-        "published_at": 1798550449,
-        "summary": ""
-      },
       {
         "id": "vFD6K5fs_fk",
         "title": "TINY vs GIANT Hide & Seek in Minecraft!",
@@ -19839,15 +19839,6 @@
     ],
     "Marvel": [
       {
-        "id": "AYJb2HVLPHY",
-        "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
-        "link": "https://www.youtube.com/watch?v=AYJb2HVLPHY",
-        "author": "Cleo Abram",
-        "published": "2026-12-22 16:01 UTC",
-        "published_at": 1797955274,
-        "summary": ""
-      },
-      {
         "id": "rTeVrMADib0",
         "title": "Avengers Doomsday full movie | Fight Scene | MarvelStudio #doomsday #drdoom #avengers",
         "link": "https://www.youtube.com/watch?v=rTeVrMADib0",
@@ -21641,15 +21632,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "vbK6awaV-YM",
-        "title": "Magic Academy Genius Blinker react to Baek Yuseol and Rimuru [AU] [Part 1] |Gacha Reaction|",
-        "link": "https://www.youtube.com/watch?v=vbK6awaV-YM",
-        "author": "Slimelite (Emperor)",
-        "published": "2025-12-29 21:30 UTC",
-        "published_at": 1767043854,
-        "summary": ""
-      },
-      {
         "id": "SIq8hMZT8dc",
         "title": "✨Magic Academy’s Genius Blinker Chapter 76 | Unveiling Hidden Talents🔥📚",
         "link": "https://www.youtube.com/watch?v=SIq8hMZT8dc",
@@ -22542,15 +22524,6 @@
       }
     ],
     "Power Rangers": [
-      {
-        "id": "jy0cVQjfJU8",
-        "title": "POWER RANGERS vs NINJA KIDZ! Who Will Win? | Ninja Kidz TV",
-        "link": "https://www.youtube.com/watch?v=jy0cVQjfJU8",
-        "author": "Ninja Kidz TV Top Videos",
-        "published": "2026-10-30 17:20 UTC",
-        "published_at": 1793380852,
-        "summary": ""
-      },
       {
         "id": "8MaCoaOJ1g4",
         "title": "POWER RANGERS : THE MOVIE",
@@ -26140,10 +26113,10 @@
   "last_discovered_at": {
     "One Piece": 1798886444.9702914,
     "Omniscient Reader": 1798886446.7848902,
-    "Harry Potter": 1798884112.5405114,
-    "Marvel": 1798884127.54319,
-    "Academy Genius Blinker": 1798884640.3818402,
-    "Reverend Insanity": 1798884645.832425,
+    "Harry Potter": 1798887038.7863839,
+    "Marvel": 1798887041.0554986,
+    "Academy Genius Blinker": 1798887043.1682851,
+    "Reverend Insanity": 1798887046.3928843,
     "Lord of the Mysteries": 1798884648.8368084,
     "Roblox": 1798884652.6679626,
     "Minecraft": 1798885237.9180129,
@@ -26157,5 +26130,5 @@
     "Power Rangers": 1798886440.2974267,
     "Short Drama": 1798886442.783815
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
