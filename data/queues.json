@@ -4081,6 +4081,15 @@
         "published": "2027-01-01 18:01 UTC",
         "published_at": 1798826472,
         "summary": ""
+      },
+      {
+        "id": "aZfAucmaiR8",
+        "title": "Grow A Garden Is Dead, So I Fixed It",
+        "link": "https://www.youtube.com/watch?v=aZfAucmaiR8",
+        "author": "Vindooly",
+        "published": "2027-01-01 18:30 UTC",
+        "published_at": 1798828250,
+        "summary": ""
       }
     ],
     "Minecraft": [
@@ -5878,15 +5887,6 @@
     ],
     "Wuthering Waves": [
       {
-        "id": "6BFAFoE8wXE",
-        "title": "Genshin Player Plays WUTHERING WAVES for the FIRST TIME!",
-        "link": "https://www.youtube.com/watch?v=6BFAFoE8wXE",
-        "author": "Kidomo",
-        "published": "2026-12-08 18:20 UTC",
-        "published_at": 1796754050,
-        "summary": ""
-      },
-      {
         "id": "UsMJGfLeNiA",
         "title": "Wuthering Waves | Resonator Showcase | Lily — FORGET FEAR",
         "link": "https://www.youtube.com/watch?v=UsMJGfLeNiA",
@@ -7671,15 +7671,6 @@
     ],
     "Doraemon": [
       {
-        "id": "8i-9tZfVkH0",
-        "title": "Doraemon new episode in hindi | doraemon cartoon | without zoom effect | new episode",
-        "link": "https://www.youtube.com/watch?v=8i-9tZfVkH0",
-        "author": "Ronaldo family ",
-        "published": "2026-12-29 06:57 UTC",
-        "published_at": 1798527461,
-        "summary": ""
-      },
-      {
         "id": "fk64maxf3Xs",
         "title": "Doraemon castellano - La maldición del muñeco de la risa | Un amigo largo y delgado",
         "link": "https://www.youtube.com/watch?v=fk64maxf3Xs",
@@ -9256,15 +9247,6 @@
       }
     ],
     "Ben 10": [
-      {
-        "id": "UqRdsm8gOGA",
-        "title": "I Survived 100 Days as BEN 10 in Minecraft! (Round 2)",
-        "link": "https://www.youtube.com/watch?v=UqRdsm8gOGA",
-        "author": "Ryguyrocky",
-        "published": "2025-12-29 18:57 UTC",
-        "published_at": 1767034664,
-        "summary": ""
-      },
       {
         "id": "M0tNFK4IPGk",
         "title": "Ben 10's Best Transformations | Ben 10 | Cartoon Network",
@@ -26097,10 +26079,10 @@
     "Omniscient Reader": 1798894861.1661184,
     "Harry Potter": 1798894864.3333433,
     "Marvel": 1798894866.917146,
-    "Academy Genius Blinker": 1798892501.985371,
-    "Reverend Insanity": 1798892516.8325412,
-    "Lord of the Mysteries": 1798893047.7540514,
-    "Roblox": 1798893050.4476068,
+    "Academy Genius Blinker": 1798895462.219482,
+    "Reverend Insanity": 1798895466.8677094,
+    "Lord of the Mysteries": 1798895469.3073072,
+    "Roblox": 1798895473.5272152,
     "Minecraft": 1798893054.3663332,
     "Wuthering Waves": 1798893057.111192,
     "Doraemon": 1798893640.9772725,
@@ -26112,5 +26094,5 @@
     "Power Rangers": 1798894240.4712083,
     "Short Drama": 1798894243.197391
   },
-  "next_discovery_keyword_index": 4
+  "next_discovery_keyword_index": 8
 }

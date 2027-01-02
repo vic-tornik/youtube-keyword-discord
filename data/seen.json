@@ -1718,7 +1718,10 @@
     "yPEh7HkCGUs",
     "0AaXxunh1D0",
     "i3haZjZ6eGo",
-    "wrIn3eGy2g8"
+    "wrIn3eGy2g8",
+    "8i-9tZfVkH0",
+    "UqRdsm8gOGA",
+    "6BFAFoE8wXE"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
@@ -1749,13 +1752,13 @@
       1798894856.189692
     ],
     "Wuthering Waves": [
-      1798891852.3079932
+      1798895454.4519897
     ],
     "Doraemon": [
-      1798891852.647404
+      1798895453.5655868
     ],
     "Ben 10": [
-      1798891853.006651
+      1798895454.0312872
     ],
     "Pokémon": [
       1798891853.3528495
@@ -1776,5 +1779,5 @@
       1798891854.846183
     ]
   },
-  "next_keyword_index": 10
+  "next_keyword_index": 11
 }
