@@ -2270,6 +2270,24 @@
         "published": "2026-01-02 05:00 UTC",
         "published_at": 1767330056,
         "summary": ""
+      },
+      {
+        "id": "BoHOl8BZEWo",
+        "title": "【诡秘之主】Lord of Mysteries - Official Trailer Season 2 [4K 60FPS]",
+        "link": "https://www.youtube.com/watch?v=BoHOl8BZEWo",
+        "author": "Lumian Central",
+        "published": "2026-07-02 08:40 UTC",
+        "published_at": 1782981641,
+        "summary": ""
+      },
+      {
+        "id": "jX3slOHCCmE",
+        "title": "The Fool Movie: Lord of the Mysteries Season 8 FULL MOVIE | Klein's Ascension & Ending Explained",
+        "link": "https://www.youtube.com/watch?v=jX3slOHCCmE",
+        "author": "Mr. Fool Explains",
+        "published": "2026-05-02 08:40 UTC",
+        "published_at": 1777711241,
+        "summary": ""
       }
     ],
     "Roblox": [
@@ -4062,6 +4080,15 @@
         "author": "PhoneInk",
         "published": "2027-01-02 07:32 UTC",
         "published_at": 1798875179,
+        "summary": ""
+      },
+      {
+        "id": "4-KlNoxG7f4",
+        "title": "DBR Tiny Obby",
+        "link": "https://www.youtube.com/watch?v=4-KlNoxG7f4",
+        "author": "Dunia Budi Roblox",
+        "published": "2027-01-01 23:40 UTC",
+        "published_at": 1798846845,
         "summary": ""
       }
     ],
@@ -26135,10 +26162,10 @@
     "Marvel": 1798881641.6746285,
     "Academy Genius Blinker": 1798881643.5922196,
     "Reverend Insanity": 1798881645.3029697,
-    "Lord of the Mysteries": 1798879242.0117428,
-    "Roblox": 1798879244.894582,
-    "Minecraft": 1798879865.6039875,
-    "Wuthering Waves": 1798879880.612384,
+    "Lord of the Mysteries": 1798882245.8125358,
+    "Roblox": 1798882248.4771636,
+    "Minecraft": 1798882251.6519651,
+    "Wuthering Waves": 1798882254.275799,
     "Doraemon": 1798879895.6209514,
     "Ben 10": 1798879910.628677,
     "Pokémon": 1798880478.051708,
@@ -26148,5 +26175,5 @@
     "Power Rangers": 1798881040.0562398,
     "Short Drama": 1798881043.261797
   },
-  "next_discovery_keyword_index": 6
+  "next_discovery_keyword_index": 10
 }
