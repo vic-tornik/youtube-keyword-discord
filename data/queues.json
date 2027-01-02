@@ -10564,15 +10564,6 @@
     ],
     "Pokémon": [
       {
-        "id": "bc3bK7FsBq8",
-        "title": "Top 4 Cinematic Battle [Mewtwo] #mewtwo",
-        "link": "https://www.youtube.com/watch?v=bc3bK7FsBq8",
-        "author": "Semih Yalvaç",
-        "published": "2026-12-22 16:31 UTC",
-        "published_at": 1797957081,
-        "summary": ""
-      },
-      {
         "id": "WLcC-uanGqM",
         "title": "Pokémon, BUT everything is a DRAGON",
         "link": "https://www.youtube.com/watch?v=WLcC-uanGqM",
@@ -12366,15 +12357,6 @@
     ],
     "Tensura": [
       {
-        "id": "iUk_KJVsTXk",
-        "title": "Veldora vs chronoa | Tensura season 4 part 2 episode 22 | #veldora #anime #tensura ",
-        "link": "https://www.youtube.com/watch?v=iUk_KJVsTXk",
-        "author": "Anizoneclips",
-        "published": "2026-09-29 18:31 UTC",
-        "published_at": 1790706689,
-        "summary": ""
-      },
-      {
         "id": "pdvbXcsGDWI",
         "title": "Every Ultimate Gift in Tensura Ranked from Weakest to Strongest!",
         "link": "https://www.youtube.com/watch?v=pdvbXcsGDWI",
@@ -13276,15 +13258,6 @@
       }
     ],
     "Oshi no Ko": [
-      {
-        "id": "Ai-nWZZ55wA",
-        "title": "Ruby Learns Aqua was Her Doctor |【OSHI NO KO】Season 3",
-        "link": "https://www.youtube.com/watch?v=Ai-nWZZ55wA",
-        "author": "Crunchyroll",
-        "published": "2026-04-29 19:10 UTC",
-        "published_at": 1777489857,
-        "summary": ""
-      },
       {
         "id": "aIDaLChduF4",
         "title": "[ TỔNG HỢP ] Đứa Con Của Thần Tượng - Oshi no Ko SS1+SS2+SS3 | Tóm Tắt & Phân Tích Anime",
@@ -14295,15 +14268,6 @@
       }
     ],
     "Sword of Coming": [
-      {
-        "id": "sXvb_VyP-fk",
-        "title": "1 | Chuck Missler | The Sword Of Allah: The Rise Of Islam | Part 1 of 2. ",
-        "link": "https://www.youtube.com/watch?v=sXvb_VyP-fk",
-        "author": "Man of God",
-        "published": "2025-12-29 15:01 UTC",
-        "published_at": 1767020497,
-        "summary": ""
-      },
       {
         "id": "jlRK9IeB2JY",
         "title": "Sword of Actuation – How Skull Knight's Behelit Sword Works, its Importance – Berserk Explained",
@@ -19862,6 +19826,24 @@
         "published": "2026-01-02 13:01 UTC",
         "published_at": 1767358864,
         "summary": ""
+      },
+      {
+        "id": "rSO003mujZY",
+        "title": "Harry Potter and the Philosopher’s Stone | Nimbus 2000 & Wingardium Leviosa – New Footage",
+        "link": "https://www.youtube.com/watch?v=rSO003mujZY",
+        "author": "The Seventh Door",
+        "published": "2027-01-02 10:50 UTC",
+        "published_at": 1798887039,
+        "summary": ""
+      },
+      {
+        "id": "Hrp973JwGD4",
+        "title": "Harry Potter y la piedra filosofal | Trailer Oficial | HBO Max",
+        "link": "https://www.youtube.com/watch?v=Hrp973JwGD4",
+        "author": "HBO Max Latinoamérica",
+        "published": "2026-12-12 13:50 UTC",
+        "published_at": 1797083439,
+        "summary": ""
       }
     ],
     "Marvel": [
@@ -21654,6 +21636,15 @@
         "author": "FilmsActu",
         "published": "2026-12-02 11:31 UTC",
         "published_at": 1796211061,
+        "summary": ""
+      },
+      {
+        "id": "bVcqmEPefps",
+        "title": "Avengers Doomsday Waifus vs Hydrolic Impact Press",
+        "link": "https://www.youtube.com/watch?v=bVcqmEPefps",
+        "author": "king zap ",
+        "published": "2026-12-21 13:50 UTC",
+        "published_at": 1797861041,
         "summary": ""
       }
     ],
@@ -24327,15 +24318,6 @@
     ],
     "Short Drama": [
       {
-        "id": "pYg0FrfGgI0",
-        "title": "[Manga Dub] The CEO turned out to be my neighbor and one rainy day... [RomCom]",
-        "link": "https://www.youtube.com/watch?v=pYg0FrfGgI0",
-        "author": "Manga Bear Nana Kuma",
-        "published": "2026-12-24 18:10 UTC",
-        "published_at": 1798135859,
-        "summary": ""
-      },
-      {
         "id": "iT7aXYRb-t4",
         "title": "(FULL) Doomed to Be Sold for Debt... Then the Cursed Duke Can't Leave Her Side | Manhwa recap",
         "link": "https://www.youtube.com/watch?v=iT7aXYRb-t4",
@@ -26129,10 +26111,10 @@
     ]
   },
   "last_discovered_at": {
-    "One Piece": 1798896905.6026707,
-    "Omniscient Reader": 1798896920.7899635,
-    "Harry Potter": 1798897840.1487734,
-    "Marvel": 1798897842.4946241,
+    "One Piece": 1798900264.7259035,
+    "Omniscient Reader": 1798900279.9178083,
+    "Harry Potter": 1798900297.6599874,
+    "Marvel": 1798900313.3164322,
     "Academy Genius Blinker": 1798897844.5779598,
     "Reverend Insanity": 1798897846.610577,
     "Lord of the Mysteries": 1798898476.6048048,
@@ -26148,5 +26130,5 @@
     "Power Rangers": 1798899641.339881,
     "Short Drama": 1798899645.6222558
   },
-  "next_discovery_keyword_index": 0
+  "next_discovery_keyword_index": 4
 }
