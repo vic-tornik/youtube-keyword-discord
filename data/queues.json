@@ -2,15 +2,6 @@
   "queues": {
     "Reverend Insanity": [
       {
-        "id": "V4th90ANfpE",
-        "title": "Reverend Insanity Chapter 871",
-        "link": "https://www.youtube.com/watch?v=V4th90ANfpE",
-        "author": "Novel Wave",
-        "published": "2025-12-29 14:01 UTC",
-        "published_at": 1767016874,
-        "summary": ""
-      },
-      {
         "id": "3UMe_GLi7ro",
         "title": "Reverend Insanity Volume 2  FULLY Explained",
         "link": "https://www.youtube.com/watch?v=3UMe_GLi7ro",
@@ -1263,15 +1254,6 @@
       }
     ],
     "Lord of the Mysteries": [
-      {
-        "id": "LrCPp7pIEHM",
-        "title": "KLEIN DRINKS THE SEERS POTION🔥 LORD OF MYSTERIES!",
-        "link": "https://www.youtube.com/watch?v=LrCPp7pIEHM",
-        "author": "Softbean ",
-        "published": "2025-12-29 18:11 UTC",
-        "published_at": 1767031863,
-        "summary": ""
-      },
       {
         "id": "gNZ1TAImTfI",
         "title": "WHAT JUST HAPPENED TO ME?! 🤯 Reaction to Lord of The Mysteries Episode 1-2 | 诡秘之主 |",
@@ -10632,6 +10614,15 @@
         "published": "2026-10-01 20:51 UTC",
         "published_at": 1790887891,
         "summary": ""
+      },
+      {
+        "id": "EL8ZBK-AZlA",
+        "title": "BEN 10 Transforms into SONIC in Real Life | VFX SHORT FILM",
+        "link": "https://www.youtube.com/watch?v=EL8ZBK-AZlA",
+        "author": "Shen And Cyber",
+        "published": "2026-12-05 02:50 UTC",
+        "published_at": 1796439050,
+        "summary": ""
       }
     ],
     "Pokémon": [
@@ -12424,6 +12415,15 @@
         "author": "SLG",
         "published": "2027-01-01 23:10 UTC",
         "published_at": 1798845045,
+        "summary": ""
+      },
+      {
+        "id": "K1L7ULUHKKU",
+        "title": "Pokémon Sun WATER ONLY Hardcore Nuzlocke",
+        "link": "https://www.youtube.com/watch?v=K1L7ULUHKKU",
+        "author": "Zango",
+        "published": "2027-01-01 21:10 UTC",
+        "published_at": 1798837845,
         "summary": ""
       }
     ],
@@ -18306,15 +18306,6 @@
       }
     ],
     "Harry Potter": [
-      {
-        "id": "VVJ9-qlYaxE",
-        "title": "The Original Harry Potter Cast Reacts To New Harry Potter Series",
-        "link": "https://www.youtube.com/watch?v=VVJ9-qlYaxE",
-        "author": "Bopping",
-        "published": "2026-09-29 14:31 UTC",
-        "published_at": 1790692276,
-        "summary": ""
-      },
       {
         "id": "hTEMBp4W7DY",
         "title": "ALL 72 Deleted Scenes In Harry Potter Ranked!",
@@ -26211,14 +26202,14 @@
     "Roblox": 1798860701.412207,
     "Minecraft": 1798860716.4328814,
     "Wuthering Waves": 1798860731.4552906,
-    "Doraemon": 1798858244.9894643,
-    "Ben 10": 1798858248.5696924,
-    "Pokémon": 1798858883.390768,
-    "Tensura": 1798858898.3176217,
+    "Doraemon": 1798861240.459084,
+    "Ben 10": 1798861244.943166,
+    "Pokémon": 1798861249.0085347,
+    "Tensura": 1798861252.104557,
     "Oshi no Ko": 1798858913.139866,
     "Sword of Coming": 1798858927.972327,
     "Power Rangers": 1798859436.76169,
     "Short Drama": 1798859440.8577821
   },
-  "next_discovery_keyword_index": 10
+  "next_discovery_keyword_index": 14
 }
