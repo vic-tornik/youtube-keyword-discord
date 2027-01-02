@@ -1690,11 +1690,12 @@
     "7yDkMAZpYEw",
     "KKtsZ2SDNKQ",
     "ePXjA2jXF9I",
-    "h6sDBp9VD2Q"
+    "h6sDBp9VD2Q",
+    "493yG2Di3MQ"
   ],
   "delivery_timestamps_by_keyword": {
     "One Piece": [
-      1798885233.7672868
+      1798888834.474905
     ],
     "Omniscient Reader": [
       1798885234.253156
@@ -1748,5 +1749,5 @@
       1798888238.520932
     ]
   },
-  "next_keyword_index": 17
+  "next_keyword_index": 0
 }
