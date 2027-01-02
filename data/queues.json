@@ -4121,15 +4121,6 @@
     ],
     "Minecraft": [
       {
-        "id": "9iHtZRDBiKA",
-        "title": "I Spent 100 Days On A TINY ISLAND In Minecraft Hardcore | Minecraft Movie",
-        "link": "https://www.youtube.com/watch?v=9iHtZRDBiKA",
-        "author": "Willow",
-        "published": "2026-10-29 14:11 UTC",
-        "published_at": 1793283060,
-        "summary": ""
-      },
-      {
         "id": "JNx5ZThtEJA",
         "title": "How I Snuck Into a MOB HEART Minecraft SMP..!",
         "link": "https://www.youtube.com/watch?v=JNx5ZThtEJA",
@@ -20015,18 +20006,18 @@
         "published": "2026-10-02 00:20 UTC",
         "published_at": 1790900452,
         "summary": ""
+      },
+      {
+        "id": "S2-vVxnxsFw",
+        "title": "Harry Potter Turns VIOLENT After Threats At Fans",
+        "link": "https://www.youtube.com/watch?v=S2-vVxnxsFw",
+        "author": "Disparu",
+        "published": "2027-01-01 01:01 UTC",
+        "published_at": 1798765262,
+        "summary": ""
       }
     ],
     "Marvel": [
-      {
-        "id": "Eu9GJIt0vRM",
-        "title": "Symbie Unleashes Naughty Mini Symbies! 😈🕸️ | Marvel's Spidey and his Amazing Friends | Disney Jr.",
-        "link": "https://www.youtube.com/watch?v=Eu9GJIt0vRM",
-        "author": "Disney Jr.  and Marvel HQ",
-        "published": "2026-09-29 15:10 UTC",
-        "published_at": 1790694657,
-        "summary": ""
-      },
       {
         "id": "Yrswihk1udg",
         "title": "Marvel's Biggest Mistake",
@@ -21794,15 +21785,6 @@
     ],
     "Academy Genius Blinker": [
       {
-        "id": "84Mv2sCmG74",
-        "title": "Magic Academy's Genius Blinker react to the future ||Part 2|| || PUT IT IN 2x|| ||Spoilers||",
-        "link": "https://www.youtube.com/watch?v=84Mv2sCmG74",
-        "author": "Hajin.",
-        "published": "2025-12-29 20:50 UTC",
-        "published_at": 1767041446,
-        "summary": ""
-      },
-      {
         "id": "sRObbVu8nNQ",
         "title": "Magic Academy's Genius Blinker Manhwa Mc is 😨🥶🥶",
         "link": "https://www.youtube.com/watch?v=sRObbVu8nNQ",
@@ -22701,18 +22683,18 @@
         "published": "2026-01-01 23:40 UTC",
         "published_at": 1767310855,
         "summary": ""
+      },
+      {
+        "id": "naZUG0Knbtg",
+        "title": "CHAP 51 - 100 | Lập Khế Ước Thần Thú 5 Sao & Hạ Gục Hắc Ma Cấp 6 | Trở Thành Thiên Tài Tốc Biến",
+        "link": "https://www.youtube.com/watch?v=naZUG0Knbtg",
+        "author": "TruyenAndd",
+        "published": "2027-01-02 00:10 UTC",
+        "published_at": 1798848643,
+        "summary": ""
       }
     ],
     "Power Rangers": [
-      {
-        "id": "6bfL_o4Z0oo",
-        "title": "Ryan unlocks the Biggest Power Rangers Ninja Steel Surprise Toys Ever!!!",
-        "link": "https://www.youtube.com/watch?v=6bfL_o4Z0oo",
-        "author": "Ryan's World",
-        "published": "2017-12-30 16:40 UTC",
-        "published_at": 1514652047,
-        "summary": ""
-      },
       {
         "id": "BwbHW8MeHDU",
         "title": "Mighty Morphin Power Rangers Full Theme Song",
@@ -26275,10 +26257,10 @@
   "last_discovered_at": {
     "One Piece": 1798854044.7173212,
     "Omniscient Reader": 1798854047.1172214,
-    "Harry Potter": 1798851662.500199,
-    "Marvel": 1798851668.2174547,
-    "Academy Genius Blinker": 1798852244.9249322,
-    "Reverend Insanity": 1798852247.3367836,
+    "Harry Potter": 1798854658.8786144,
+    "Marvel": 1798854660.8590271,
+    "Academy Genius Blinker": 1798854667.2855854,
+    "Reverend Insanity": 1798854675.8046868,
     "Lord of the Mysteries": 1798852250.150127,
     "Roblox": 1798852253.1826847,
     "Minecraft": 1798852871.0916243,
@@ -26292,5 +26274,5 @@
     "Power Rangers": 1798854037.1897545,
     "Short Drama": 1798854041.9799457
   },
-  "next_discovery_keyword_index": 2
+  "next_discovery_keyword_index": 6
 }
